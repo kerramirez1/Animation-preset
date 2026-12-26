@@ -1,0 +1,106 @@
+[
+  {
+    "category": "connectors",
+    "id": "doorConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "nameTerms": "pinto pintuan",
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "hallwayConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "streetConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "nameTerms": "kalsada kalye",
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "ruralRoadConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "nameTerms": "daan kalsada",
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "forestTrailConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "nameTerms": "gubat kagubatan",
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "bridgeConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "nameTerms": "tulay",
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "mountainPassConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "nameTerms": "bundok",
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "shorelineConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "underwaterConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "tunnelConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "stairConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "elevatorConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "caveEntranceConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "connectors",
+    "id": "gateConnector",
+    "source": "world/connection-plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "title": "Jeepney to the city",
+  "locations": [
+    "jeepneyTerminal",
+    "philippineProvince",
+    "rivers",
+    "city"
+  ],
+  "seed": 77,
+  "duration": 22,
+  "fps": 30,
+  "lighting": "goldenHour",
+  "props": [
+    {
+      "id": "jeepney",
+      "traveler": true
+    }
+  ],
+  "connections": [
+    "streetConnector",
+    "bridgeConnector",
+    {
+      "type": "streetConnector",
+      "travel": "vehicleTravel"
+    }
+  ],
+  "sequence": [
+    {
+      "time": 0,
+      "camera": "worldRoute",
+      "focus": "jeepney"
+    }
+  ]
+}

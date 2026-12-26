@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "format": "vertical",
+  "shots": [
+    {
+      "world": "harvestCheckpoint",
+      "actor": "bruno",
+      "action": "point",
+      "expression": "determined",
+      "camera": "cinematicDrift",
+      "framing": "full",
+      "duration": 3,
+      "transition": "cut"
+    },
+    {
+      "world": "gravelCheckpoint",
+      "actor": "vera",
+      "action": "think",
+      "expression": "confused",
+      "camera": "cinematicDrift",
+      "framing": "full",
+      "duration": 3,
+      "transition": "cut"
+    },
+    {
+      "world": "philippineProvince",
+      "actor": "nico",
+      "action": "wave",
+      "expression": "smile",
+      "camera": "cinematicDrift",
+      "framing": "full",
+      "duration": 3,
+      "transition": "cut"
+    },
+    {
+      "world": "city",
+      "actor": "lila",
+      "action": "talk",
+      "expression": "smile",
+      "camera": "cinematicDrift",
+      "framing": "full",
+      "duration": 3,
+      "transition": "cut"
+    },
+    {
+      "world": "riceFields",
+      "actor": "officer",
+      "action": "handsOnHips",
+      "expression": "stern",
+      "camera": "cinematicDrift",
+      "framing": "full",
+      "duration": 3,
+      "transition": "cut"
+    },
+    {
+      "world": "beach",
+      "actor": "rosa",
+      "action": "lookUp",
+      "expression": "relief open",
+      "camera": "cinematicDrift",
+      "framing": "full",
+      "duration": 3,
+      "transition": "cut"
+    },
+    {
+      "world": "village",
+      "actor": "timo",
+      "action": "carry",
+      "expression": "neutral",
+      "camera": "cinematicDrift",
+      "framing": "full",
+      "duration": 3,
+      "transition": "cut"
+    },
+    {
+      "world": "gravelRun",
+      "actor": "aya",
+      "action": "explain",
+      "expression": "smile",
+      "camera": "cinematicDrift",
+      "framing": "full",
+      "duration": 3,
+      "transition": "cut"
+    }
+  ]
+}

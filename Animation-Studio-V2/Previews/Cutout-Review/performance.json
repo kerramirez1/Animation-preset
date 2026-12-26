@@ -1,0 +1,132 @@
+[
+  {
+    "style": "Hybrid",
+    "count": 1,
+    "calls": 53,
+    "triangles": 39294,
+    "geometries": 29,
+    "textures": 2,
+    "ms": 63.94,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  },
+  {
+    "style": "Cutout",
+    "count": 1,
+    "calls": 53,
+    "triangles": 37198,
+    "geometries": 29,
+    "textures": 2,
+    "ms": 27.06,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  },
+  {
+    "style": "Hybrid",
+    "count": 2,
+    "calls": 166,
+    "triangles": 114118,
+    "geometries": 62,
+    "textures": 3,
+    "ms": 43.02,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  },
+  {
+    "style": "Cutout",
+    "count": 2,
+    "calls": 166,
+    "triangles": 109926,
+    "geometries": 62,
+    "textures": 3,
+    "ms": 45.74,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  },
+  {
+    "style": "Hybrid",
+    "count": 5,
+    "calls": 401,
+    "triangles": 265892,
+    "geometries": 151,
+    "textures": 4,
+    "ms": 80.9,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  },
+  {
+    "style": "Cutout",
+    "count": 5,
+    "calls": 401,
+    "triangles": 255412,
+    "geometries": 147,
+    "textures": 4,
+    "ms": 67.8,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  },
+  {
+    "style": "Hybrid",
+    "count": 10,
+    "calls": 758,
+    "triangles": 504696,
+    "geometries": 295,
+    "textures": 4,
+    "ms": 151.96,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  },
+  {
+    "style": "Cutout",
+    "count": 10,
+    "calls": 758,
+    "triangles": 483736,
+    "geometries": 281,
+    "textures": 4,
+    "ms": 137.6,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  },
+  {
+    "style": "Hybrid",
+    "count": 20,
+    "calls": 1576,
+    "triangles": 1044922,
+    "geometries": 586,
+    "textures": 4,
+    "ms": 230.8,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  },
+  {
+    "style": "Cutout",
+    "count": 20,
+    "calls": 1576,
+    "triangles": 1003002,
+    "geometries": 552,
+    "textures": 4,
+    "ms": 224.02,
+    "after": {
+      "geometries": 0,
+      "textures": 1
+    }
+  }
+]

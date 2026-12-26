@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "title": "Roadside rescue",
+  "world": "highwayOak",
+  "lighting": "emergency",
+  "weather": "overcast",
+  "duration": 9,
+  "characters": [
+    {
+      "id": "vera",
+      "costume": "rescuer",
+      "at": [
+        0.43,
+        0,
+        0.4
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "van",
+      "type": "ambulance",
+      "at": [
+        -1.58,
+        0,
+        -12
+      ]
+    },
+    {
+      "id": "kit",
+      "type": "medicalKit",
+      "at": [
+        0.94,
+        0,
+        0.72
+      ]
+    },
+    {
+      "id": "ball",
+      "at": [
+        -1.9,
+        3,
+        1.6
+      ]
+    }
+  ],
+  "sequence": [
+    {
+      "time": 0,
+      "actor": "van",
+      "move": [
+        -1.58,
+        0,
+        -2.2
+      ],
+      "camera": "worldRoute",
+      "duration": 4.5
+    },
+    {
+      "time": 2.4,
+      "actor": "ball",
+      "physics": "bounce",
+      "duration": 3.8
+    },
+    {
+      "time": 4.5,
+      "actor": "van",
+      "value": 1,
+      "duration": 1.3,
+      "camera": "pullAndDrift",
+      "focus": "vera"
+    },
+    {
+      "time": 5,
+      "actor": "vera",
+      "action": "pickUp",
+      "target": "kit",
+      "duration": 2.3
+    },
+    {
+      "time": 7.3,
+      "actor": "vera",
+      "action": "carry",
+      "target": "kit",
+      "camera": "tracking",
+      "emotion": "determined",
+      "move": [
+        0.43,
+        0,
+        1.2
+      ]
+    }
+  ]
+}

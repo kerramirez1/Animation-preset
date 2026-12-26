@@ -1,0 +1,14 @@
+{
+  "name": "camera-presets",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "exports": "./Camera-Kit.mjs",
+  "scripts": {
+    "test": "node --test camera-test.mjs",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "three": "0.186.0"
+  }
+}

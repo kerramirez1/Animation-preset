@@ -1,0 +1,44 @@
+[
+  {
+    "category": "accessories",
+    "id": "hat",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "accessories",
+    "id": "helmet",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "accessories",
+    "id": "glasses",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "accessories",
+    "id": "boots",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "accessories",
+    "id": "backpack",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "accessories",
+    "id": "watch",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

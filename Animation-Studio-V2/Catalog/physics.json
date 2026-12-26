@@ -1,0 +1,123 @@
+[
+  {
+    "category": "physics",
+    "id": "fall",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "nameTerms": "hulog nahulog",
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "bounce",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "tumble",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "slide",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "impact",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "swing",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "pull",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "tension",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "float",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "sink",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "dig",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "bury",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "rotate",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "cloth",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "breakGlass",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "nameTerms": "baso salamin",
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "collapseWall",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "physics",
+    "id": "breakFurniture",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "title": "The lantern crossing",
+  "locations": [
+    "mountainCabin",
+    "forest",
+    "rivers",
+    "village"
+  ],
+  "seed": 86,
+  "lighting": "goldenHour",
+  "duration": 55,
+  "fps": 30,
+  "connections": [
+    "doorConnector",
+    "bridgeConnector",
+    {
+      "type": "ruralRoadConnector",
+      "travel": "continuousTracking"
+    }
+  ],
+  "characters": [
+    {
+      "id": "nico",
+      "costume": "student",
+      "accessories": [
+        "backpack"
+      ],
+      "traveler": true
+    }
+  ],
+  "props": [
+    {
+      "id": "lantern",
+      "at": [
+        0.24,
+        1,
+        0.55
+      ]
+    }
+  ],
+  "sequence": [
+    {
+      "time": 0,
+      "action": "holdOneHand",
+      "target": "lantern",
+      "direction": "back",
+      "duration": 1,
+      "camera": "worldRoute"
+    },
+    {
+      "time": 1,
+      "action": "walk",
+      "direction": "back"
+    }
+  ]
+}

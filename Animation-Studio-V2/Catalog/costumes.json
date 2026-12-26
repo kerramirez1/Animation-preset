@@ -1,0 +1,1080 @@
+[
+  {
+    "category": "costumes",
+    "id": "original",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        0,
+        0,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "tshirt",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        221,
+        0,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "shorts",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        442,
+        0,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "jeans",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        663,
+        0,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "hoodie",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        884,
+        0,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "businessSuit",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        1105,
+        0,
+        221,
+        335
+      ],
+      "parts": [
+        "tie",
+        "chain"
+      ],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "tie",
+      "chain",
+      "pormal",
+      "kurbata",
+      "kadena",
+      "boss",
+      "opisina"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "officeUniform",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        0,
+        367,
+        221,
+        335
+      ],
+      "parts": [
+        "tie"
+      ],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "tie"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "doctor",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        221,
+        367,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "doktor",
+      "ospital"
+    ],
+    "nameTerms": "doktor manggagamot",
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "nurse",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        442,
+        367,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "nameTerms": "nars",
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "patient",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        663,
+        367,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "police",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        884,
+        367,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "pulis",
+      "uniporme"
+    ],
+    "nameTerms": "pulis",
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "firefighter",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        1105,
+        367,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "rescuer",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        0,
+        734,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "king",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        221,
+        734,
+        221,
+        335
+      ],
+      "parts": [
+        "chain"
+      ],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "chain"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "queen",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        442,
+        734,
+        221,
+        335
+      ],
+      "parts": [
+        "chain"
+      ],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "chain"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "knight",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        663,
+        734,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "peasant",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        884,
+        734,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "farmer",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        1105,
+        734,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "magsasaka",
+      "bukid"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "fisherman",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        0,
+        1101,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "gardener",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        221,
+        1101,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "engineer",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        442,
+        1101,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "inhinyero",
+      "vest",
+      "helmet"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "constructionWorker",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        663,
+        1101,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "student",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        884,
+        1101,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "estudyante",
+      "paaralan"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "teacher",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        1105,
+        1101,
+        221,
+        335
+      ],
+      "parts": [
+        "tie"
+      ],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "tie"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "raincoat",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        0,
+        1468,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character",
+      "kapote",
+      "ulan"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "costumes",
+    "id": "winterJacket",
+    "source": "production/appearance.mjs",
+    "hybrid": {
+      "guide": "AI/HYBRID-CHARACTERS.md",
+      "cutout": {
+        "guide": "AI/CUTOUT-DEPTH.md",
+        "preview": "Previews/Cutout-Review/Directions.jpg"
+      },
+      "sheet": "Previews/Hybrid-Costumes.jpg",
+      "cell": [
+        221,
+        1468,
+        221,
+        335
+      ],
+      "parts": [],
+      "use": "Keep the Episode-Flow hybrid and cutout defaults. Ease bodyTurn, headTurn or nod from -1 to 1 with fade. Verify hands and eyes."
+    },
+    "keywords": [
+      "hybrid",
+      "2.5d",
+      "bodyTurn",
+      "headTurn",
+      "lingon",
+      "toon",
+      "cutout",
+      "directional outline",
+      "makapal na outline",
+      "tingala",
+      "yuko",
+      "head depth",
+      "body depth",
+      "dark backing",
+      "side thickness",
+      "illustrated character"
+    ],
+    "capability": "registered"
+  }
+]

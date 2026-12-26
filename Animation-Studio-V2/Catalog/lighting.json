@@ -1,0 +1,235 @@
+[
+  {
+    "category": "lighting",
+    "id": "morning",
+    "source": "world/engine.mjs",
+    "mood": "morning",
+    "keywords": [],
+    "nameTerms": "umaga",
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "goldenHour",
+    "source": "world/engine.mjs",
+    "mood": "goldenHour",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "sunset",
+    "source": "world/engine.mjs",
+    "mood": "sunset",
+    "keywords": [],
+    "nameTerms": "takipsilim paglubog araw",
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "night",
+    "source": "world/engine.mjs",
+    "mood": "night",
+    "keywords": [],
+    "nameTerms": "gabi madilim",
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "candlelight",
+    "source": "world/engine.mjs",
+    "mood": "candlelight",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "fluorescent",
+    "source": "world/engine.mjs",
+    "mood": "fluorescent",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "sunrise",
+    "source": "production/registry.mjs",
+    "mood": "goldenHour",
+    "keywords": [],
+    "nameTerms": "bukang liwayway pagsikat araw",
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "midday",
+    "source": "production/registry.mjs",
+    "mood": "morning",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "blueHour",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "strongBacklight",
+    "source": "production/registry.mjs",
+    "mood": "sunset",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "silhouette",
+    "source": "production/registry.mjs",
+    "mood": "sunset",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "rimLight",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "nameTerms": "ilaw",
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "windowSunlight",
+    "source": "production/registry.mjs",
+    "mood": "morning",
+    "keywords": [],
+    "nameTerms": "bintana",
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "warmRoom",
+    "source": "production/registry.mjs",
+    "mood": "candlelight",
+    "keywords": [],
+    "nameTerms": "silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "flickeringBulb",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "flashlight",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "darkHallway",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "softWarm",
+    "source": "production/registry.mjs",
+    "mood": "goldenHour",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "coldDramatic",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "cinematicNight",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "nameTerms": "gabi madilim",
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "torchlight",
+    "source": "production/registry.mjs",
+    "mood": "candlelight",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "fireplace",
+    "source": "production/registry.mjs",
+    "mood": "candlelight",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "emergency",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "fireIllumination",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "nameTerms": "apoy sunog",
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "caustics",
+    "source": "production/registry.mjs",
+    "mood": "morning",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "submerged",
+    "source": "production/registry.mjs",
+    "mood": "night",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "threePoint",
+    "source": "production/registry.mjs",
+    "mood": "fluorescent",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "lighting",
+    "id": "beauty",
+    "source": "production/registry.mjs",
+    "mood": "fluorescent",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

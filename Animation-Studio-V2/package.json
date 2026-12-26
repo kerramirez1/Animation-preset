@@ -1,0 +1,31 @@
+{
+  "name": "round-windows-cast",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "exports": "./src/index.mjs",
+  "scripts": {
+    "audit:aerial": "node AI/audit-aerial.mjs",
+    "test": "node --test connected-camera.test.mjs custom-assets.test.mjs aerial.test.mjs test.mjs director/test.mjs Camera-Presets/camera-test.mjs world/test.mjs production/test.mjs physics.test.mjs AI/catalog.test.mjs object-pack.test.mjs camera-stability.test.mjs story-polish.test.mjs hybrid.test.mjs cutout.test.mjs",
+    "preview:cutout": "node AI/render-characters.mjs --review",
+    "bench:cutout": "node AI/render-characters.mjs --benchmark",
+    "review:cutout": "node AI/render-characters.mjs --lighting && node AI/render-characters.mjs --story",
+    "check:story": "node check-physics.mjs",
+    "report:custom": "node AI/custom-report.mjs",
+    "report:connected": "node AI/connected-report.mjs",
+    "preview:connected": "node AI/review-connected.mjs",
+    "preview:custom": "node AI/review-custom.mjs",
+    "preview:objects": "node AI/render-objects.mjs",
+    "preview:characters": "node AI/render-characters.mjs",
+    "catalog": "node AI/generate.mjs",
+    "check:catalog": "node AI/generate.mjs --check",
+    "find": "node AI/find.mjs",
+    "check:scene": "node Productions/check.mjs",
+    "check:physics": "node check-physics.mjs",
+    "build": "node build-episode.mjs",
+    "build:tools": "node build-demo.mjs && node Camera-Presets/build.mjs"
+  },
+  "dependencies": {
+    "three": "0.186.0"
+  }
+}

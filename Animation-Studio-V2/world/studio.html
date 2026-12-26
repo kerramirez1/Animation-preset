@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Round Windows · World Lab</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --base: #10252d;
+        --panel: #18343c;
+        --line: #36525b;
+        --ink: #f4f0df;
+        --muted: #aec8c9;
+        --gold: #f5c880;
+        --mint: #85d8c5;
+        font:
+          15px/1.45 system-ui,
+          sans-serif;
+        color: var(--ink);
+        background: var(--base);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        margin: auto;
+        max-width: 1780px;
+        padding: 0 clamp(14px, 3vw, 48px) 24px;
+      }
+      header,
+      .row,
+      h1,
+      nav,
+      .bar,
+      summary {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      header,
+      .bar,
+      summary {
+        justify-content: space-between;
+      }
+      header {
+        padding: 18px 0;
+        border-bottom: 1px solid var(--line);
+        margin-bottom: 18px;
+      }
+      svg {
+        color: var(--gold);
+      }
+      h1,
+      h2 {
+        font:
+          600 26px Georgia,
+          serif;
+        margin: 0;
+      }
+      h1 span {
+        font: 500 15px system-ui;
+        color: var(--muted);
+        border-left: 1px solid var(--line);
+        padding-left: 12px;
+      }
+      a {
+        color: var(--mint);
+        text-underline-offset: 4px;
+        padding: 8px;
+      }
+      main {
+        display: grid;
+        grid-template-columns: 238px minmax(0, 1fr);
+        gap: 24px;
+      }
+      aside {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        border-right: 1px solid var(--line);
+        padding-right: 16px;
+      }
+      button,
+      select,
+      input {
+        font: inherit;
+        color: inherit;
+        background: #102932;
+        border: 1px solid #4a656b;
+        border-radius: 7px;
+        padding: 9px 11px;
+        min-width: 0;
+        max-width: 100%;
+      }
+      button,
+      select,
+      summary {
+        cursor: pointer;
+      }
+      button {
+        font-weight: 600;
+        font-size: 14px;
+        min-height: 41px;
+      }
+      button:hover,
+      select:hover {
+        border-color: var(--mint);
+        background: #21434a;
+      }
+      :focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 2px;
+      }
+      .primary {
+        background: var(--gold);
+        border-color: var(--gold);
+        color: var(--base);
+      }
+      .primary:hover {
+        background: #ffdda4;
+      }
+      input::placeholder {
+        color: var(--muted);
+      }
+      label,
+      #info,
+      #status,
+      small {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      label {
+        display: grid;
+        gap: 4px;
+      }
+      label input,
+      label select {
+        color: var(--ink);
+        font-size: 14px;
+        min-height: 43px;
+      }
+      #count,
+      #clock,
+      #info {
+        font:
+          13px ui-monospace,
+          monospace;
+        font-variant-numeric: tabular-nums;
+        color: var(--muted);
+      }
+      #collection {
+        flex: 1 1 0;
+        min-height: 380px;
+        overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: #426067 transparent;
+        margin-top: 9px;
+        padding: 3px 8px 6px 3px;
+      }
+      #collection button {
+        width: 100%;
+        text-align: left;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: none;
+        border: 0;
+        color: #d4e5e2;
+        font-weight: 500;
+      }
+      #collection button:hover {
+        background: var(--panel);
+      }
+      #collection button[aria-pressed='true'] {
+        color: var(--mint);
+        background: #23474b;
+        font-weight: 700;
+      }
+      #collection button:before {
+        content: '';
+        width: 11px;
+        height: 11px;
+        border-radius: 3px;
+        background: var(--chip);
+        flex-shrink: 0;
+        transform: rotate(45deg);
+      }
+      h3,
+      #group,
+      summary {
+        font: 700 11px/1.5 system-ui;
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        color: var(--gold);
+        margin: 0;
+      }
+      h3 {
+        color: var(--muted);
+        margin: 17px 0 4px;
+        padding-left: 9px;
+      }
+      #collection section:first-child h3 {
+        margin-top: 2px;
+      }
+      summary {
+        margin: 4px 0 14px;
+        list-style: none;
+        cursor: default;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      #filter {
+        width: 100%;
+      }
+      #preview {
+        min-width: 0;
+      }
+      #preview > .bar {
+        margin-bottom: 14px;
+      }
+      #frame {
+        height: clamp(280px, 55vh, 890px);
+        position: relative;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        background: #08191e;
+        border: 1px solid #426068;
+        border-radius: 10px;
+      }
+      canvas {
+        display: block;
+        touch-action: none;
+        cursor: grab;
+      }
+      canvas:active {
+        cursor: grabbing;
+      }
+      #loading {
+        position: absolute;
+        padding: 12px 20px;
+        background: var(--base);
+        border-radius: 6px;
+        max-width: 90%;
+      }
+      #pad {
+        position: absolute;
+        bottom: 12px;
+        left: 12px;
+        display: grid;
+        grid-template-columns: repeat(3, 42px);
+        gap: 4px;
+      }
+      #pad button {
+        background: #10252ddd;
+        touch-action: none;
+        user-select: none;
+        font-size: 18px;
+        padding: 5px;
+      }
+      #pad button:active {
+        color: var(--gold);
+        background: var(--base);
+      }
+      #transport {
+        margin-top: 14px;
+      }
+      #play {
+        min-width: 86px;
+      }
+      #seek {
+        flex: 1;
+        min-width: 85px;
+        accent-color: var(--mint);
+        padding: 0;
+        cursor: pointer;
+        min-height: 32px;
+      }
+      #stops {
+        display: flex;
+        gap: 4px;
+        flex-wrap: wrap;
+        margin-top: 6px;
+      }
+      #stops button {
+        font-size: 13px;
+        flex: 1;
+        background: none;
+        border: 0;
+        border-bottom: 2px solid var(--line);
+        border-radius: 0;
+        color: var(--muted);
+        padding: 6px;
+      }
+      #stops button[aria-current='true'],
+      #stops button:hover {
+        color: var(--gold);
+        border-color: var(--gold);
+      }
+      #settings {
+        display: grid;
+        grid-template-columns: repeat(4,minmax(0,1fr)) minmax(110px,1fr) auto;
+        gap: 10px;
+        align-items: end;
+        margin: 18px 0;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+      }
+      #hint,
+      #status {
+        margin: 6px 0;
+        min-height: 1.4em;
+      }
+      #hint {
+        color: var(--mint);
+        font-size: 14px;
+      }
+      #status[data-error='true'] {
+        color: #ffae95;
+      }
+      @media (max-width: 1040px) {
+        main {
+          grid-template-columns: 212px minmax(0, 1fr);
+          gap: 16px;
+        }
+        #settings {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      @media (max-width: 800px) {
+        main {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+        }
+        aside {
+          border: 0;
+          padding: 0;
+        }
+        summary {
+          cursor: pointer;
+          padding: 10px;
+          background: var(--panel);
+          border-radius: 6px;
+          margin: 0 0 4px;
+        }
+        summary:after {
+          content: 'Browse ▾';
+        }
+        details[open] summary:after {
+          content: 'Close ▴';
+        }
+        #collection {
+          height: 35vh;
+          min-height: 190px;
+        }
+        #frame {
+          height: clamp(235px, 46svh, 520px);
+        }
+        header {
+          padding: 12px 0;
+          margin-bottom: 10px;
+        }
+        h1 {
+          font-size: 22px;
+        }
+        h2 {
+          font-size: 23px;
+        }
+        button,
+        select,
+        input {
+          min-height: 44px;
+        }
+        #controls {
+          gap: 6px;
+        }
+        #settings {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        #settings button {
+          grid-column: 1/-1;
+        }
+        #stops button {
+          min-width: 68px;
+        }
+        #clock {
+          font-size: 12px;
+        }
+        #transport {
+          gap: 6px;
+        }
+      }
+      @media (min-width: 801px) {
+        details {
+          display: flex;
+          flex-direction: column;
+          height: 100%;
+        }
+        details::details-content {
+          display: flex;
+          flex: 1 1 0;
+          flex-direction: column;
+          min-height: 0;
+        }
+        #collection {
+          height: clamp(420px, calc(55vh + 134px), 1020px);
+        }
+      }
+    </style>
+    <!-- import map -->
+  </head>
+  <body>
+    <header>
+      <h1>
+        <svg
+          width="32"
+          height="32"
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          aria-hidden="true"
+        >
+          <circle cx="16" cy="16" r="14" />
+          <ellipse cx="16" cy="16" rx="7" ry="14" />
+          <path d="M2 16h28M5 8Q16 13 27 8M5 24Q16 19 27 24" /></svg
+        >Round Windows <span>World Lab</span>
+      </h1>
+      <nav>
+        <a href="Director.html" target="_blank" rel="noopener">Director ↗</a
+        ><button id="save">Export PNG</button>
+      </nav>
+    </header>
+    <main>
+      <aside>
+        <details id="drawer" open>
+          <summary>World presets <span id="count"></span></summary>
+          <input
+            type="search"
+            id="filter"
+            placeholder="Find a world…"
+            aria-label="Search presets or categories"
+          />
+          <div id="collection"></div>
+        </details>
+      </aside>
+      <section id="preview" aria-label="World preview">
+        <div class="bar">
+          <div>
+            <div id="group">Connected world</div>
+            <h2 id="name">House to sea</h2>
+          </div>
+          <div class="row" id="controls">
+            <select id="mode" aria-label="Camera control">
+              <option value="route">Camera route</option>
+              <option value="walk">Walk</option>
+              <option value="fly">Fly</option>
+            </select>
+            <select aria-label="Frame format" id="format">
+              <option value="fill">Fit view</option>
+              <option value="wide">16:9</option>
+              <option value="vertical">9:16</option>
+              <option value="square">1:1</option>
+            </select>
+          </div>
+        </div>
+        <div id="frame">
+          <canvas id="view" tabindex="0" aria-label="3D environment"></canvas>
+          <div id="loading" role="status">Building landscape…</div>
+          <div id="pad" hidden>
+            <button data-key="KeyQ" aria-label="Lower">−</button
+            ><button data-key="KeyW" aria-label="Forward">↑</button
+            ><button data-key="KeyE" aria-label="Rise">+</button
+            ><button data-key="KeyA" aria-label="Left">←</button
+            ><button data-key="KeyS" aria-label="Back">↓</button
+            ><button data-key="KeyD" aria-label="Right">→</button>
+          </div>
+        </div>
+        <div id="transport" class="row">
+          <button id="play" class="primary">Play</button
+          ><button id="restart" title="Play from start" aria-label="Play from start">↺</button
+          ><input aria-label="Route position" id="seek" type="range" min="0" max="1" step=".0001" /><span
+            id="clock"
+          ></span>
+        </div>
+        <div id="stops" aria-label="Route stops"></div>
+        <p id="hint" hidden></p>
+        <div id="settings">
+          <label>Lighting<select id="mood"></select></label>
+          <label>Weather<select id="weather"></select></label>
+          <label
+            >Detail<select id="detail">
+              <option value="1">Light</option>
+              <option value="2" selected>Standard</option>
+              <option value="3">High</option>
+            </select></label
+          >
+          <label
+            >Playback<select id="speed">
+              <option value=".5">0.5×</option>
+              <option selected value="1">1×</option>
+              <option value="1.5">1.5×</option>
+              <option value="2">2×</option>
+            </select></label
+          >
+          <label
+            >World seed<input
+              id="seed"
+              type="number"
+              min="0"
+              max="2147483647"
+              step="1"
+              value="42"
+              required
+          /></label>
+          <button id="shuffle">New seed</button>
+        </div>
+        <div class="bar"><span id="info"></span><span id="status" role="status"></span></div>
+      </section>
+    </main>
+    <!-- license -->
+    <!-- program -->
+  </body>
+</html>

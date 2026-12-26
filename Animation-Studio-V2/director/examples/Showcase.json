@@ -1,0 +1,156 @@
+{
+  "version": 2,
+  "format": "vertical",
+  "shots": [
+    {
+      "world": "highwayOak",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "cut",
+      "mood": "goldenHour",
+      "weather": "wind"
+    },
+    {
+      "world": "victorianHouse",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "sunset",
+      "weather": "rain"
+    },
+    {
+      "world": "attic",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "candlelight",
+      "weather": "clear"
+    },
+    {
+      "world": "burialGround",
+      "camera": "worldRoute",
+      "duration": 6,
+      "transition": "crossfade",
+      "mood": "night",
+      "weather": "clear",
+      "tracks": {
+        "cue": [
+          [
+            0,
+            0
+          ],
+          [
+            0.8,
+            0.22
+          ],
+          [
+            2,
+            0.37
+          ],
+          [
+            4,
+            0.72
+          ],
+          [
+            5.4,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "world": "excavationSite",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "goldenHour",
+      "weather": "dust"
+    },
+    {
+      "world": "castle",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "morning",
+      "weather": "clear",
+      "crowd": 6
+    },
+    {
+      "world": "throneRoom",
+      "camera": "castRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "candlelight",
+      "weather": "clear",
+      "actor": "vera",
+      "action": "think",
+      "framing": "full"
+    },
+    {
+      "world": "workplace",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "fluorescent",
+      "weather": "clear"
+    },
+    {
+      "world": "trainStation",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "morning",
+      "weather": "overcast"
+    },
+    {
+      "world": "suspensionBridge",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "sunset",
+      "weather": "clear"
+    },
+    {
+      "world": "policeInterior",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "night",
+      "weather": "storm"
+    },
+    {
+      "world": "snowyNeighborhood",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "morning",
+      "weather": "snow"
+    },
+    {
+      "world": "sailingShip",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "goldenHour",
+      "weather": "wind"
+    },
+    {
+      "world": "shipDeck",
+      "camera": "castRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "morning",
+      "weather": "storm",
+      "actor": "nico",
+      "action": "point"
+    },
+    {
+      "world": "captainsCabin",
+      "camera": "worldRoute",
+      "duration": 4,
+      "transition": "crossfade",
+      "mood": "candlelight",
+      "weather": "clear"
+    }
+  ]
+}

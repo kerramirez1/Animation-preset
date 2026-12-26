@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camera Lab · 52 Presets</title>
+<!-- modules -->
+<style>
+*{box-sizing:border-box}body{background:#101e24;color:#fbefd7;margin:0;font:15px/1.5 system-ui,sans-serif}
+main{width:min(94%,1440px);margin:auto;padding:24px 0}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a{color:#ffd78a}small,label{font:700 12px/1.6 monospace;letter-spacing:1px;text-transform:uppercase;color:#add0c7}
+h1{font:500 clamp(30px,4vw,52px)/1.14 Georgia,serif;margin:6px 0 18px}
+article{display:grid;grid-template-columns:minmax(0,1fr) 327px;gap:22px}
+aside,section{background:#1b3139;border:1px solid #375057;border-radius:14px;padding:18px;min-width:0}
+.badge{color:#83e8cc;font:500 13px monospace}#preset-id{color:#ffd38a;font:17px monospace}aside{display:flex;flex-direction:column;gap:10px}
+#mat{background:#0c171e;position:relative;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);display:grid;place-items:center;overflow:hidden;border-radius:9px;height:clamp(280px,59vh,810px)}
+canvas{display:block}button,select,input{font:600 14px system-ui,sans-serif;color:inherit;background:#10252c;border:1px solid #507075;padding:10px;border-radius:7px;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:#e2b659}button:focus-visible,select:focus-visible{outline:2px solid orange}
+.primary{background:#ffd38a;color:#14272a;border-color:#ffd38a}#slider{width:100%;padding:0;accent-color:#ffce80;margin:18px 0}
+output{font:600 13px monospace;color:#ffdc9c}p{margin:0;min-height:43px}pre{margin:0;color:#d1eddd;font:12px/1.55 monospace;background:#102128;white-space:pre-wrap;overflow-wrap:anywhere;padding:10px;border-radius:5px}#status{color:#ffcf94}
+#safe{pointer-events:none;position:absolute;inset:0;margin:auto;overflow:hidden}
+#safe::before{content:"";position:absolute;inset:10% 16% 21% 8%;border:1px dashed #ffdc83aa;box-shadow:0 0 0 100vmax #050d1433}
+@media(max-width:860px){article{grid-template-columns:1fr}#mat{height:60vh;height:min(61svh,150vw)}section,aside{padding:10px}}
+</style></head><body><main>
+<header><div><small>Three.js  /  52 presets</small><h1>Camera Lab</h1></div><span class="badge">● &nbsp; Offline preview</span></header>
+<article><section><div id="mat"><div id="safe" hidden aria-hidden="true"></div></div><div id="status" role="status">Inihahanda ang camera…</div>
+<input id="slider" aria-label="Oras" type="range" min="0" max="1" step=".0001" value="0">
+<nav><button class="primary" id="play">▶ Simulan</button><button id="reset">Ulit</button><output id="read"></output><button id="save">I-save ang PNG</button></nav>
+</section><aside>
+<label for="move">Galaw ng camera</label><select id="move"></select>
+<div class="row"><button id="prev">← Nakaraan</button><output id="count"></output><button id="next">Susunod →</button></div>
+<strong id="preset-id"></strong><p id="note"></p><div class="row"><label for="duration">Segundo</label><input type="number" min="0.15" max="60" step="0.05" value="5" id="duration"></div>
+<div class="row"><select id="aspect" aria-label="Format"><option value="tall" selected>9:16 · Reels</option><option value="wide">16:9</option><option value="square">1:1</option></select>
+<button id="grid" aria-pressed="true">Grid · On</button></div>
+<small id="safeNote">Sa Reels, panatilihin ang mukha, kamay at teksto sa loob ng dilaw na guhit. I-off ang Grid para itago ang gabay.</small>
+<label><input type="checkbox" id="reverse"> Baligtarin</label>
+<label><input type="checkbox" id="ramp"> Speed ramp</label>
+<small>Code para sa sariling scene</small><pre id="code"></pre><button id="copy">Kopyahin ang code</button>
+</aside></article></main><!-- notice --><!-- program --></body></html>

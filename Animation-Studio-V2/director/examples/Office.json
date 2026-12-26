@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "format": "vertical",
+  "shots": [
+    {"actor":"nico","action":"walkTravel","camera":"follow","framing":"full","travel":[1.8,0],"duration":2.2},
+    {"actor":"nico","action":"openDoor","camera":"cinematicDrift","duration":1.4,"transition":"objectWipe"},
+    {"actor":"nico","action":"usePhone","camera":"pushAndDrift","duration":2.1,"transition":"matchCut","tracks":{"gaze":[[0,0],[0.4,-0.4],[1.7,0.3]],"expression":[[0,"bored"],[1.4,"confused"]]}},
+    {"actor":"nico","action":"pressButton","camera":"insert","duration":1.2,"transition":"whipPan","overlap":0.23},
+    {"actor":"nico","action":"doubleTake","camera":"reactionCutIn","expression":"shock","duration":1.1,"transition":"cut"},
+    {"actor":"nico","action":"stepBack","camera":"extremePullOut","duration":2.6,"transition":"matchCut","ramp":"decelerate"}
+  ]
+}

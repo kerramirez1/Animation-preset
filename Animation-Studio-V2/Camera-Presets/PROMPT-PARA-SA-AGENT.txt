@@ -1,0 +1,13 @@
+Gamitin ang Camera-Kit.mjs at CAMERA-MOVES.md para sa camera movement ng ibibigay kong Three.js animation. Camera lang ang saklaw ng pack na ito. Panatilihin ang kasalukuyang scene, geometry, lighting, mga tauhan, props at timing ng project. Ang lab/markers.mjs at Camera-Lab.html ay pang-preview lang.
+
+Camera plan ko, sa sariling salita o shot list = [ilagay dito]
+Script at voice-over cues = [ilagay dito]
+Timing, fps at aspect ratio = [ilagay dito]
+Mga subject, anchor at gustong makita = [ilagay dito]
+
+1. Sa workflow v32, ako ang magbibigay ng camera plan. Huwag humingi o maghanap ng reference video. Kapag wala pang plano, hingin ito pagkatapos ng voice-over at script bago pumili ng final set sa Phase 3. Sa Phase 4, i-check ang simula, gitna at dulo laban sa plano at aktuwal na set. Gumawa ng maikling shot plan. Itala ang segundo, subject, anchor, galaw, target, FOV at dahilan ng pagbabago ng framing. Suriin ang units, direksiyon, sukat at pivot ng subject.
+2. Basahin ang STORY-CAMERA.md. Iangkop ang ID ng movement() sa hinihingi kong galaw at sa espasyo ng set. Hintayin ang approval ng buong blueprint bago mag-production. Para sa tuloy-tuloy na paglipat, gumamit ng createRig() o sequence() na may overlap. Itala ang dahilan at frame ng bawat cut at close-up. Kapag nasa Animation-Studio-V2, sundin ang AI-PRODUCTION-RULES.md at gamitin ang code-driven Episode-Flow na may cameraPolicy na story. Ayusin ang preflight failures bago mag-deliver.
+3. Sa umaandar na subject, gamitin ang world position ng base o stable marker bilang anchor. Sa pagliko, gamitin ang headingShot(). Sa custom path, gamitin ang railShot(). Nasa examples/camera.mjs ang apat na halimbawa.
+4. Gumamit ng iisang oras na frame/fps. I-update muna ang pose, saka ang camera. Iwasan ang dobleng transform at biglang pagbalik sa unang key. Huwag baguhin ang scale ng subject para lang magkasya sa frame.
+5. I-check ang framing ng mukha, kamay, teksto at aksiyon sa target ratio. Suriin ang near plane, harang, bilis ng pan, paglipat ng focus at continuity sa lahat ng overlap. Ayusin ang ruta kung kailangang umiwas sa sagabal. Huwag maglagay ng panibagong color grading o palitan ang scene.
+6. Ibigay ang camera code, shot plan at maikling preview ayon sa hinihingi ng project. Iulat ang mga aktuwal na nasubukan at anumang limitasyon.

@@ -1,0 +1,80 @@
+[
+  {
+    "category": "formations",
+    "id": "queueLine",
+    "source": "production/plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "formations",
+    "id": "armyFormation",
+    "source": "production/plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "formations",
+    "id": "marketCrowd",
+    "source": "production/plan.mjs",
+    "keywords": [],
+    "nameTerms": "palengke tindahan",
+    "capability": "registered"
+  },
+  {
+    "category": "formations",
+    "id": "surroundCharacter",
+    "source": "production/plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "formations",
+    "id": "audienceRows",
+    "source": "production/plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "formations",
+    "id": "panicScatter",
+    "source": "production/plan.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "formations",
+    "id": "groupReaction",
+    "source": "production/plan.mjs",
+    "polish": {
+      "use": "Use response surprise with time and lookAt. Leave room for a step back.",
+      "check": "Check sight lines and keep foreground speakers readable.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "reaksyon",
+      "bisita",
+      "gulat",
+      "crowd",
+      "stagger"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "formations",
+    "id": "streetPedestrians",
+    "source": "production/plan.mjs",
+    "polish": {
+      "use": "Place a walking lane behind the cast.",
+      "check": "Review crossings and occlusion.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "naglalakad",
+      "kalye",
+      "background"
+    ],
+    "nameTerms": "kalsada kalye",
+    "capability": "registered"
+  }
+]

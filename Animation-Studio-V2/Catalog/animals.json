@@ -1,0 +1,224 @@
+[
+  {
+    "category": "animals",
+    "id": "dog",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "nameTerms": "aso",
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "cat",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "nameTerms": "pusa",
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "rabbit",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "chicken",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "nameTerms": "manok",
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "pig",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "cow",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "goat",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "horse",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "nameTerms": "kabayo",
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "carabao",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "lion",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "tiger",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "elephant",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "monkey",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "bear",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "eagle",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "pigeon",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "crow",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "duck",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "fish",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "nameTerms": "isda",
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "shark",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "dolphin",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "whale",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "snake",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "crocodile",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "lizard",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "butterfly",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "bee",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "mosquito",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "dragon",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "griffin",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "animals",
+    "id": "giant",
+    "source": "production/animals.mjs",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

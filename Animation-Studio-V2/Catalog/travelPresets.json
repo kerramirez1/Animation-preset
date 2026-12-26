@@ -1,0 +1,267 @@
+[
+  {
+    "category": "travelPresets",
+    "id": "followThroughDoor",
+    "source": "world/connection-plan.mjs",
+    "cue": "Sundan ang tauhan sa bukas na pinto sa pagitan ng dalawang lugar.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "route + traveler",
+      "mobile": "9:16 with connected locations and a clear travel path",
+      "anchors": "route and traveler",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "followThroughDoor",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "pinto pintuan",
+    "capability": "registered"
+  },
+  {
+    "category": "travelPresets",
+    "id": "continuousTracking",
+    "source": "world/connection-plan.mjs",
+    "cue": "Ipagpatuloy ang biyahe sa susunod na lugar nang walang putol.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "route + traveler",
+      "mobile": "9:16 with connected locations and a clear travel path",
+      "anchors": "route and traveler",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "continuousTracking",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "sundan sabayan",
+    "capability": "registered"
+  },
+  {
+    "category": "travelPresets",
+    "id": "vehicleTravel",
+    "source": "world/connection-plan.mjs",
+    "cue": "I-anchor ang camera sa sasakyan sa mahabang lakbay.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "route + traveler",
+      "mobile": "9:16 with connected locations and a clear travel path",
+      "anchors": "route and traveler",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "vehicleTravel",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "travelPresets",
+    "id": "droneTransition",
+    "source": "world/connection-plan.mjs",
+    "cue": "Umakyat sa aerial para pagdugtungin ang malalayong tanawin.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "route + traveler",
+      "mobile": "9:16 with connected locations and a clear travel path",
+      "anchors": "route and traveler",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "droneTransition",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "travelPresets",
+    "id": "bridgeCrossing",
+    "source": "world/connection-plan.mjs",
+    "cue": "Habang tumatawid, panatilihin ang rail at kabilang dulo bilang gabay.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "route + traveler",
+      "mobile": "9:16 with connected locations and a clear travel path",
+      "anchors": "route and traveler",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "bridgeCrossing",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "tulay",
+    "capability": "registered"
+  },
+  {
+    "category": "travelPresets",
+    "id": "diveUnderwater",
+    "source": "world/connection-plan.mjs",
+    "cue": "Gamitin kapag susundan pa ang bagay sa ilalim ng tubig. Tiyaking may underwater set.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "route + traveler",
+      "mobile": "9:16 with connected locations and a clear travel path",
+      "anchors": "route and traveler",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "diveUnderwater",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "travelPresets",
+    "id": "overMountainReveal",
+    "source": "world/connection-plan.mjs",
+    "cue": "Umangat lampas sa burol o gilid para ibunyag ang lambak.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "route + traveler",
+      "mobile": "9:16 with connected locations and a clear travel path",
+      "anchors": "route and traveler",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "overMountainReveal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "bundok",
+    "capability": "registered"
+  },
+  {
+    "category": "travelPresets",
+    "id": "aroundCornerReveal",
+    "source": "world/connection-plan.mjs",
+    "cue": "Sundan ang pagliko papunta sa susunod na silid. Bantayan ang pader.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "route + traveler",
+      "mobile": "9:16 with connected locations and a clear travel path",
+      "anchors": "route and traveler",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "aroundCornerReveal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "travelPresets",
+    "id": "hiddenTransition",
+    "source": "world/connection-plan.mjs",
+    "cue": "Gamitin ang frame ng gusali bilang takip sa paglipat. Iwasang takpan ang mukha sa landing.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "route + traveler",
+      "mobile": "9:16 with connected locations and a clear travel path",
+      "anchors": "route and traveler",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "hiddenTransition",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "category": "portraits",
+    "id": "jade",
+    "source": "src/lantern.mjs",
+    "preview": "Previews/Lantern-Court.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "portraits",
+    "id": "ember",
+    "source": "src/lantern.mjs",
+    "preview": "Previews/Lantern-Court.jpg",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

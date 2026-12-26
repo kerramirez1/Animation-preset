@@ -1,0 +1,35 @@
+{
+  "title": "From the mountain pass to the reef",
+  "locations": [
+    "forest",
+    "mountains",
+    "coastalVillage",
+    "beach",
+    "openSea",
+    "coralReef"
+  ],
+  "connections": [
+    "mountainPassConnector",
+    {
+      "type": "mountainPassConnector",
+      "travel": "droneTransition"
+    },
+    {
+      "type": "ruralRoadConnector",
+      "travel": "aroundCornerReveal"
+    },
+    "shorelineConnector",
+    "underwaterConnector"
+  ],
+  "seed": 96,
+  "lighting": "morning",
+  "weather": "clear",
+  "duration": 44,
+  "fps": 30,
+  "sequence": [
+    {
+      "time": 0,
+      "camera": "worldRoute"
+    }
+  ]
+}

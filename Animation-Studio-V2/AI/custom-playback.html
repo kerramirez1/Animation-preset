@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="studio-build" content="BUILD_ID" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>
+    Camera review | Soundings / TAKE
+  </title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #101621;
+      color: #f4f6f9;
+      font: 16px system-ui;
+      margin: 0;
+      display: grid;
+      min-height: 100dvh;
+      place-items: center;
+    }
+    main {
+      width: min(94vw, 420px);
+      padding: 12px 0;
+    }
+    header,
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    header {
+      margin: 4px 2px 12px;
+      font-weight: 650;
+    }
+    small {
+      color: #87e2c5;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+    canvas {
+      max-height: 73dvh;
+      max-width: 100%;
+      width: auto;
+      display: block;
+      margin: auto;
+      border-radius: 10px;
+    }
+    button {
+      color: inherit;
+      background: #25324a;
+      border: 1px solid #43516a;
+      border-radius: 8px;
+      padding: 10px;
+      font-weight: 600;
+      min-width: 56px;
+    }
+    button[aria-pressed='true'],
+    #play {
+      background: #89edcc;
+      color: #102321;
+    }
+    button:disabled {
+      opacity: 0.45;
+    }
+    input {
+      width: 100%;
+      margin: 16px 0;
+      accent-color: #89edcc;
+    }
+    output {
+      font: 14px monospace;
+    }
+    p {
+      color: #c7d0e0;
+      font-size: 14px;
+      margin: 10px 0;
+    }
+  </style>
+  <main>
+    <header>Soundings / TAKE <small>OFFLINE REVIEW / 24 FPS</small></header>
+    <canvas width="360" height="640" aria-label="Animation preview"></canvas>
+    <input id="scrub" type="range" min="0" max="LAST" value="0" aria-label="Frame" disabled />
+    <footer>
+      <button id="play" disabled>Play</button><button id="fast" aria-pressed="true">1x</button
+      ><button id="slow" aria-pressed="false">0.5x</button><output></output>
+    </footer>
+    <p role="status">Loading frames...</p>
+  </main>
+  <script>
+    const frames = FRAMEDATA,
+      ctx = document.querySelector('canvas').getContext('2d'),
+      get = (id) => document.getElementById(id),
+      play = get('play'),
+      slider = get('scrub'),
+      note = document.querySelector('p'),
+      o = document.querySelector('output');
+    let speed = 1,
+      handle,
+      start,
+      i = 0;
+    const images = frames.map((src) => {
+      const img = new Image();
+      img.src = src;
+      return img;
+    });
+    function draw(n) {
+      i = n;
+      ctx.drawImage(images[i], 0, 0);
+      slider.value = i;
+      o.value = (i / 24).toFixed(2) + ' s / frame ' + i;
+      note.textContent =
+        i === frames.length - 1 ? 'End of review' : 'Drag to inspect a frame or play at half speed.';
+    }
+    function stop() {
+      cancelAnimationFrame(handle);
+      handle = 0;
+      play.textContent = 'Play';
+    }
+    function tick(t) {
+      let n = Math.max(0, Math.floor((t - start) * 0.024 * speed));
+      draw(Math.min(n, frames.length - 1));
+      if (n >= frames.length) stop();
+      else handle = requestAnimationFrame(tick);
+    }
+    function run() {
+      if (i === frames.length - 1) draw(0);
+      start = performance.now() - (i * 1000) / 24 / speed;
+      play.textContent = 'Pause';
+      handle = requestAnimationFrame(tick);
+    }
+    play.onclick = () => (handle ? stop() : run());
+    slider.oninput = () => {
+      stop();
+      draw(+slider.value);
+    };
+    for (const [id, v] of [
+      ['fast', 1],
+      ['slow', 0.5],
+    ])
+      get(id).onclick = () => {
+        speed = v;
+        get('fast').setAttribute('aria-pressed', v === 1);
+        get('slow').setAttribute('aria-pressed', v === 0.5);
+        if (handle) {
+          stop();
+          run();
+        }
+      };
+    Promise.all(images.map((x) => x.decode()))
+      .then(() => {
+        draw(0);
+        slider.disabled = play.disabled = false;
+      })
+      .catch(() => (note.textContent = 'Could not decode the review. Open the standalone episode.'));
+  </script>
+</html>

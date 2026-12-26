@@ -1,0 +1,35 @@
+{
+  "title": "From home to the hospital",
+  "locations": [
+    "simpleHouse",
+    "philippineProvince",
+    "palengke",
+    "jeepneyTerminal",
+    "city",
+    "hospital",
+    "emergencyRoom"
+  ],
+  "seed": 42,
+  "lighting": "morning",
+  "weather": "clear",
+  "duration": 52,
+  "fps": 30,
+  "connections": [
+    "auto",
+    {
+      "type": "ruralRoadConnector",
+      "travel": "continuousTracking"
+    },
+    "streetConnector",
+    "bridgeConnector",
+    "doorConnector",
+    "hallwayConnector"
+  ],
+  "sequence": [
+    {
+      "time": 0,
+      "camera": "worldRoute",
+      "aperture": 0.25
+    }
+  ]
+}

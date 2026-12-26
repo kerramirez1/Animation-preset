@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "title": "Nico · A second look",
+  "world": "farmland",
+  "lighting": "morning",
+  "weather": "clear",
+  "seed": 42,
+  "fps": 30,
+  "duration": 14,
+  "characters": [
+    {
+      "id": "nico",
+      "at": [
+        0,
+        0,
+        0.85
+      ],
+      "costume": "student",
+      "accessories": [
+        "backpack"
+      ]
+    }
+  ],
+  "sequence": [
+    {
+      "time": 0,
+      "camera": "reactionCloseup",
+      "action": "lookLeft",
+      "emotion": "curious",
+      "duration": 1.35
+    },
+    {
+      "time": 1.35,
+      "action": "lookRight",
+      "emotion": "shock",
+      "duration": 1.15
+    },
+    {
+      "time": 2.5,
+      "camera": "cinematicDrift",
+      "action": "turnAround",
+      "emotion": "smile",
+      "duration": 2,
+      "blend": 1.2
+    },
+    {
+      "time": 4.5,
+      "camera": "cinematicDrift",
+      "action": "walkAway",
+      "direction": "back",
+      "move": [
+        0,
+        0,
+        -0.85
+      ],
+      "duration": 2.5
+    },
+    {
+      "time": 7,
+      "camera": "orbit",
+      "action": "listen",
+      "direction": "backRight",
+      "emotion": "curious",
+      "duration": 6,
+      "cut": true
+    },
+    {
+      "time": 10,
+      "direction": "backLeft",
+      "emotion": "smile"
+    },
+    {
+      "time": 13,
+      "camera": "reactionCloseup",
+      "direction": "front",
+      "action": "wave",
+      "emotion": "grin",
+      "cut": true
+    }
+  ]
+}

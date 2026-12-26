@@ -1,0 +1,368 @@
+[
+  {
+    "category": "vehicles",
+    "id": "sedan",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "suv",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "jeepney",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "deliveryVan",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "cargoTruck",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "nameTerms": "kargamento",
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "bus",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "policeCar",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "nameTerms": "pulis kotse sasakyan",
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "ambulance",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "fireTruck",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "nameTerms": "apoy sunog",
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "excavator",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "bulldozer",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "crane",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "steamTrain",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "nameTerms": "tren",
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "passengerTrain",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "nameTerms": "tren",
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "cargoTrain",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "nameTerms": "kargamento tren",
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "horseCarriage",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "nameTerms": "kabayo",
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "woodenWagon",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "motorcycle",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "bicycle",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "tricycle",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "pedicab",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "fishingBoat",
+    "source": "production/vehicles.mjs",
+    "anchors": [
+      "deckCenter",
+      "shipBow",
+      "shipStern"
+    ],
+    "polish": {
+      "use": "Measure the hull at the waterline and plan an elevated route.",
+      "check": "Check draft, deck, sail and visible water.",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [],
+    "nameTerms": "bangka",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "vehicles",
+    "id": "yacht",
+    "source": "production/vehicles.mjs",
+    "anchors": [
+      "deckCenter",
+      "shipBow",
+      "shipStern"
+    ],
+    "polish": {
+      "use": "Measure the hull at the waterline and plan an elevated route.",
+      "check": "Check draft, deck, sail and visible water.",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "vehicles",
+    "id": "sailingShip",
+    "source": "production/vehicles.mjs",
+    "anchors": [
+      "deckCenter",
+      "shipBow",
+      "shipStern"
+    ],
+    "polish": {
+      "use": "Measure the hull at the waterline and plan an elevated route.",
+      "check": "Check draft, deck, sail and visible water.",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [],
+    "nameTerms": "barko sasakyang pandagat",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "vehicles",
+    "id": "banca",
+    "source": "production/vehicles.mjs",
+    "anchors": [
+      "deckCenter",
+      "shipBow",
+      "shipStern"
+    ],
+    "polish": {
+      "use": "Measure the hull at the waterline and plan an elevated route.",
+      "check": "Check draft, deck, sail and visible water.",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "vehicles",
+    "id": "airplane",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "nameTerms": "eroplano",
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "helicopter",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "vehicles",
+    "id": "hotAirBalloon",
+    "source": "production/vehicles.mjs",
+    "polish": {
+      "use": "Follow a measured road with move and duration.",
+      "check": "Clear pedestrians, doors and sight lines.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [],
+    "capability": "registered"
+  }
+]

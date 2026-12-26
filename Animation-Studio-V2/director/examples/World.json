@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "format": "vertical",
+  "shots": [
+    { "world": "journey", "seed": 42, "camera": "worldRoute", "duration": 30, "transition": "cut" }
+  ]
+}

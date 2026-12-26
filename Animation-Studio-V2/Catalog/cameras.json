@@ -1,0 +1,4440 @@
+[
+  {
+    "category": "cameras",
+    "id": "worldRoute",
+    "source": "world/routes.mjs",
+    "cue": "Para sa built-in na tanawin ng lugar. Magbigay ng focus kung kailangang kitang-kita ang isang tao.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "worldRoute",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "push",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Lapitan ang taong may hawak na mahalagang papel. Panatilihing kita ang papel.",
+    "direction": {
+      "mode": "slowPush",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1.5–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Ease toward a clear clue. Avoid cropping the hand or moving through scenery.",
+      "example": {
+        "time": 0,
+        "camera": "push",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "slowPush"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "pull",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Umatras kapag ang susunod na impormasyon ay nasa labas ng kasalukuyang frame.",
+    "direction": {
+      "mode": "slowPullback",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Land on context. Avoid retreating through a wall or losing the subject.",
+      "example": {
+        "time": 0,
+        "camera": "pull",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "slowPullback"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "zoom",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Palakihin ang screen ng telepono kapag kailangang manatili sa iisang puwesto.",
+    "direction": {
+      "mode": "slowPush",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1.5–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Ease toward a clear clue. Avoid cropping the hand or moving through scenery.",
+      "example": {
+        "time": 0,
+        "camera": "zoom",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "slowPush"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "punch",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Bigyang-diin ang pindutan sa sandali ng pagpindot. Ibalik agad ang konteksto.",
+    "direction": {
+      "mode": "slowPush",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1.5–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Ease toward a clear clue. Avoid cropping the hand or moving through scenery.",
+      "example": {
+        "time": 0,
+        "camera": "punch",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "slowPush"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "dollyZoom",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Para sa biglang pagkabigla habang nagbabago ang perspektiba. Iwasan sa normal na usapan.",
+    "direction": {
+      "mode": "slowPush",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1.5–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Ease toward a clear clue. Avoid cropping the hand or moving through scenery.",
+      "example": {
+        "time": 0,
+        "camera": "dollyZoom",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "slowPush"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "arc",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Lumihis nang kaunti para maghiwalay ang magkapatong na silhouette.",
+    "direction": {
+      "mode": "gentleArc",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "3–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Check foreground parallax. Avoid circling past a face or wall.",
+      "example": {
+        "time": 0,
+        "camera": "arc",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "gentleArc"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "orbit",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Kung buong bagay ang kailangang siyasatin, umikot sa prop na buo ang likod.",
+    "direction": {
+      "mode": "gentleArc",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "3–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Check foreground parallax. Avoid circling past a face or wall.",
+      "example": {
+        "time": 0,
+        "camera": "orbit",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "gentleArc"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "ikot palibot",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "crane",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Mula sa tanawin ng bangin, bumaba patungo sa gawain sa tulay.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "crane",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "rise",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Mula sa tauhan, itaas ang kuha para ipakita ang layout ng lugar.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "rise",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "follow",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Para sa maikling lakad sa gilid. I-anchor sa gumagalaw na base.",
+    "direction": {
+      "mode": "dampedFollow",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": ".38 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "avoid": "Choose stable body centers. Avoid following a bobbing head.",
+      "example": {
+        "time": 0,
+        "camera": "follow",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "dampedFollow"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "chase",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Sundan ang takbo ng sasakyan. Mag-iwan ng espasyo sa harap.",
+    "direction": {
+      "mode": "actionTracking",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": ".30 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "avoid": "Leave room ahead of travel. Avoid using this response for dialogue.",
+      "example": {
+        "time": 0,
+        "camera": "chase",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "actionTracking"
+        }
+      }
+    },
+    "keywords": [
+      "paghabol",
+      "pursuit"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "lead",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Kapag papalapit ang sasakyan o tao, umatras kasabay nito.",
+    "direction": {
+      "mode": "dampedFollow",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": ".38 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "avoid": "Choose stable body centers. Avoid following a bobbing head.",
+      "example": {
+        "time": 0,
+        "camera": "lead",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "dampedFollow"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "low",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ipakita ang awtoridad ng tauhan mula sa ibaba. Bantayan ang baba at mata.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "low",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "overhead",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Kapag mahalaga ang ayos ng mesa, telepono at kamay.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "overhead",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "insert",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ipakita ang nababasang headline o mahalagang detalye. Prop ang focus.",
+    "direction": {
+      "mode": "detailInsert",
+      "framing": "reaction",
+      "subjects": "1 prop",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "image or measured local socket",
+      "duration": ".8–2 s",
+      "transition": "Motivated cut with reason, then hold",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Measure a visible prop socket. Avoid framing the whole actor instead of the clue.",
+      "example": {
+        "time": 0,
+        "camera": "insert",
+        "focus": "painting",
+        "framing": "reaction",
+        "motion": {
+          "mode": "detailInsert",
+          "anchor": "image",
+          "coverage": 0.55
+        }
+      }
+    },
+    "keywords": [
+      "pagsusuri",
+      "ng",
+      "ebidensiya",
+      "tumitingin",
+      "sa",
+      "painting",
+      "evidence",
+      "detail",
+      "inspection"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "handheld",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Bahagyang paggalaw sa tensiyong usapan. Iwasan ang pagyanig sa teksto.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "handheld",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "roll",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Magpahiwatig ng pagkawala ng balanse sa bagyo. Ibalik ang horizon pagkaraan.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "roll",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "rack",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ilipat ang talas mula bagay papunta sa tao nang nakapirmi ang komposisyon.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "rack",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "pan",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ilipat ang tingin mula mesa patungo sa pinto, sa iisang pivot.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "pan",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "tilt",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Sundan pataas ang patayong bahagi ng makina mula sa base.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "tilt",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "truck",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Dumulas sa tabi ng riles para gumalaw ang foreground laban sa background.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "truck",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "pedestal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Itaas ang viewpoint para makita ang deck nang hindi tumitingala.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "pedestal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "dialogue",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Dalawang nakapirming kausap. Ibigay ang partner sa target.",
+    "direction": {
+      "mode": "locked",
+      "framing": "dialogue",
+      "subjects": "2",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "both character roots",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Hold both sight lines. Avoid a moving exchange outside the planned frame.",
+      "example": {
+        "time": 0,
+        "camera": "dialogue",
+        "focus": "nico",
+        "framing": "dialogue",
+        "motion": {
+          "mode": "locked"
+        },
+        "include": [
+          "aya"
+        ],
+        "target": "aya"
+      }
+    },
+    "keywords": [
+      "static",
+      "dialogue",
+      "tahimik",
+      "na",
+      "eksena",
+      "usapan"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "shoulder",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Maglagay ng balikat sa gilid para sa lalim. Panatilihing kita ang mga mukha.",
+    "direction": {
+      "mode": "locked",
+      "framing": "dialogue",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Hold both sight lines. Avoid a moving exchange outside the planned frame.",
+      "example": {
+        "time": 0,
+        "camera": "shoulder",
+        "focus": "nico",
+        "framing": "dialogue",
+        "motion": {
+          "mode": "locked"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "door",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Dumaan sa nakabukas na pinto kung may totoong silid sa kabila.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "door",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "pinto pintuan",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "reveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Lumampas sa gilid ng pintuan bago ipakita ang tao. Iwasang tumama sa mata ang poste.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "reveal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [
+      "dramatic",
+      "reveal",
+      "pagbubunyag"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "pov",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ipakita ang binabasa ng tauhan mula sa taas ng mata. Ituon sa bagay.",
+    "direction": {
+      "mode": "locked",
+      "framing": "dialogue",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Hold both sight lines. Avoid a moving exchange outside the planned frame.",
+      "example": {
+        "time": 0,
+        "camera": "pov",
+        "focus": "nico",
+        "framing": "dialogue",
+        "motion": {
+          "mode": "locked"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "sweep",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Mabilis na lipat papunta sa aksidente. Pahabain ang galaw kapag bumagsak sa speed check.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "sweep",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "cinematicDrift",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Marahang galaw habang tahimik ang kalye. Maglaan ng oras para mabasa ang lugar.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "cinematicDrift",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "pushAndDrift",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Lumapit sa lugar at dumulas nang kaunti para ilantad ang pangalawang detalye.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "pushAndDrift",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "pullAndDrift",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Umatras mula sa opisina, saka manatili sa labas habang nagpapatuloy ang salaysay.",
+    "direction": {
+      "mode": "slowPullback",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Land on context. Avoid retreating through a wall or losing the subject.",
+      "example": {
+        "time": 0,
+        "camera": "pullAndDrift",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "slowPullback"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "extremePullOut",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Kapag sukat ng buong highway ang punto. Gamitin ang extreme framing sa dulo.",
+    "direction": {
+      "mode": "slowPullback",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Land on context. Avoid retreating through a wall or losing the subject.",
+      "example": {
+        "time": 0,
+        "camera": "extremePullOut",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "slowPullback"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "verticalFollow",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Sundan ang pagbuhos o pagbagsak pababa hanggang sa landing.",
+    "direction": {
+      "mode": "actionTracking",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": ".30 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "avoid": "Leave room ahead of travel. Avoid using this response for dialogue.",
+      "example": {
+        "time": 0,
+        "camera": "verticalFollow",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "actionTracking"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "subjectSwitch",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Kapag lilipat mula sa riles sa nakaupong tao, panatilihin ang direksiyon ng tingin.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "subjectSwitch",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "focusAndPush",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Mula sa dokumento papunta sa reaksiyon ng may hawak. I-check ang focus distance.",
+    "direction": {
+      "mode": "slowPush",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1.5–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Ease toward a clear clue. Avoid cropping the hand or moving through scenery.",
+      "example": {
+        "time": 0,
+        "camera": "focusAndPush",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "slowPush"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "windowThrough",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Idaan ang camera sa mismong opening. Sukatin muna ang lapad at lalim.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "windowThrough",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "bintana",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "undergroundReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ibaba sa cutaway para ipakita ang nasa ilalim ng lupa.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "undergroundReveal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "orbitPullOut",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Palawakin ang tanaw ng barko habang nagbabago ang anggulo.",
+    "direction": {
+      "mode": "gentleArc",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "3–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Check foreground parallax. Avoid circling past a face or wall.",
+      "example": {
+        "time": 0,
+        "camera": "orbitPullOut",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "gentleArc"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "ikot palibot",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "orbitPushIn",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Lumapit sa crew sa arko kung may kailangang lampasang gilid ng barko.",
+    "direction": {
+      "mode": "gentleArc",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "3–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Check foreground parallax. Avoid circling past a face or wall.",
+      "example": {
+        "time": 0,
+        "camera": "orbitPushIn",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "gentleArc"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "ikot palibot",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "aerialSweep",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ipakita ang lawak ng bagyo mula sa itaas habang tumatawid sa lugar.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "aerialSweep",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "impactShake",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Gamitin lang sa mismong tama, pagkatapos ay pakalmahin agad ang camera.",
+    "direction": {
+      "mode": "impactShake",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "0.5–1 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Use a single motivated impulse. Avoid sustained shake or repeated impacts.",
+      "example": {
+        "time": 0,
+        "camera": "impactShake",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "impactShake"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "floatingCamera",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Maikling pag-ugoy sa dagat. Huwag doblehin kung umaalon na ang rig.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "floatingCamera",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "snapZoomOut",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Mabilis na ibunyag ang panganib sa mas malawak na frame. Maglaan ng settle.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "snapZoomOut",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "reactionCutIn",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Bigyang-diin ang resulta sa mukha. Markahan ang cut kung talagang may edit.",
+    "direction": {
+      "mode": "reaction",
+      "framing": "reaction",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": ".7–2 s",
+      "transition": "Motivated cut with reason, then hold",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Hold through recovery. Avoid a second push during the reaction.",
+      "example": {
+        "time": 0,
+        "camera": "reactionCutIn",
+        "focus": "nico",
+        "framing": "reaction",
+        "motion": {
+          "mode": "reaction"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "wideStoryFollow",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Sabayan ang gumagalaw na tauhan. Iwan ang espasyo sa direksiyon ng lakad.",
+    "direction": {
+      "mode": "dampedFollow",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": ".38 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "avoid": "Choose stable body centers. Avoid following a bobbing head.",
+      "example": {
+        "time": 0,
+        "camera": "wideStoryFollow",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "dampedFollow"
+        }
+      }
+    },
+    "keywords": [
+      "sundan",
+      "paglalakad",
+      "malawak",
+      "naglalakad",
+      "na",
+      "character",
+      "walking",
+      "follow"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "environmentalPullback",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ipakita muna ang ginagawa, saka ibunyag ang daan o panganib sa paligid.",
+    "direction": {
+      "mode": "slowPullback",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Land on context. Avoid retreating through a wall or losing the subject.",
+      "example": {
+        "time": 0,
+        "camera": "environmentalPullback",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "slowPullback"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "atras lumayo",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "twoCharacterTracking",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Panatilihing kita ang dalawang kausap at ipinapasang bagay. Itakda ang focus at target.",
+    "direction": {
+      "mode": "dampedFollow",
+      "framing": "action",
+      "subjects": "2",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "both character roots",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": ".38 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "avoid": "Choose stable body centers. Avoid following a bobbing head.",
+      "example": {
+        "time": 0,
+        "camera": "twoCharacterTracking",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "dampedFollow"
+        },
+        "include": [
+          "aya"
+        ],
+        "target": "aya"
+      }
+    },
+    "keywords": [
+      "dalawang",
+      "kausap",
+      "usapan",
+      "dalawa",
+      "nag-uusap"
+    ],
+    "checks": [
+      "partner in target or include",
+      "both faces visible"
+    ],
+    "nameTerms": "sundan sabayan",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "objectToCharacterReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Magsimula sa clue sa focus, saka tumuloy sa taong nasa target.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "2",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus and target",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "objectToCharacterReveal",
+        "focus": "letter",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        },
+        "target": "aya"
+      }
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "causeAndEffectTracking",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Mula sa sanhi sa focus, sundan ang direksiyon ng epekto hanggang sa target.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "2",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus and target",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "causeAndEffectTracking",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        },
+        "target": "aya"
+      }
+    },
+    "keywords": [],
+    "nameTerms": "sundan sabayan",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "windowToInteriorReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Lumapit sa loob mula sa labas. Itapat ang bukas na bintana sa daan ng camera.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "windowToInteriorReveal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "bintana inside loob panloob",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "wideCinematicOrbit",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ipakita ang pagitan ng mga tao at bagay sa mababaw na arko. Iwan ang harap ng mukha sa frame.",
+    "direction": {
+      "mode": "gentleArc",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "3–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Check foreground parallax. Avoid circling past a face or wall.",
+      "example": {
+        "time": 0,
+        "camera": "wideCinematicOrbit",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "gentleArc"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "ikot palibot",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "reactionPullback",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Sandaling basahin ang reaksiyon bago ibalik ang paligid.",
+    "direction": {
+      "mode": "slowPullback",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Land on context. Avoid retreating through a wall or losing the subject.",
+      "example": {
+        "time": 0,
+        "camera": "reactionPullback",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "slowPullback"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "atras lumayo",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "droneEstablishing",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Introduce the location. Requires open flight corridor. Avoid incomplete roofs.",
+    "direction": {
+      "title": "Drone Establishing",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Introduce the location",
+      "avoid": "Incomplete roofs",
+      "duration": "1.2-2 s",
+      "seconds": 1.6,
+      "range": [
+        1.2,
+        2
+      ],
+      "scaleRange": null,
+      "expected": "Introduce the location / open flight corridor",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "subjectCenter",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "droneEstablishing",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.6,
+          "easing": "quintic"
+        },
+        "reason": "Introduce the location"
+      },
+      "aerial": true,
+      "capability": "open flight corridor",
+      "clearance": 0.16,
+      "fallback": "wideStoryFollow",
+      "pitch": [
+        38,
+        32
+      ],
+      "yaw": [
+        -5,
+        5
+      ],
+      "start": "14 m baseline at 38 degrees",
+      "landing": "12 m baseline at 32 degrees",
+      "characters": "Reduce elevation for face-led action",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "introduce",
+      "the",
+      "location",
+      "drone",
+      "shot",
+      "aerial",
+      "view",
+      "mula",
+      "sa",
+      "itaas",
+      "kuha",
+      "taas",
+      "ibabaw",
+      "ng",
+      "lungsod"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "droneDive",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Descend to a readable subject. Requires open flight corridor. Avoid blind roof crossings.",
+    "direction": {
+      "title": "Drone Dive",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Descend to a readable subject",
+      "avoid": "Blind roof crossings",
+      "duration": "0.8-1.5 s",
+      "seconds": 1.35,
+      "range": [
+        0.8,
+        1.5
+      ],
+      "scaleRange": null,
+      "expected": "Descend to a readable subject / open flight corridor",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "subjectCenter",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "droneDive",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.35,
+          "easing": "quintic"
+        },
+        "reason": "Descend to a readable subject"
+      },
+      "aerial": true,
+      "capability": "open flight corridor",
+      "clearance": 0.16,
+      "fallback": "storyPush",
+      "pitch": [
+        39,
+        10
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "13 m baseline at 39 degrees",
+      "landing": "9.7 m baseline at 10 degrees",
+      "characters": "Reduce elevation for face-led action",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "descend",
+      "to",
+      "a",
+      "readable",
+      "subject",
+      "pababang",
+      "camera",
+      "dive",
+      "lapit"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "droneRise",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Reveal the surroundings. Requires open flight corridor. Avoid exposed ground edges.",
+    "direction": {
+      "title": "Drone Rise",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Reveal the surroundings",
+      "avoid": "Exposed ground edges",
+      "duration": "0.9-1.6 s",
+      "seconds": 1.45,
+      "range": [
+        0.9,
+        1.6
+      ],
+      "scaleRange": null,
+      "expected": "Reveal the surroundings / open flight corridor",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "subjectCenter",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "droneRise",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.45,
+          "easing": "quintic"
+        },
+        "reason": "Reveal the surroundings"
+      },
+      "aerial": true,
+      "capability": "open flight corridor",
+      "clearance": 0.16,
+      "fallback": "quickPullback",
+      "pitch": [
+        10,
+        37
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "9.7 m baseline at 10 degrees",
+      "landing": "13 m baseline at 37 degrees",
+      "characters": "Reduce elevation for face-led action",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "reveal",
+      "the",
+      "surroundings",
+      "paakyat",
+      "na",
+      "camera",
+      "crowd",
+      "taas"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "droneFollow",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Follow a vehicle or runner. Requires clear moving route. Avoid tracking the head.",
+    "direction": {
+      "title": "Drone Follow",
+      "mode": "actionTracking",
+      "framing": "action",
+      "use": "Follow a vehicle or runner",
+      "avoid": "Tracking the head",
+      "duration": "Full beat",
+      "seconds": null,
+      "range": null,
+      "scaleRange": null,
+      "expected": "Follow a vehicle or runner / clear moving route",
+      "easing": "Filtered quintic",
+      "subjects": "1 primary",
+      "anchors": "subjectCenter",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": ".30 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "example": {
+        "time": 0,
+        "camera": "droneFollow",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "actionTracking",
+          "deadzone": [
+            0.12,
+            0.06
+          ],
+          "response": 0.3,
+          "settle": 0.5
+        },
+        "reason": "Follow a vehicle or runner"
+      },
+      "aerial": true,
+      "capability": "clear moving route",
+      "clearance": 0.16,
+      "fallback": "actionTracking",
+      "pitch": [
+        32,
+        32
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "11 m baseline at 32 degrees",
+      "landing": "11 m baseline at 32 degrees",
+      "characters": "Reduce elevation for face-led action",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "follow",
+      "a",
+      "vehicle",
+      "or",
+      "runner",
+      "drone",
+      "na",
+      "sumusunod",
+      "sasakyan",
+      "kotse",
+      "tracking"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "droneOrbit",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Orbit a measured pivot. Requires open flight corridor. Avoid unfinished rear walls.",
+    "direction": {
+      "title": "Drone Orbit",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Orbit a measured pivot",
+      "avoid": "Unfinished rear walls",
+      "duration": "1.2-2.2 s",
+      "seconds": 1.9,
+      "range": [
+        1.2,
+        2.2
+      ],
+      "scaleRange": null,
+      "expected": "Orbit a measured pivot / open flight corridor",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "subjectCenter",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "droneOrbit",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.9,
+          "easing": "quintic"
+        },
+        "reason": "Orbit a measured pivot"
+      },
+      "aerial": true,
+      "capability": "open flight corridor",
+      "clearance": 0.16,
+      "fallback": "gentleArc",
+      "pitch": [
+        31,
+        31
+      ],
+      "yaw": [
+        -12,
+        12
+      ],
+      "start": "11 m baseline at 31 degrees",
+      "landing": "11 m baseline at 31 degrees",
+      "characters": "Reduce elevation for face-led action",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "orbit",
+      "a",
+      "measured",
+      "pivot",
+      "paikot",
+      "barko"
+    ],
+    "nameTerms": "ikot palibot",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "droneFlyover",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Advance along a clear lane. Requires open flight corridor. Avoid trees and bridges.",
+    "direction": {
+      "title": "Drone Flyover",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Advance along a clear lane",
+      "avoid": "Trees and bridges",
+      "duration": "1-2 s",
+      "seconds": 1.7,
+      "range": [
+        1,
+        2
+      ],
+      "scaleRange": null,
+      "expected": "Advance along a clear lane / open flight corridor",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "subjectCenter",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "droneFlyover",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.7,
+          "easing": "quintic"
+        },
+        "reason": "Advance along a clear lane"
+      },
+      "aerial": true,
+      "capability": "open flight corridor",
+      "clearance": 0.16,
+      "fallback": "aerialSweep",
+      "pitch": [
+        40,
+        30
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "14 m baseline at 40 degrees",
+      "landing": "10 m baseline at 30 degrees",
+      "characters": "Reduce elevation for face-led action",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "advance",
+      "along",
+      "a",
+      "clear",
+      "lane",
+      "lumipad",
+      "ibabaw",
+      "kalsada",
+      "flyover"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "dronePullAway",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Reveal a ship or the scale of an event. Requires open flight corridor. Avoid an unbuilt horizon.",
+    "direction": {
+      "title": "Drone Pull Away",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Reveal a ship or the scale of an event",
+      "avoid": "An unbuilt horizon",
+      "duration": "0.8-1.5 s",
+      "seconds": 1.45,
+      "range": [
+        0.8,
+        1.5
+      ],
+      "scaleRange": null,
+      "expected": "Reveal a ship or the scale of an event / open flight corridor",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "subjectCenter",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "dronePullAway",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.45,
+          "easing": "quintic"
+        },
+        "reason": "Reveal a ship or the scale of an event"
+      },
+      "aerial": true,
+      "capability": "open flight corridor",
+      "clearance": 0.16,
+      "fallback": "cinematicReveal",
+      "pitch": [
+        14,
+        37
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "9.6 m baseline at 14 degrees",
+      "landing": "14 m baseline at 37 degrees",
+      "characters": "Reduce elevation for face-led action",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "reveal",
+      "a",
+      "ship",
+      "or",
+      "the",
+      "scale",
+      "of",
+      "an",
+      "event",
+      "aerial",
+      "view",
+      "ng",
+      "barko",
+      "ocean",
+      "paglayo"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "birdEyeReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Read a layout from overhead. Requires clear overhead volume. Avoid face-led dialogue.",
+    "direction": {
+      "title": "Bird Eye Reveal",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Read a layout from overhead",
+      "avoid": "Face-led dialogue",
+      "duration": "0.6-1.2 s",
+      "seconds": 1.1,
+      "range": [
+        0.6,
+        1.2
+      ],
+      "scaleRange": null,
+      "expected": "Read a layout from overhead / clear overhead volume",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "subjectCenter",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "birdEyeReveal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.1,
+          "easing": "quintic"
+        },
+        "reason": "Read a layout from overhead"
+      },
+      "aerial": true,
+      "capability": "clear overhead volume",
+      "clearance": 0.16,
+      "fallback": "detailReveal",
+      "pitch": [
+        69,
+        86
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "6 m baseline at 69 degrees",
+      "landing": "5 m baseline at 86 degrees",
+      "characters": "Reduce elevation for face-led action",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "read",
+      "a",
+      "layout",
+      "from",
+      "overhead",
+      "top",
+      "view",
+      "shot",
+      "mapa",
+      "mesa"
+    ],
+    "nameTerms": "ibon",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "droneDescentReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Land on a destination. Requires open flight corridor. Avoid obstructed approach.",
+    "direction": {
+      "title": "Drone Descent Reveal",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Land on a destination",
+      "avoid": "Obstructed approach",
+      "duration": "1-1.8 s",
+      "seconds": 1.65,
+      "range": [
+        1,
+        1.8
+      ],
+      "scaleRange": null,
+      "expected": "Land on a destination / open flight corridor",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "subjectCenter",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "droneDescentReveal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.65,
+          "easing": "quintic"
+        },
+        "reason": "Land on a destination"
+      },
+      "aerial": true,
+      "capability": "open flight corridor",
+      "clearance": 0.16,
+      "fallback": "droneDive",
+      "pitch": [
+        42,
+        17
+      ],
+      "yaw": [
+        -9,
+        0
+      ],
+      "start": "14 m baseline at 42 degrees",
+      "landing": "10 m baseline at 17 degrees",
+      "characters": "Reduce elevation for face-led action",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "land",
+      "on",
+      "a",
+      "destination",
+      "pababa",
+      "landing"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "verticalCrossSection",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Connect stacked levels. Requires authored section or open hatch. Avoid unmeasured floor openings.",
+    "direction": {
+      "title": "Vertical Cross Section",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Connect stacked levels",
+      "avoid": "Unmeasured floor openings",
+      "duration": "1-1.8 s",
+      "seconds": 1.65,
+      "range": [
+        1,
+        1.8
+      ],
+      "scaleRange": null,
+      "expected": "Connect stacked levels / authored section or open hatch",
+      "easing": "quintic",
+      "subjects": "environment",
+      "anchors": "hatchOpening",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "verticalCrossSection",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.65,
+          "easing": "quintic",
+          "opening": "hatchOpening"
+        },
+        "reason": "Connect stacked levels"
+      },
+      "aerial": true,
+      "capability": "authored section or open hatch",
+      "clearance": 0.16,
+      "fallback": "stableHold",
+      "pitch": [
+        5,
+        5
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "Measured approach or section",
+      "landing": "Clear exit or next level",
+      "characters": "Stage an environment handoff",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "connect",
+      "stacked",
+      "levels",
+      "mula",
+      "sa",
+      "ilalim",
+      "ng",
+      "lupa",
+      "papunta",
+      "loob",
+      "barko",
+      "underground",
+      "hatch"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "verticalCutawayDive",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Bumaba sa loob ng gusali. Require a measured opening or use a separate level shot.",
+    "direction": {
+      "title": "Vertical Cutaway Dive",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Descend through a surveyed section",
+      "avoid": "Unmeasured floor openings",
+      "duration": "1-1.8 s",
+      "seconds": 1.65,
+      "range": [
+        1,
+        1.8
+      ],
+      "scaleRange": null,
+      "expected": "Descend through a surveyed section / authored section or open hatch",
+      "easing": "quintic",
+      "subjects": "environment",
+      "anchors": "lowerDeck",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "verticalCutawayDive",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.65,
+          "easing": "quintic",
+          "opening": "lowerDeck"
+        },
+        "reason": "Descend through a surveyed section"
+      },
+      "study": "Episode-ConnectedSection/camera.mjs",
+      "aerial": true,
+      "capability": "authored section or open hatch",
+      "clearance": 0.16,
+      "fallback": "stableHold",
+      "pitch": [
+        5,
+        5
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "Measured approach or section",
+      "landing": "Clear exit or next level",
+      "characters": "Stage an environment handoff",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "connected",
+      "descend",
+      "through",
+      "a",
+      "surveyed",
+      "section",
+      "baba",
+      "lusong",
+      "dive"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "verticalCutawayRise",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Umakyat mula sa ibabang silid. Require a measured opening or use a separate level shot.",
+    "direction": {
+      "title": "Vertical Cutaway Rise",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Rise through a surveyed section",
+      "avoid": "Unmeasured floor openings",
+      "duration": "1-1.8 s",
+      "seconds": 1.65,
+      "range": [
+        1,
+        1.8
+      ],
+      "scaleRange": null,
+      "expected": "Rise through a surveyed section / authored section or open hatch",
+      "easing": "quintic",
+      "subjects": "environment",
+      "anchors": "lowerDeck",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "verticalCutawayRise",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.65,
+          "easing": "quintic",
+          "opening": "lowerDeck"
+        },
+        "reason": "Rise through a surveyed section"
+      },
+      "study": "Episode-ConnectedSection/camera.mjs",
+      "aerial": true,
+      "capability": "authored section or open hatch",
+      "clearance": 0.16,
+      "fallback": "stableHold",
+      "pitch": [
+        5,
+        5
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "Measured approach or section",
+      "landing": "Clear exit or next level",
+      "characters": "Stage an environment handoff",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "connected",
+      "rise",
+      "through",
+      "a",
+      "surveyed",
+      "section",
+      "taas",
+      "angat"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "droneThroughWindow",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Enter a room through an opening. Requires open framed window or door. Avoid closed glass or a narrow opening.",
+    "direction": {
+      "title": "Drone Through Window",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Enter a room through an opening",
+      "avoid": "Closed glass or a narrow opening",
+      "duration": "1-1.8 s",
+      "seconds": 1.7,
+      "range": [
+        1,
+        1.8
+      ],
+      "scaleRange": null,
+      "expected": "Enter a room through an opening / open framed window or door",
+      "easing": "quintic",
+      "subjects": "environment",
+      "anchors": "windowOpening",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "droneThroughWindow",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 1.7,
+          "easing": "quintic",
+          "opening": "windowOpening"
+        },
+        "reason": "Enter a room through an opening"
+      },
+      "aerial": true,
+      "capability": "open framed window or door",
+      "clearance": 0.16,
+      "fallback": "stableHold",
+      "pitch": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "Measured approach or section",
+      "landing": "Clear exit or next level",
+      "characters": "Stage an environment handoff",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "enter",
+      "a",
+      "room",
+      "through",
+      "an",
+      "opening",
+      "papasok",
+      "sa",
+      "bintana",
+      "pintuan",
+      "window",
+      "doorway"
+    ],
+    "nameTerms": "bintana",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "droneLocationTransition",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Connect adjacent locations. Requires connected outdoor route. Avoid unconnected geography.",
+    "direction": {
+      "title": "Drone Location Transition",
+      "mode": "reveal",
+      "framing": "environment",
+      "use": "Connect adjacent locations",
+      "avoid": "Unconnected geography",
+      "duration": "1.5-2.5 s",
+      "seconds": 2.3,
+      "range": [
+        1.5,
+        2.5
+      ],
+      "scaleRange": null,
+      "expected": "Connect adjacent locations / connected outdoor route",
+      "easing": "quintic",
+      "subjects": "environment",
+      "anchors": "routeAhead",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "droneLocationTransition",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal",
+          "start": 0,
+          "duration": 2.3,
+          "easing": "quintic"
+        },
+        "reason": "Connect adjacent locations"
+      },
+      "aerial": true,
+      "capability": "connected outdoor route",
+      "clearance": 0.16,
+      "fallback": "droneTransition",
+      "pitch": [
+        12,
+        12
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "start": "Route origin",
+      "landing": "Connected destination",
+      "characters": "Stage an environment handoff",
+      "guide": "AI/AERIAL.md"
+    },
+    "keywords": [
+      "reels",
+      "connect",
+      "adjacent",
+      "locations",
+      "paglipat",
+      "lugar",
+      "city",
+      "village",
+      "transition"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "quickPush",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Mabilis na diin sa napansing pagbabago.",
+    "direction": {
+      "title": "Quick Push",
+      "mode": "slowPush",
+      "framing": "action",
+      "use": "Fast realization",
+      "avoid": "Small idle gestures",
+      "duration": "0.45-0.75 s",
+      "seconds": 0.6,
+      "range": [
+        0.45,
+        0.75
+      ],
+      "scaleRange": [
+        0.12,
+        0.2
+      ],
+      "expected": "16% projected scale",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "focus root",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "quickPush",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "slowPush",
+          "start": 0,
+          "duration": 0.6,
+          "easing": "quintic",
+          "amount": 0.16
+        },
+        "reason": "Fast realization"
+      }
+    },
+    "keywords": [
+      "reels",
+      "fast",
+      "realization"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "reactionPunch",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Gulat o punchline, saka i-hold ang expression.",
+    "direction": {
+      "title": "Reaction Punch",
+      "mode": "slowPush",
+      "framing": "reaction",
+      "use": "Sudden surprise",
+      "avoid": "Repeated punches in dialogue",
+      "duration": "0.3-0.55 s",
+      "seconds": 0.45,
+      "range": [
+        0.3,
+        0.55
+      ],
+      "scaleRange": [
+        0.18,
+        0.28
+      ],
+      "expected": "22% projected scale",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "focus root",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "reactionPunch",
+        "focus": "nico",
+        "framing": "reaction",
+        "motion": {
+          "mode": "slowPush",
+          "start": 0,
+          "duration": 0.45,
+          "easing": "quintic",
+          "amount": 0.22
+        },
+        "reason": "Sudden surprise"
+      }
+    },
+    "keywords": [
+      "reels",
+      "sudden",
+      "surprise"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "storyPush",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Lumapit kapag tumitindi ang tensiyon.",
+    "direction": {
+      "title": "Story Push",
+      "mode": "slowPush",
+      "framing": "action",
+      "use": "Growing tension",
+      "avoid": "Filling an entire narration line",
+      "duration": "0.7-1.2 s",
+      "seconds": 0.9,
+      "range": [
+        0.7,
+        1.2
+      ],
+      "scaleRange": [
+        0.15,
+        0.25
+      ],
+      "expected": "18% projected scale",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "focus root",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "storyPush",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "slowPush",
+          "start": 0,
+          "duration": 0.9,
+          "easing": "quintic",
+          "amount": 0.18
+        },
+        "reason": "Growing tension"
+      }
+    },
+    "keywords": [
+      "reels",
+      "growing",
+      "tension"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "detailReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ipakita ang mahalagang bagay na kita na sa frame.",
+    "direction": {
+      "title": "Detail Reveal",
+      "mode": "slowPush",
+      "framing": "reaction",
+      "use": "Reveal a visible clue",
+      "avoid": "Hidden sockets or unreadable tiny details",
+      "duration": "0.6-1 s",
+      "seconds": 0.8,
+      "range": [
+        0.6,
+        1
+      ],
+      "scaleRange": [
+        0.2,
+        0.35
+      ],
+      "expected": "27% projected scale",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "focus root",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "detailReveal",
+        "focus": "nico",
+        "framing": "reaction",
+        "motion": {
+          "mode": "slowPush",
+          "start": 0,
+          "duration": 0.8,
+          "easing": "quintic",
+          "amount": 0.27
+        },
+        "reason": "Reveal a visible clue"
+      }
+    },
+    "keywords": [
+      "reels",
+      "reveal",
+      "a",
+      "visible",
+      "clue"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "quickPullback",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Maikling paglayo para ipakita ang sanhi.",
+    "direction": {
+      "title": "Quick Pullback",
+      "mode": "slowPullback",
+      "framing": "environment",
+      "use": "Unexpected context",
+      "avoid": "Unfinished set edges",
+      "duration": "0.5-0.9 s",
+      "seconds": 0.7,
+      "range": [
+        0.5,
+        0.9
+      ],
+      "scaleRange": [
+        -0.35,
+        -0.2
+      ],
+      "expected": "-25% projected scale",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "focus root",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "quickPullback",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "slowPullback",
+          "start": 0,
+          "duration": 0.7,
+          "easing": "quintic",
+          "amount": -0.25
+        },
+        "reason": "Unexpected context"
+      }
+    },
+    "keywords": [
+      "reels",
+      "unexpected",
+      "context"
+    ],
+    "nameTerms": "atras lumayo",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "cinematicReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Malaking pagbubunyag sa isang kumpletong set.",
+    "direction": {
+      "title": "Cinematic Reveal",
+      "mode": "slowPullback",
+      "framing": "environment",
+      "use": "Final revelation",
+      "avoid": "Confined rooms without clearance",
+      "duration": "1.2-2 s",
+      "seconds": 1.6,
+      "range": [
+        1.2,
+        2
+      ],
+      "scaleRange": [
+        -0.45,
+        -0.25
+      ],
+      "expected": "-30% projected scale",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "focus root",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "cinematicReveal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "slowPullback",
+          "start": 0,
+          "duration": 1.6,
+          "easing": "quintic",
+          "amount": -0.3
+        },
+        "reason": "Final revelation"
+      }
+    },
+    "keywords": [
+      "reels",
+      "final",
+      "revelation"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "subjectTransfer",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ilipat ang atensyon sa susunod na speaker.",
+    "direction": {
+      "title": "Subject Transfer",
+      "mode": "controlledPan",
+      "framing": "dialogue",
+      "use": "Hand focus to another speaker",
+      "avoid": "Switching at every word",
+      "duration": "0.5-1 s",
+      "seconds": 0.85,
+      "range": [
+        0.5,
+        1
+      ],
+      "scaleRange": null,
+      "expected": "Center the next speaker",
+      "easing": "quintic",
+      "subjects": "2",
+      "anchors": "focus and target roots",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "subjectTransfer",
+        "focus": "nico",
+        "framing": "dialogue",
+        "motion": {
+          "mode": "controlledPan",
+          "start": 0,
+          "duration": 0.85,
+          "easing": "quintic"
+        },
+        "reason": "Hand focus to another speaker",
+        "target": "aya"
+      }
+    },
+    "keywords": [
+      "reels",
+      "hand",
+      "focus",
+      "to",
+      "another",
+      "speaker"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "stableHold",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Manatili sa tahimik na sandali o dialogue.",
+    "direction": {
+      "title": "Stable Hold",
+      "mode": "locked",
+      "framing": "dialogue",
+      "use": "Hold a readable expression",
+      "avoid": "Travel beyond the safe area",
+      "duration": "Full beat",
+      "seconds": null,
+      "range": null,
+      "scaleRange": [
+        0,
+        0
+      ],
+      "expected": "Fixed pose",
+      "easing": "Stationary",
+      "subjects": "1 primary",
+      "anchors": "focus root",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "stableHold",
+        "focus": "nico",
+        "framing": "dialogue",
+        "motion": {
+          "mode": "locked"
+        },
+        "reason": "Hold a readable expression"
+      }
+    },
+    "keywords": [
+      "reels",
+      "hold",
+      "a",
+      "readable",
+      "expression"
+    ],
+    "nameTerms": "hawak humawak",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "actionTracking",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Sundan ang aktuwal na paglalakad sa labas ng deadzone.",
+    "direction": {
+      "title": "Action Tracking",
+      "mode": "actionTracking",
+      "framing": "action",
+      "use": "Track purposeful travel",
+      "avoid": "Chasing head bob",
+      "duration": "Full beat",
+      "seconds": null,
+      "range": null,
+      "scaleRange": null,
+      "expected": "Follow outside allowance",
+      "easing": "Filtered quintic",
+      "subjects": "1 primary",
+      "anchors": "focus root",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": ".30 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "example": {
+        "time": 0,
+        "camera": "actionTracking",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "actionTracking",
+          "deadzone": [
+            0.12,
+            0.06
+          ],
+          "response": 0.3,
+          "settle": 0.5
+        },
+        "reason": "Track purposeful travel"
+      }
+    },
+    "keywords": [
+      "reels",
+      "track",
+      "purposeful",
+      "travel"
+    ],
+    "nameTerms": "sundan sabayan",
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "gentleArc",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Banayad na ikot para makita ang lalim ng lugar.",
+    "direction": {
+      "title": "Gentle Arc",
+      "mode": "gentleArc",
+      "framing": "environment",
+      "use": "Reveal depth with parallax",
+      "avoid": "Walls or obstructed faces",
+      "duration": "0.8-1.6 s",
+      "seconds": 1.2,
+      "range": [
+        0.8,
+        1.6
+      ],
+      "scaleRange": null,
+      "expected": "9 degree orbit",
+      "easing": "quintic",
+      "subjects": "1 primary",
+      "anchors": "focus root",
+      "mobile": "9:16, reserve caption band and check final silhouette on phone",
+      "transition": "Carry the last framing or specify a motivated cut",
+      "damping": "No tracking",
+      "deadzone": "Tracking off",
+      "example": {
+        "time": 0,
+        "camera": "gentleArc",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "gentleArc",
+          "start": 0,
+          "duration": 1.2,
+          "easing": "quintic"
+        },
+        "reason": "Reveal depth with parallax"
+      }
+    },
+    "keywords": [
+      "reels",
+      "reveal",
+      "depth",
+      "with",
+      "parallax"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "connectedCraneReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Itaas at ilayo para makita ang daungan. Shorten the climb at a set edge.",
+    "direction": {
+      "study": "Episode-ConnectedHarbor/camera.mjs",
+      "title": "Connected Crane Reveal",
+      "use": "Itaas at ilayo para makita ang daungan",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 primary",
+      "anchors": "world eye and aim in metres",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Match landing, or motivate a distinct cut",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Shorten the climb at a set edge",
+      "example": {
+        "time": 0,
+        "camera": "connectedCraneReveal",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              -1,
+              2,
+              9
+            ],
+            [
+              -1,
+              3.5,
+              11
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              2.25,
+              0
+            ],
+            [
+              0,
+              2.25,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12
+        },
+        "reason": "Itaas at ilayo para makita ang daungan"
+      },
+      "fallback": "Shorten the climb at a set edge",
+      "clearance": 0.12,
+      "expected": "Itaas at ilayo para makita ang daungan",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "crane",
+      "geography",
+      "daungan"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "deepParallaxTruck",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Dumausdos nang pahalang sa magkakaibang lalim. Shorten the truck if a face is crowded.",
+    "direction": {
+      "study": "Episode-ConnectedHarbor/camera.mjs",
+      "title": "Deep Parallax Truck",
+      "use": "Dumausdos nang pahalang sa magkakaibang lalim",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 primary",
+      "anchors": "world eye and aim in metres",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Match landing, or motivate a distinct cut",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Shorten the truck if a face is crowded",
+      "example": {
+        "time": 0,
+        "camera": "deepParallaxTruck",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              -1,
+              2,
+              10
+            ],
+            [
+              1,
+              2,
+              10
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              2.25,
+              0
+            ],
+            [
+              0,
+              2.25,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12
+        },
+        "reason": "Dumausdos nang pahalang sa magkakaibang lalim"
+      },
+      "fallback": "Shorten the truck if a face is crowded",
+      "clearance": 0.12,
+      "expected": "Dumausdos nang pahalang sa magkakaibang lalim",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "parallax",
+      "pahalang",
+      "patong"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "foregroundPass",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Lampasan ang gilid ng poste para ihayag ang susunod na tao. Arc outside the obstruction.",
+    "direction": {
+      "study": "Episode-ConnectedHarbor/camera.mjs",
+      "title": "Foreground Pass",
+      "use": "Lampasan ang gilid ng poste para ihayag ang susunod na tao",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 primary",
+      "anchors": "world eye and aim in metres",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Match landing, or motivate a distinct cut",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Arc outside the obstruction",
+      "example": {
+        "time": 0,
+        "camera": "foregroundPass",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              -1.6,
+              2,
+              9
+            ],
+            [
+              0.2,
+              2,
+              9
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              2.25,
+              0
+            ],
+            [
+              0,
+              2.25,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12
+        },
+        "reason": "Lampasan ang gilid ng poste para ihayag ang susunod na tao"
+      },
+      "fallback": "Arc outside the obstruction",
+      "clearance": 0.12,
+      "expected": "Lampasan ang gilid ng poste para ihayag ang susunod na tao",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "edge",
+      "harang",
+      "poste"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "speedRampTravel",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Bilisan sa gitna ng paglipat sa susunod na palatandaan. Split an overlong transfer.",
+    "direction": {
+      "study": "Episode-ConnectedHarbor/camera.mjs",
+      "title": "Speed Ramp Travel",
+      "use": "Bilisan sa gitna ng paglipat sa susunod na palatandaan",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 primary",
+      "anchors": "world eye and aim in metres",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Match landing, or motivate a distinct cut",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Split an overlong transfer",
+      "example": {
+        "time": 0,
+        "camera": "speedRampTravel",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              -1,
+              1.9,
+              11
+            ],
+            [
+              1,
+              1.9,
+              9
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              2.25,
+              0
+            ],
+            [
+              0,
+              2.25,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12
+        },
+        "reason": "Bilisan sa gitna ng paglipat sa susunod na palatandaan"
+      },
+      "fallback": "Split an overlong transfer",
+      "clearance": 0.12,
+      "expected": "Bilisan sa gitna ng paglipat sa susunod na palatandaan",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "speed",
+      "ramp",
+      "mabilis",
+      "biyahe"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "lowAltitudeRush",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Dumaan sa mababang bukas na daan. Raise the route above obstacles.",
+    "direction": {
+      "study": "Episode-ConnectedHarbor/camera.mjs",
+      "title": "Low Altitude Rush",
+      "use": "Dumaan sa mababang bukas na daan",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 primary",
+      "anchors": "world eye and aim in metres",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Match landing, or motivate a distinct cut",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Raise the route above obstacles",
+      "example": {
+        "time": 0,
+        "camera": "lowAltitudeRush",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              0,
+              1.35,
+              11
+            ],
+            [
+              0.6,
+              1.5,
+              9
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              2.25,
+              0
+            ],
+            [
+              0,
+              2.25,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12
+        },
+        "reason": "Dumaan sa mababang bukas na daan"
+      },
+      "fallback": "Raise the route above obstacles",
+      "clearance": 0.12,
+      "expected": "Dumaan sa mababang bukas na daan",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "low",
+      "flight",
+      "mababa",
+      "daan"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "occlusionWipe",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Itago ang edit sa likod ng solidong poste. Use an explicit cut if any edge leaks.",
+    "direction": {
+      "study": "Episode-ConnectedPost/camera.mjs",
+      "title": "Occlusion Wipe",
+      "use": "Itago ang edit sa likod ng solidong poste",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 primary",
+      "anchors": "opaque post and focus",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Covered edit only",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Use an explicit cut if any edge leaks",
+      "example": {
+        "time": 0,
+        "camera": "occlusionWipe",
+        "focus": "crate",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              -1,
+              2.06,
+              5
+            ],
+            [
+              1,
+              2.06,
+              5
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              1.75,
+              0
+            ],
+            [
+              0,
+              1.75,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12,
+          "panel": "post",
+          "edit": 1.2,
+          "window": 0.58
+        },
+        "reason": "Itago ang edit sa likod ng solidong poste"
+      },
+      "fallback": "Use an explicit cut if any edge leaks",
+      "clearance": 0.12,
+      "expected": "Itago ang edit sa likod ng solidong poste",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "hidden",
+      "edit",
+      "takip",
+      "harang"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "timeShiftWipe",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Palitan ang oras habang natatakpan ng poste. Use a time cut if lighting spills.",
+    "direction": {
+      "study": "Episode-ConnectedPost/camera.mjs",
+      "title": "Time Shift Wipe",
+      "use": "Palitan ang oras habang natatakpan ng poste",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 primary",
+      "anchors": "opaque post and focus",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Covered edit only",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Use a time cut if lighting spills",
+      "example": {
+        "time": 0,
+        "camera": "timeShiftWipe",
+        "focus": "crate",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              1,
+              2.06,
+              5
+            ],
+            [
+              -1,
+              2.06,
+              5
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              1.75,
+              0
+            ],
+            [
+              0,
+              1.75,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12,
+          "panel": "post",
+          "edit": 1.2,
+          "window": 0.58
+        },
+        "reason": "Palitan ang oras habang natatakpan ng poste"
+      },
+      "fallback": "Use a time cut if lighting spills",
+      "clearance": 0.12,
+      "expected": "Palitan ang oras habang natatakpan ng poste",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "day",
+      "night",
+      "gabi",
+      "umaga"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "objectRelativeTrack",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Sundan ang socket ng bagay habang umiikot ito. Widen the follow if spin moves the anchor.",
+    "direction": {
+      "study": "Episode-ConnectedInstrument/camera.mjs",
+      "title": "Object Relative Track",
+      "use": "Sundan ang socket ng bagay habang umiikot ito",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 moving prop",
+      "anchors": "core socket, metres relative to anchor",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Match landing, or motivate a distinct cut",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Widen the follow if spin moves the anchor",
+      "example": {
+        "time": 0,
+        "camera": "objectRelativeTrack",
+        "focus": "capsule",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              -0.3,
+              0.2,
+              1.3
+            ],
+            [
+              0,
+              0.2,
+              1.3
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12,
+          "anchor": "core"
+        },
+        "reason": "Sundan ang socket ng bagay habang umiikot ito"
+      },
+      "fallback": "Widen the follow if spin moves the anchor",
+      "clearance": 0.12,
+      "expected": "Sundan ang socket ng bagay habang umiikot ito",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "track",
+      "spin",
+      "sundan",
+      "bagay"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "macroClueReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Ipakita ang tanda at ang pinagmulan nito. Use a detail insert if the approach is blocked.",
+    "direction": {
+      "study": "Episode-ConnectedInstrument/camera.mjs",
+      "title": "Macro Clue Reveal",
+      "use": "Ipakita ang tanda at ang pinagmulan nito",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 moving prop",
+      "anchors": "core socket, metres relative to anchor",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Match landing, or motivate a distinct cut",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Use a detail insert if the approach is blocked",
+      "example": {
+        "time": 0,
+        "camera": "macroClueReveal",
+        "focus": "capsule",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              0,
+              0.05,
+              0.8
+            ],
+            [
+              0,
+              0.15,
+              1.3
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12,
+          "anchor": "core"
+        },
+        "reason": "Ipakita ang tanda at ang pinagmulan nito"
+      },
+      "fallback": "Use a detail insert if the approach is blocked",
+      "clearance": 0.12,
+      "expected": "Ipakita ang tanda at ang pinagmulan nito",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "macro",
+      "clue",
+      "palatandaan"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "explodedViewReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "cue": "Umatras habang bumubukas ang mekanismo. Use a static section for sealed assets.",
+    "direction": {
+      "study": "Episode-ConnectedInstrument/camera.mjs",
+      "title": "Exploded View Reveal",
+      "use": "Umatras habang bumubukas ang mekanismo",
+      "mode": "reveal",
+      "framing": "action",
+      "subjects": "1 moving prop",
+      "anchors": "core socket, metres relative to anchor",
+      "mobile": "9:16, protect edges and caption band",
+      "transition": "Match landing, or motivate a distinct cut",
+      "duration": "2.4 s including handles",
+      "seconds": 2.4,
+      "damping": "Quintic distance ramp",
+      "deadzone": "No idle follow",
+      "avoid": "Use a static section for sealed assets",
+      "example": {
+        "time": 0,
+        "camera": "explodedViewReveal",
+        "focus": "capsule",
+        "framing": "action",
+        "motion": {
+          "mode": "reveal",
+          "eye": [
+            [
+              0,
+              0.15,
+              1.3
+            ],
+            [
+              0.2,
+              0.45,
+              2
+            ]
+          ],
+          "aim": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "lens": [
+            44,
+            44
+          ],
+          "hold": 0.2,
+          "settle": 0.2,
+          "clearance": 0.12,
+          "anchor": "core",
+          "joint": "cap"
+        },
+        "reason": "Umatras habang bumubukas ang mekanismo"
+      },
+      "fallback": "Use a static section for sealed assets",
+      "clearance": 0.12,
+      "expected": "Umatras habang bumubukas ang mekanismo",
+      "easing": "quintic"
+    },
+    "keywords": [
+      "connected",
+      "exploded",
+      "mechanism",
+      "loob",
+      "piyesa"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "cameras",
+    "id": "punchlineHold",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "reactionCutIn",
+    "cue": "Manatili sa huling reaksiyon para mabasa ang biro.",
+    "direction": {
+      "mode": "reaction",
+      "framing": "reaction",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": ".7–2 s",
+      "transition": "Motivated cut with reason, then hold",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Hold through recovery. Avoid a second push during the reaction.",
+      "example": {
+        "time": 0,
+        "camera": "punchlineHold",
+        "focus": "nico",
+        "framing": "reaction",
+        "motion": {
+          "mode": "reaction"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "hawak humawak",
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "openingHook",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "punch",
+    "cue": "Simulan sa agarang tanong gaya ng pagpindot ng button.",
+    "direction": {
+      "mode": "slowPush",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1.5–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Ease toward a clear clue. Avoid cropping the hand or moving through scenery.",
+      "example": {
+        "time": 0,
+        "camera": "openingHook",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "slowPush"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "establishingShot",
+    "source": "world/routes.mjs",
+    "aliasOf": "worldRoute",
+    "cue": "Ipakita muna ang barko o gusali bago lumipat sa loob.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "establishingShot",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [
+      "pagpapakita",
+      "ng",
+      "lugar",
+      "establishing",
+      "location"
+    ],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "characterIntroduction",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "pushAndDrift",
+    "cue": "Ipakilala ang tauhan kasama ang palatandaan ng kaniyang papel.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "characterIntroduction",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "dialogueScene",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "dialogue",
+    "cue": "Para sa palitan sa opisina. Isama ang dalawang actor sa frame.",
+    "direction": {
+      "mode": "twoShotHold",
+      "framing": "dialogue",
+      "subjects": "2",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "both character roots",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Keep both faces clear. Avoid switching at every spoken line.",
+      "example": {
+        "time": 0,
+        "camera": "dialogueScene",
+        "focus": "nico",
+        "framing": "dialogue",
+        "motion": {
+          "mode": "twoShotHold"
+        },
+        "include": [
+          "aya"
+        ],
+        "target": "aya"
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "reactionShot",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "reactionCutIn",
+    "cue": "Pagkatapos mabasa ang papel, ipakita ang pagbabago ng ekspresyon.",
+    "direction": {
+      "mode": "reaction",
+      "framing": "reaction",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": ".7–2 s",
+      "transition": "Motivated cut with reason, then hold",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Hold through recovery. Avoid a second push during the reaction.",
+      "example": {
+        "time": 0,
+        "camera": "reactionShot",
+        "focus": "nico",
+        "framing": "reaction",
+        "motion": {
+          "mode": "reaction"
+        }
+      }
+    },
+    "keywords": [
+      "nakakagulat",
+      "na",
+      "balita",
+      "surprise",
+      "reaction"
+    ],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "suspenseBuildup",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "push",
+    "cue": "Lumapit habang paparating ang panganib, may puwang pa rin sa paligid.",
+    "direction": {
+      "mode": "slowPush",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1.5–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Ease toward a clear clue. Avoid cropping the hand or moving through scenery.",
+      "example": {
+        "time": 0,
+        "camera": "suspenseBuildup",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "slowPush"
+        }
+      }
+    },
+    "keywords": [
+      "nakakatakot",
+      "na",
+      "eksena",
+      "suspense",
+      "horror"
+    ],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "objectReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "insert",
+    "cue": "Ipakita kung ano ang nasa mangkok. Ibigay ang prop ID bilang focus.",
+    "direction": {
+      "mode": "detailInsert",
+      "framing": "reaction",
+      "subjects": "1 prop",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "image or measured local socket",
+      "duration": ".8–2 s",
+      "transition": "Motivated cut with reason, then hold",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Measure a visible prop socket. Avoid framing the whole actor instead of the clue.",
+      "example": {
+        "time": 0,
+        "camera": "objectReveal",
+        "focus": "painting",
+        "framing": "reaction",
+        "motion": {
+          "mode": "detailInsert",
+          "anchor": "image",
+          "coverage": 0.55
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "interiorReveal",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "door",
+    "cue": "Lumipat sa silid mula sa pinto matapos maitatag ang labas.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "interiorReveal",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "inside loob panloob",
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "chaseSequence",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "chase",
+    "cue": "Habang naghahabulan, panatilihin ang iisang direksiyon ng biyahe.",
+    "direction": {
+      "mode": "actionTracking",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": ".30 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "avoid": "Leave room ahead of travel. Avoid using this response for dialogue.",
+      "example": {
+        "time": 0,
+        "camera": "chaseSequence",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "actionTracking"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "rescueSequence",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "handheld",
+    "cue": "Sa kaguluhan, tiyaking kita ang taong tutulungan at daraanan.",
+    "direction": {
+      "mode": "actionTracking",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "1–4 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": ".30 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "avoid": "Leave room ahead of travel. Avoid using this response for dialogue.",
+      "example": {
+        "time": 0,
+        "camera": "rescueSequence",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "actionTracking"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "flashback",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "pullAndDrift",
+    "cue": "Umatras upang ihudyat ang paglipat sa alaala. Iugnay sa isang bagay sa frame.",
+    "direction": {
+      "mode": "controlledPan",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Give the move a destination. Avoid ambient drift or roll during a hold.",
+      "example": {
+        "time": 0,
+        "camera": "flashback",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "controlledPan"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "plotTwist",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "snapZoomOut",
+    "cue": "Ilantad ang dating wala sa frame na nagbabago ng kahulugan ng eksena.",
+    "direction": {
+      "mode": "reveal",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Reveal the destination with an unobstructed landing. Avoid crossing solid geometry.",
+      "example": {
+        "time": 0,
+        "camera": "plotTwist",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "reveal"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "emotionalEnding",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "crane",
+    "cue": "Tapusin sa lokasyong may kaugnayan sa damdamin ng dalawang tao.",
+    "direction": {
+      "mode": "slowPullback",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–5 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Land on context. Avoid retreating through a wall or losing the subject.",
+      "example": {
+        "time": 0,
+        "camera": "emotionalEnding",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "slowPullback"
+        }
+      }
+    },
+    "keywords": [
+      "malungkot",
+      "na",
+      "ending",
+      "sad",
+      "farewell"
+    ],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "loopEnding",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "orbit",
+    "cue": "Kung paulit-ulit ang video, itugma ang oryentasyon ng prop sa unang frame.",
+    "direction": {
+      "mode": "gentleArc",
+      "framing": "environment",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "3–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Check foreground parallax. Avoid circling past a face or wall.",
+      "example": {
+        "time": 0,
+        "camera": "loopEnding",
+        "focus": "nico",
+        "framing": "environment",
+        "motion": {
+          "mode": "gentleArc"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "tracking",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "follow",
+    "cue": "Sundan ang lakad habang kita ang paa at ang landas.",
+    "direction": {
+      "mode": "dampedFollow",
+      "framing": "action",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": ".38 s response, .50 s settle",
+      "deadzone": "12% horizontal, 6% vertical",
+      "avoid": "Choose stable body centers. Avoid following a bobbing head.",
+      "example": {
+        "time": 0,
+        "camera": "tracking",
+        "focus": "nico",
+        "framing": "action",
+        "motion": {
+          "mode": "dampedFollow"
+        }
+      }
+    },
+    "keywords": [],
+    "nameTerms": "sundan sabayan",
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "overShoulder",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "shoulder",
+    "cue": "Gamitin ang gilid ng balikat bilang foreground. Iwasang itago ang mukha.",
+    "direction": {
+      "mode": "twoShotHold",
+      "framing": "dialogue",
+      "subjects": "2",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "both character roots",
+      "duration": "2–6 s",
+      "transition": "Join on a shared path or use a justified cut",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Keep both faces clear. Avoid switching at every spoken line.",
+      "example": {
+        "time": 0,
+        "camera": "overShoulder",
+        "focus": "nico",
+        "framing": "dialogue",
+        "motion": {
+          "mode": "twoShotHold"
+        },
+        "include": [
+          "aya"
+        ],
+        "target": "aya"
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "cameras",
+    "id": "reactionCloseup",
+    "source": "Camera-Presets/Camera-Kit.mjs",
+    "aliasOf": "reactionCutIn",
+    "cue": "Para sa mahalagang ekspresyon. Kailangan pa rin ng framing at reason para lumampas sa reaction limit.",
+    "direction": {
+      "mode": "reaction",
+      "framing": "reaction",
+      "subjects": "1 primary or group",
+      "mobile": "9:16, verify both safe edges and caption band",
+      "anchors": "focus root",
+      "duration": ".7–2 s",
+      "transition": "Motivated cut with reason, then hold",
+      "damping": "No extra tracking filter",
+      "deadzone": "Tracking off",
+      "avoid": "Hold through recovery. Avoid a second push during the reaction.",
+      "example": {
+        "time": 0,
+        "camera": "reactionCloseup",
+        "focus": "nico",
+        "framing": "reaction",
+        "motion": {
+          "mode": "reaction"
+        }
+      }
+    },
+    "keywords": [],
+    "capability": "alias"
+  }
+]

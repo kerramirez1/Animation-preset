@@ -1,0 +1,87 @@
+{
+  "version": 2,
+  "format": "wide",
+  "shots": [
+    {
+      "actor": "nico",
+      "action": "swimIdle",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "swimForward",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "follow",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "swimFast",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "follow",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "swimUnderwater",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "dive",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "surface",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "treadWater",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "struggleWater",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "sink",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    }
+  ]
+}

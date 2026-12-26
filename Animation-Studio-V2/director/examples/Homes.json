@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "format": "wide",
+  "shots": [
+    { "world": "simpleHouse", "camera": "worldRoute", "duration": 22, "transition": "cut" },
+    {
+      "world": "bahayKubo",
+      "camera": "worldRoute",
+      "duration": 22,
+      "transition": "crossfade",
+      "overlap": 0.6
+    },
+    {
+      "world": "mountainCabin",
+      "camera": "worldRoute",
+      "duration": 22,
+      "transition": "crossfade",
+      "overlap": 0.6
+    },
+    {
+      "world": "studioApartment",
+      "camera": "worldRoute",
+      "duration": 22,
+      "transition": "crossfade",
+      "overlap": 0.6
+    }
+  ]
+}

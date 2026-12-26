@@ -1,0 +1,1186 @@
+[
+  {
+    "category": "actions",
+    "id": "idle",
+    "source": "src/motion.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "wave",
+    "source": "src/motion.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "walk",
+    "source": "src/motion.mjs",
+    "keywords": [],
+    "nameTerms": "lakad lumakad",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "talk",
+    "source": "src/motion.mjs",
+    "keywords": [],
+    "nameTerms": "magsalita usap",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "think",
+    "source": "src/motion.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "point",
+    "source": "src/motion.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "laugh",
+    "source": "src/motion.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "surprise",
+    "source": "src/motion.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "march",
+    "source": "src/motion.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "walkForward",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "lakad lumakad",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "walkAway",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "lakad lumakad",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "walkTravel",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "lakad lumakad",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "run",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "takbo tumakbo",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "sprint",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "stepBack",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "turnAround",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "sitDown",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "umupo maupo",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "sitIdle",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "umupo maupo",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "standUp",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "tumayo tayo",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "kneel",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "crouch",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "bendOver",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "lieDown",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "sleep",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "wakeUp",
+    "source": "src/acting.mjs",
+    "keywords": [
+      "gising",
+      "gumising"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "jump",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "talon tumalon",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "fall",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "hulog nahulog",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "getUp",
+    "source": "src/acting.mjs",
+    "preview": "Rise-Preview.png",
+    "keywords": [
+      "bangon",
+      "bumangon",
+      "pagbangon"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "stumble",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "reach",
+    "source": "src/acting.mjs",
+    "polish": {
+      "use": "Use target, measured anchor, hand and duration. Optional trace uses a hex color.",
+      "check": "Require touchBy and the same anchor during contact.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "hawakan",
+      "pintura",
+      "touch",
+      "inspect",
+      "evidence",
+      "abutin"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "grab",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "hawak dakmain",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "pickUp",
+    "source": "src/acting.mjs",
+    "polish": {
+      "use": "Use the real grip, approach and a clear floor mark.",
+      "check": "Review foot plant, grip acquisition and lift.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "pulutin",
+      "kunin",
+      "timba",
+      "pickup"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "putDown",
+    "source": "src/acting.mjs",
+    "polish": {
+      "use": "Choose a measured support and a release time.",
+      "check": "Check contact and the final resting place.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "ibalik",
+      "ibaba",
+      "bitaw"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "holdOneHand",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "hawak humawak",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "holdTwoHands",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "hawak humawak",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "carry",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "buhat dala bitbit",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "give",
+    "source": "src/acting.mjs",
+    "polish": {
+      "use": "Use the object target and handoff recipient.",
+      "check": "Check both hands and the new owner after transfer.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "ipasa",
+      "abot",
+      "handoff"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "receive",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "openDoor",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "pinto pintuan",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "closeDoor",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "pinto pintuan",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "pressButton",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "pour",
+    "source": "src/acting.mjs",
+    "polish": {
+      "use": "Give both vessels fill, then set target, into and amount.",
+      "check": "Check capacity, rim height and retained fill.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "magbuhos",
+      "tubig",
+      "salin",
+      "liquid",
+      "transfer"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "drink",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "inom uminom",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "eat",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "kain kumain",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "usePhone",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "read",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "write",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "dig",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "pullRope",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "push",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "pull",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "lookLeft",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "lookRight",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "lookUp",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "lookDown",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "doubleTake",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "nodYes",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "shakeHeadNo",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "ulo",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "shrug",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "crossArms",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "handsOnHips",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "facepalm",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "panic",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "tremble",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "angryTalk",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "nameTerms": "magsalita usap",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "argue",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "explain",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "whisper",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "sigh",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "leanBack",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "listen",
+    "source": "src/acting.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "swimIdle",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "langoy lumangoy",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "swimForward",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "langoy lumangoy",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "swimFast",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "langoy lumangoy",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "swimUnderwater",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "langoy lumangoy",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "dive",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "surface",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "treadWater",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "tubig dagat",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "struggleWater",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "tubig dagat",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "sink",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "climbLadder",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "akyat umakyat hagdan",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "climbDown",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "akyat umakyat",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "climbRope",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "akyat umakyat",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "climbWall",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "akyat umakyat",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "climbLedge",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "akyat umakyat",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "hang",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "hangSwing",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "pullUp",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "slideRope",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "jumpOff",
+    "source": "src/adventure.mjs",
+    "keywords": [],
+    "nameTerms": "talon tumalon",
+    "capability": "registered"
+  },
+  {
+    "category": "actions",
+    "id": "stir",
+    "source": "production/acting.mjs",
+    "aliasOf": "holdOneHand",
+    "requires": {
+      "target": [
+        "ladle",
+        "spatula"
+      ],
+      "link": [
+        "bowl",
+        "fryingPan"
+      ],
+      "hand": "one hand"
+    },
+    "keywords": [
+      "halo",
+      "haluin"
+    ],
+    "capability": "linked action"
+  },
+  {
+    "category": "actions",
+    "id": "scoop",
+    "source": "production/acting.mjs",
+    "aliasOf": "holdOneHand",
+    "requires": {
+      "target": [
+        "ladle"
+      ],
+      "link": [
+        "bowl",
+        "fryingPan"
+      ],
+      "hand": "one hand"
+    },
+    "keywords": [
+      "sandok"
+    ],
+    "capability": "linked action"
+  },
+  {
+    "category": "actions",
+    "id": "chop",
+    "source": "production/acting.mjs",
+    "aliasOf": "holdOneHand",
+    "requires": {
+      "target": [
+        "kitchenKnife"
+      ],
+      "link": [
+        "choppingBoard"
+      ],
+      "hand": "one hand"
+    },
+    "preview": "Story-Chop.png",
+    "keywords": [
+      "hiwa",
+      "tadtad",
+      "maghiwa"
+    ],
+    "capability": "linked action"
+  },
+  {
+    "category": "actions",
+    "id": "coverNose",
+    "source": "src/acting.mjs",
+    "aliasOf": "reach",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "chew",
+    "source": "src/acting.mjs",
+    "aliasOf": "eat",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "present",
+    "source": "src/acting.mjs",
+    "aliasOf": "holdOneHand",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "handshake",
+    "source": "src/acting.mjs",
+    "aliasOf": "give",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "hug",
+    "source": "src/acting.mjs",
+    "aliasOf": "holdTwoHands",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "highFive",
+    "source": "src/motion.mjs",
+    "aliasOf": "wave",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "patShoulder",
+    "source": "src/acting.mjs",
+    "aliasOf": "reach",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "talking",
+    "source": "src/motion.mjs",
+    "aliasOf": "talk",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "listening",
+    "source": "src/acting.mjs",
+    "aliasOf": "listen",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "interrupt",
+    "source": "src/acting.mjs",
+    "aliasOf": "argue",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "whispering",
+    "source": "src/acting.mjs",
+    "aliasOf": "whisper",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "helpStand",
+    "source": "src/acting.mjs",
+    "aliasOf": "pull",
+    "keywords": [],
+    "nameTerms": "tumayo tayo",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "carryInjured",
+    "source": "src/acting.mjs",
+    "aliasOf": "carry",
+    "keywords": [],
+    "nameTerms": "buhat dala bitbit",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "rescue",
+    "source": "src/acting.mjs",
+    "aliasOf": "pull",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "lift",
+    "source": "src/acting.mjs",
+    "aliasOf": "pickUp",
+    "polish": {
+      "use": "Set physical.mass on the prop and allow time to shift weight.",
+      "check": "Check grip and choose two hands for large objects.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "buhatin",
+      "mabigat",
+      "weight",
+      "heavy"
+    ],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "throw",
+    "source": "src/acting.mjs",
+    "aliasOf": "give",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "catch",
+    "source": "src/acting.mjs",
+    "aliasOf": "receive",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "sitOnChair",
+    "source": "src/acting.mjs",
+    "aliasOf": "sitDown",
+    "keywords": [],
+    "nameTerms": "umupo maupo upuan silya",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "lieOnBed",
+    "source": "src/acting.mjs",
+    "aliasOf": "lieDown",
+    "keywords": [],
+    "nameTerms": "kama higaan",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "openCabinet",
+    "source": "src/acting.mjs",
+    "aliasOf": "openDoor",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "openChest",
+    "source": "src/acting.mjs",
+    "aliasOf": "openDoor",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "closeChest",
+    "source": "src/acting.mjs",
+    "aliasOf": "closeDoor",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "climbFence",
+    "source": "src/adventure.mjs",
+    "aliasOf": "climbWall",
+    "keywords": [],
+    "nameTerms": "akyat umakyat",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "enterWindow",
+    "source": "src/adventure.mjs",
+    "aliasOf": "climbLedge",
+    "keywords": [],
+    "nameTerms": "bintana",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "enterVehicle",
+    "source": "src/acting.mjs",
+    "aliasOf": "sitDown",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "exitVehicle",
+    "source": "src/acting.mjs",
+    "aliasOf": "standUp",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "drive",
+    "source": "src/acting.mjs",
+    "aliasOf": "sitIdle",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "brake",
+    "source": "src/acting.mjs",
+    "aliasOf": "leanBack",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "breakdown",
+    "source": "src/acting.mjs",
+    "aliasOf": "doubleTake",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "steer",
+    "source": "src/acting.mjs",
+    "aliasOf": "sitIdle",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "crowdReaction",
+    "source": "src/motion.mjs",
+    "aliasOf": "surprise",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "celebration",
+    "source": "src/acting.mjs",
+    "aliasOf": "jump",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "groupPanic",
+    "source": "src/acting.mjs",
+    "aliasOf": "panic",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "bump",
+    "source": "src/acting.mjs",
+    "aliasOf": "stumble",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "slip",
+    "source": "src/acting.mjs",
+    "aliasOf": "fall",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "dodge",
+    "source": "src/acting.mjs",
+    "aliasOf": "leanBack",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "struggle",
+    "source": "src/acting.mjs",
+    "aliasOf": "tremble",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "land",
+    "source": "src/acting.mjs",
+    "aliasOf": "crouch",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "recover",
+    "source": "src/acting.mjs",
+    "aliasOf": "getUp",
+    "preview": "Rise-Preview.png",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "lookAround",
+    "source": "src/acting.mjs",
+    "aliasOf": "lookLeft",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "discoverObject",
+    "source": "src/acting.mjs",
+    "aliasOf": "doubleTake",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "walkUpstairs",
+    "source": "src/motion.mjs",
+    "aliasOf": "walk",
+    "keywords": [],
+    "nameTerms": "lakad lumakad",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "walkDownstairs",
+    "source": "src/motion.mjs",
+    "aliasOf": "walk",
+    "keywords": [],
+    "nameTerms": "lakad lumakad",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "enterRoom",
+    "source": "src/acting.mjs",
+    "aliasOf": "walkForward",
+    "keywords": [],
+    "nameTerms": "silid kwarto",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "openWindow",
+    "source": "src/acting.mjs",
+    "aliasOf": "openDoor",
+    "keywords": [],
+    "nameTerms": "bintana",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "closeWindow",
+    "source": "src/acting.mjs",
+    "aliasOf": "closeDoor",
+    "keywords": [],
+    "nameTerms": "bintana",
+    "capability": "alias"
+  },
+  {
+    "category": "actions",
+    "id": "release",
+    "source": "src/acting.mjs",
+    "aliasOf": "putDown",
+    "keywords": [],
+    "capability": "alias"
+  }
+]

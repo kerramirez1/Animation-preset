@@ -1,0 +1,121 @@
+{
+  "title": "The lantern keeper",
+  "version": 1,
+  "world": "victorianHouse",
+  "lighting": "cinematicNight",
+  "weather": "rain",
+  "duration": 13,
+  "seed": 42,
+  "fps": 30,
+  "characters": [
+    {
+      "id": "nico",
+      "costume": "raincoat",
+      "state": "wet",
+      "at": [
+        -1.19,
+        0,
+        1.22
+      ],
+      "emotion": "nervous"
+    }
+  ],
+  "props": [
+    {
+      "id": "chest",
+      "type": "treasureChest",
+      "at": [
+        0.18,
+        0,
+        1.78
+      ]
+    },
+    {
+      "id": "light",
+      "type": "lantern",
+      "at": [
+        1.23,
+        0,
+        1.84
+      ]
+    },
+    {
+      "id": "dog",
+      "at": [
+        1.42,
+        0,
+        0.58
+      ]
+    }
+  ],
+  "sequence": [
+    {
+      "time": 0,
+      "camera": "worldRoute",
+      "duration": 5,
+      "action": "idle",
+      "cue": 0
+    },
+    {
+      "time": 1.8,
+      "action": "walk",
+      "move": [
+        -0.63,
+        0,
+        1.56
+      ],
+      "duration": 2.22,
+      "camera": "tracking"
+    },
+    {
+      "time": 4.1,
+      "action": "lookAround",
+      "emotion": "curious",
+      "camera": "reactionShot"
+    },
+    {
+      "time": 5.45,
+      "action": "kneel",
+      "camera": "cinematicDrift"
+    },
+    {
+      "time": 6.7,
+      "actor": "chest",
+      "value": 1,
+      "duration": 1.46,
+      "camera": "objectReveal",
+      "focus": "chest"
+    },
+    {
+      "time": 7.2,
+      "actor": "chest",
+      "effect": "goldenGlow",
+      "duration": 5.8
+    },
+    {
+      "time": 8.41,
+      "actor": "dog",
+      "value": 1,
+      "duration": 0.45
+    },
+    {
+      "time": 8.7,
+      "action": "surprise",
+      "emotion": "shocked",
+      "camera": "reactionCloseup",
+      "sweat": 0.5
+    },
+    {
+      "time": 10,
+      "action": "point",
+      "emotion": "excited",
+      "camera": "pullAndDrift",
+      "sweat": 0
+    },
+    {
+      "time": 11.1,
+      "cue": 1,
+      "duration": 1.6
+    }
+  ]
+}

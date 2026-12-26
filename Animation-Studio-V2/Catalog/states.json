@@ -1,0 +1,220 @@
+[
+  {
+    "category": "states",
+    "id": "clean",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "new",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "dry",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "wet",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "soaked",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "dirty",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "muddy",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "dusty",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "rusty",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "worn",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "old",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "snowy",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "frozen",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "autumn",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "healthy",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "abandoned",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "burned",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "injured",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "damaged",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "torn",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "broken",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "cracked",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "scratched",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "polished",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "on",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "off",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "flickering",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "calm",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "rough",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "polluted",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "states",
+    "id": "flooded",
+    "source": "production/appearance.mjs",
+    "keywords": [],
+    "nameTerms": "baha binaha",
+    "capability": "registered"
+  }
+]

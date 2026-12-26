@@ -1,0 +1,39 @@
+**/node_modules/
+Animation-Studio-V2/tools/*.html
+*.zip
+
+# Local assistant memory, configuration and credentials
+/.workbuddy-ai/
+/.codex/
+**/Microsoft/Windows/PowerShell/ModuleAnalysisCache*
+.env
+.env.*
+!.env.example
+
+# Local diagnostics, renders and historical exports
+/output/
+/tmp/
+/Archive/
+/Dito mo e save ang animation na gawa mo!/
+/Katana-Bamboo-56s.json
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Publish the delivery guide only. Finished episodes belong to the owner.
+/Finished-Projects/*
+!/Finished-Projects/README.md
+
+# New story folders stay local. Keep the template and studio test fixtures.
+/Animation-Studio-V2/Episode-*/
+!/Animation-Studio-V2/Episode-Flow/
+!/Animation-Studio-V2/Episode-Template/
+!/Animation-Studio-V2/Episode-Lantern/
+!/Animation-Studio-V2/Episode-ConnectedHarbor/
+!/Animation-Studio-V2/Episode-ConnectedInstrument/
+!/Animation-Studio-V2/Episode-ConnectedPost/
+!/Animation-Studio-V2/Episode-ConnectedSection/
+!/Animation-Studio-V2/Episode-SoundingsDeck/
+!/Animation-Studio-V2/Episode-SoundingsLab/

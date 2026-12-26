@@ -1,0 +1,750 @@
+{
+  "workflow": 32,
+  "entry": "AI/START-HERE.md",
+  "cameraDirection": {
+    "source": "user",
+    "referenceVideoRequired": false,
+    "beforeFinalSetSelection": true
+  },
+  "authoring": {
+    "template": "Episode-Flow/main.mjs",
+    "workflow": "AI/WORKFLOW.md",
+    "cameraPlan": "AI/CAMERA-PLAN.md",
+    "cameraPlanTemplate": "AI/CAMERA-PLAN-TEMPLATE.md",
+    "polish": "AI/STORY-POLISH.md",
+    "camera": "AI/CAMERA-STABILITY.md",
+    "connected": "AI/CONNECTED-CAMERA.md",
+    "characters": "AI/HYBRID-CHARACTERS.md",
+    "cutout": "AI/CUTOUT-DEPTH.md"
+  },
+  "total": 1108,
+  "categories": {
+    "characters": {
+      "file": "Catalog/characters.json",
+      "count": 28
+    },
+    "overlays": {
+      "file": "Catalog/overlays.json",
+      "count": 9
+    },
+    "formations": {
+      "file": "Catalog/formations.json",
+      "count": 8
+    },
+    "worlds": {
+      "file": "Catalog/worlds.json",
+      "count": 151
+    },
+    "connectors": {
+      "file": "Catalog/connectors.json",
+      "count": 14
+    },
+    "travelPresets": {
+      "file": "Catalog/travelPresets.json",
+      "count": 9
+    },
+    "actions": {
+      "file": "Catalog/actions.json",
+      "count": 140
+    },
+    "directions": {
+      "file": "Catalog/directions.json",
+      "count": 8
+    },
+    "emotions": {
+      "file": "Catalog/emotions.json",
+      "count": 52
+    },
+    "phonemes": {
+      "file": "Catalog/phonemes.json",
+      "count": 11
+    },
+    "props": {
+      "file": "Catalog/objects.json",
+      "count": 344,
+      "guide": "AI/OBJECTS.md",
+      "sheet": "Previews/Objects.jpg",
+      "groups": {
+        "Wall art": [
+          "painting",
+          "familyPortrait",
+          "pictureFrame",
+          "abstractPainting",
+          "poster",
+          "sculpture",
+          "vase",
+          "wallClock",
+          "mirror",
+          "wallBasket"
+        ],
+        "Art supplies": [
+          "canvas",
+          "easel",
+          "paintbrush",
+          "paintRoller",
+          "paintBucket",
+          "palette",
+          "sketchbook",
+          "paintTube",
+          "coloredPencils",
+          "artistBeret"
+        ],
+        "Living room": [
+          "carpet",
+          "chandelier",
+          "floorLamp",
+          "pillow",
+          "coffeeTable",
+          "electricFireplace",
+          "sideTable",
+          "ottoman",
+          "tableLamp",
+          "wallShelf"
+        ],
+        "Bedroom": [
+          "wardrobe",
+          "bedsideTable",
+          "alarmClock",
+          "mattress",
+          "vanityMirror",
+          "dresser",
+          "bolster",
+          "coatRack",
+          "nightLight",
+          "foldedClothes"
+        ],
+        "Bathroom": [
+          "toilet",
+          "bathtub",
+          "shower",
+          "bathroomMirror",
+          "shampooRack",
+          "bathMat",
+          "toiletPaper",
+          "plunger",
+          "washBasin",
+          "toothbrushHolder"
+        ],
+        "Kitchen": [
+          "knifeSet",
+          "choppingBlock",
+          "rollingPin",
+          "spiceRack",
+          "whisk",
+          "tongs",
+          "strainer",
+          "mortarPestle",
+          "measuringCup",
+          "kitchenUtensils"
+        ],
+        "Office": [
+          "printer",
+          "folder",
+          "documents",
+          "stapler",
+          "scissors",
+          "whiteboard",
+          "clipboard",
+          "deskCalendar",
+          "ballpen",
+          "fileTray"
+        ],
+        "School": [
+          "blackboard",
+          "chalk",
+          "schoolDesk",
+          "globe",
+          "notebook",
+          "crayons",
+          "ruler",
+          "eraser",
+          "pencilCase",
+          "diploma"
+        ],
+        "Street": [
+          "streetlight",
+          "trafficLight",
+          "roadSign",
+          "bench",
+          "mailbox",
+          "manhole",
+          "trafficCone",
+          "bollard",
+          "fireHydrant",
+          "busStopSign"
+        ],
+        "Historical": [
+          "scroll",
+          "quill",
+          "waxSeal",
+          "armor",
+          "torch",
+          "cannon",
+          "antiqueChair",
+          "inkwell",
+          "hourglass",
+          "antiqueChest"
+        ],
+        "Construction": [
+          "cementBag",
+          "brickStack",
+          "woodPlanks",
+          "spade",
+          "snowShovel",
+          "scaffolding",
+          "hardHat",
+          "wheelbarrow",
+          "saw",
+          "trowel"
+        ],
+        "Storytelling": [
+          "letter",
+          "photograph",
+          "diary",
+          "newspaper",
+          "weddingRing",
+          "invitation",
+          "giftBox",
+          "envelope",
+          "locket",
+          "photoAlbum"
+        ],
+        "Electronics": [
+          "tablet",
+          "radio",
+          "microphone",
+          "speaker",
+          "projector",
+          "cctvCamera",
+          "headphones",
+          "router",
+          "gameController",
+          "videoCamera"
+        ],
+        "Nature": [
+          "flowerArrangement",
+          "flower",
+          "rose",
+          "sunflower",
+          "branch",
+          "stone",
+          "mushroom",
+          "fallenLog",
+          "pottedFern",
+          "pebbles"
+        ],
+        "Disaster": [
+          "brokenChair",
+          "brokenTable",
+          "debris",
+          "shatteredWindow",
+          "damagedPipe",
+          "rubble",
+          "crackedWall",
+          "fallenBeam",
+          "bentSign",
+          "brokenDoor"
+        ]
+      }
+    },
+    "dressing": {
+      "file": "Catalog/dressing.json",
+      "count": 7
+    },
+    "animals": {
+      "file": "Catalog/animals.json",
+      "count": 31
+    },
+    "vehicles": {
+      "file": "Catalog/vehicles.json",
+      "count": 28
+    },
+    "costumes": {
+      "file": "Catalog/costumes.json",
+      "count": 26
+    },
+    "portraits": {
+      "file": "Catalog/portraits.json",
+      "count": 2
+    },
+    "accessories": {
+      "file": "Catalog/accessories.json",
+      "count": 6
+    },
+    "states": {
+      "file": "Catalog/states.json",
+      "count": 31
+    },
+    "effects": {
+      "file": "Catalog/effects.json",
+      "count": 39
+    },
+    "physics": {
+      "file": "Catalog/physics.json",
+      "count": 17
+    },
+    "cameras": {
+      "file": "Catalog/cameras.json",
+      "count": 105
+    },
+    "lighting": {
+      "file": "Catalog/lighting.json",
+      "count": 28
+    },
+    "weather": {
+      "file": "Catalog/weather.json",
+      "count": 8
+    },
+    "audio": {
+      "file": "Catalog/audio.json",
+      "count": 6
+    }
+  },
+  "dependencies": {
+    "src/profiles.mjs": [],
+    "production/composition.mjs": [
+      "director/timeline.mjs",
+      "production/mobile-captions.mjs",
+      "production/story-camera.mjs"
+    ],
+    "production/plan.mjs": [
+      "Camera-Presets/Camera-Kit.mjs",
+      "production/connected-camera.mjs",
+      "production/dressing.mjs",
+      "production/mobile-captions.mjs",
+      "production/phases.mjs",
+      "production/registry.mjs",
+      "production/rig.mjs",
+      "production/story-camera.mjs",
+      "src/costumes.mjs",
+      "src/cutout.mjs",
+      "world/connection-plan.mjs"
+    ],
+    "world/land.mjs": [],
+    "world/checkpoint.mjs": [
+      "world/land.mjs"
+    ],
+    "world/interiors.mjs": [
+      "world/buildings.mjs",
+      "world/furnishings.mjs",
+      "world/gardens.mjs",
+      "world/kit.mjs"
+    ],
+    "world/estates.mjs": [
+      "world/flora.mjs",
+      "world/props.mjs",
+      "world/weather.mjs"
+    ],
+    "world/rooms.mjs": [
+      "world/props.mjs",
+      "world/story-rooms.mjs",
+      "world/venues.mjs",
+      "world/weather.mjs"
+    ],
+    "world/transport.mjs": [
+      "world/flora.mjs",
+      "world/props.mjs",
+      "world/weather.mjs"
+    ],
+    "world/below-deck.mjs": [
+      "world/land.mjs",
+      "world/locations.mjs",
+      "world/props.mjs",
+      "world/ship-fittings.mjs"
+    ],
+    "world/venues.mjs": [
+      "world/districts.mjs",
+      "world/props.mjs"
+    ],
+    "world/landmarks.mjs": [
+      "world/districts.mjs",
+      "world/flora.mjs",
+      "world/props.mjs",
+      "world/venues.mjs"
+    ],
+    "world/story-rooms.mjs": [
+      "world/props.mjs",
+      "world/ship-fittings.mjs",
+      "world/venues.mjs"
+    ],
+    "world/lantern-court.mjs": [],
+    "world/connection-plan.mjs": [
+      "world/districts.mjs",
+      "world/land.mjs",
+      "world/locations.mjs"
+    ],
+    "src/motion.mjs": [
+      "src/acting.mjs",
+      "src/ink.mjs"
+    ],
+    "src/acting.mjs": [
+      "src/adventure.mjs",
+      "src/ink.mjs"
+    ],
+    "src/adventure.mjs": [
+      "src/ink.mjs"
+    ],
+    "production/acting.mjs": [
+      "production/motion.mjs",
+      "production/registry.mjs",
+      "production/rig.mjs",
+      "src/index.mjs",
+      "src/motion.mjs"
+    ],
+    "src/views.mjs": [],
+    "src/expressions.mjs": [
+      "src/ink.mjs"
+    ],
+    "src/story.mjs": [
+      "src/details.mjs",
+      "src/everyday.mjs",
+      "src/ink.mjs"
+    ],
+    "production/props.mjs": [
+      "production/food.mjs",
+      "production/object-pack.mjs",
+      "production/phases.mjs",
+      "production/rig.mjs",
+      "production/supplies.mjs",
+      "src/index.mjs",
+      "world/props.mjs",
+      "world/ship-fittings.mjs"
+    ],
+    "production/food.mjs": [
+      "production/rig.mjs",
+      "world/ship-fittings.mjs"
+    ],
+    "production/supplies.mjs": [
+      "production/rig.mjs",
+      "world/ship-fittings.mjs"
+    ],
+    "production/phases.mjs": [
+      "production/object-pack.mjs",
+      "production/rig.mjs"
+    ],
+    "production/object-art.mjs": [
+      "production/object-kit.mjs"
+    ],
+    "production/object-home.mjs": [
+      "production/object-art.mjs",
+      "production/object-kit.mjs"
+    ],
+    "production/object-work.mjs": [
+      "production/object-home.mjs",
+      "production/object-kit.mjs"
+    ],
+    "production/object-city.mjs": [
+      "production/object-kit.mjs"
+    ],
+    "production/object-story.mjs": [
+      "production/object-kit.mjs",
+      "production/object-work.mjs"
+    ],
+    "production/object-outdoors.mjs": [
+      "production/object-city.mjs",
+      "production/object-kit.mjs"
+    ],
+    "production/dressing.mjs": [
+      "world/story-rooms.mjs"
+    ],
+    "production/animals.mjs": [
+      "production/rig.mjs"
+    ],
+    "production/vehicles.mjs": [
+      "production/rig.mjs",
+      "world/weather.mjs"
+    ],
+    "production/appearance.mjs": [
+      "production/rig.mjs",
+      "src/costumes.mjs",
+      "src/index.mjs",
+      "src/ink.mjs"
+    ],
+    "src/lantern.mjs": [
+      "src/details.mjs",
+      "src/ink.mjs"
+    ],
+    "production/effects.mjs": [
+      "production/rig.mjs",
+      "world/accents.mjs",
+      "world/land.mjs"
+    ],
+    "world/routes.mjs": [
+      "world/buildings.mjs",
+      "world/interiors.mjs",
+      "world/land.mjs",
+      "world/locations.mjs"
+    ],
+    "Camera-Presets/Camera-Kit.mjs": [],
+    "world/engine.mjs": [
+      "world/accents.mjs",
+      "world/buildings.mjs",
+      "world/harvest.mjs",
+      "world/hauler.mjs",
+      "world/interiors.mjs",
+      "world/kit.mjs",
+      "world/land.mjs",
+      "world/locations.mjs",
+      "world/room-kit.mjs",
+      "world/sets.mjs",
+      "world/sky.mjs",
+      "world/story-light.mjs",
+      "world/tiles.mjs",
+      "world/weather.mjs"
+    ],
+    "production/registry.mjs": [
+      "Camera-Presets/Camera-Kit.mjs",
+      "production/animals.mjs",
+      "production/appearance.mjs",
+      "production/dressing.mjs",
+      "production/effects.mjs",
+      "production/props.mjs",
+      "production/vehicles.mjs",
+      "src/index.mjs",
+      "src/lantern.mjs",
+      "world/connection-plan.mjs",
+      "world/land.mjs",
+      "world/locations.mjs",
+      "world/weather.mjs"
+    ],
+    "world/weather.mjs": [
+      "world/land.mjs"
+    ],
+    "production/audio.mjs": [],
+    "director/timeline.mjs": [
+      "Camera-Presets/Camera-Kit.mjs",
+      "src/adventure.mjs",
+      "src/index.mjs",
+      "world/land.mjs",
+      "world/locations.mjs",
+      "world/weather.mjs"
+    ],
+    "production/mobile-captions.mjs": [],
+    "production/story-camera.mjs": [
+      "Camera-Presets/Camera-Kit.mjs",
+      "production/camera-detail.mjs",
+      "production/registry.mjs",
+      "production/rig.mjs"
+    ],
+    "production/connected-camera.mjs": [
+      "Camera-Presets/Camera-Kit.mjs"
+    ],
+    "production/rig.mjs": [
+      "world/kit.mjs"
+    ],
+    "src/costumes.mjs": [
+      "src/details.mjs",
+      "src/ink.mjs"
+    ],
+    "src/cutout.mjs": [
+      "src/ink.mjs"
+    ],
+    "world/buildings.mjs": [
+      "world/furnishings.mjs",
+      "world/kit.mjs"
+    ],
+    "world/furnishings.mjs": [
+      "world/kit.mjs"
+    ],
+    "world/gardens.mjs": [
+      "world/flora.mjs",
+      "world/land.mjs"
+    ],
+    "world/kit.mjs": [
+      "src/palette.mjs",
+      "world/accents.mjs",
+      "world/geometry.mjs",
+      "world/materials.mjs",
+      "world/weather.mjs"
+    ],
+    "world/flora.mjs": [
+      "world/kit.mjs"
+    ],
+    "world/props.mjs": [],
+    "world/locations.mjs": [
+      "world/districts.mjs",
+      "world/land.mjs",
+      "world/story-rooms.mjs"
+    ],
+    "world/ship-fittings.mjs": [
+      "world/props.mjs"
+    ],
+    "world/districts.mjs": [],
+    "src/ink.mjs": [
+      "src/palette.mjs"
+    ],
+    "production/motion.mjs": [
+      "production/rig.mjs"
+    ],
+    "src/index.mjs": [
+      "src/acting.mjs",
+      "src/adventure.mjs",
+      "src/costumes.mjs",
+      "src/cutout.mjs",
+      "src/expressions.mjs",
+      "src/garment.mjs",
+      "src/ink.mjs",
+      "src/lantern.mjs",
+      "src/motion.mjs",
+      "src/portrait.mjs",
+      "src/profiles.mjs",
+      "src/story.mjs",
+      "src/views.mjs",
+      "src/wardrobe.mjs"
+    ],
+    "src/details.mjs": [
+      "src/ink.mjs",
+      "src/weave.mjs"
+    ],
+    "src/everyday.mjs": [
+      "src/details.mjs",
+      "src/ink.mjs"
+    ],
+    "production/object-pack.mjs": [
+      "production/object-art.mjs",
+      "production/object-city.mjs",
+      "production/object-home.mjs",
+      "production/object-kit.mjs",
+      "production/object-outdoors.mjs",
+      "production/object-story.mjs",
+      "production/object-work.mjs"
+    ],
+    "production/object-kit.mjs": [
+      "production/rig.mjs",
+      "production/spatial.mjs"
+    ],
+    "world/accents.mjs": [],
+    "world/harvest.mjs": [
+      "world/checkpoint.mjs",
+      "world/industry.mjs",
+      "world/kit.mjs",
+      "world/land.mjs"
+    ],
+    "world/hauler.mjs": [
+      "world/checkpoint.mjs",
+      "world/geometry.mjs",
+      "world/kit.mjs",
+      "world/land.mjs"
+    ],
+    "world/room-kit.mjs": [
+      "world/kit.mjs"
+    ],
+    "world/sets.mjs": [
+      "world/below-deck.mjs",
+      "world/estates.mjs",
+      "world/kit.mjs",
+      "world/land.mjs",
+      "world/landmarks.mjs",
+      "world/lantern-court.mjs",
+      "world/rooms.mjs",
+      "world/transport.mjs"
+    ],
+    "world/sky.mjs": [
+      "world/land.mjs"
+    ],
+    "world/story-light.mjs": [],
+    "world/tiles.mjs": [
+      "world/architecture.mjs",
+      "world/buildings.mjs",
+      "world/coast.mjs",
+      "world/exteriors.mjs",
+      "world/flora.mjs",
+      "world/gardens.mjs",
+      "world/harvest.mjs",
+      "world/industry.mjs",
+      "world/interiors.mjs",
+      "world/kit.mjs",
+      "world/land.mjs",
+      "world/props.mjs",
+      "world/streets.mjs",
+      "world/terrain.mjs",
+      "world/waters.mjs",
+      "world/wilds.mjs"
+    ],
+    "production/camera-detail.mjs": [],
+    "src/palette.mjs": [],
+    "world/geometry.mjs": [
+      "world/land.mjs"
+    ],
+    "world/materials.mjs": [
+      "world/land.mjs"
+    ],
+    "src/garment.mjs": [
+      "src/garment-map.mjs",
+      "src/ink.mjs"
+    ],
+    "src/portrait.mjs": [
+      "src/cutout.mjs",
+      "src/details.mjs",
+      "src/everyday.mjs",
+      "src/expression.mjs",
+      "src/face-shading.mjs",
+      "src/hats.mjs",
+      "src/ink.mjs",
+      "src/lantern.mjs",
+      "src/story.mjs"
+    ],
+    "src/wardrobe.mjs": [
+      "src/details.mjs",
+      "src/everyday.mjs",
+      "src/ink.mjs",
+      "src/story.mjs"
+    ],
+    "src/weave.mjs": [],
+    "production/spatial.mjs": [
+      "production/colliders.mjs",
+      "world/accents.mjs"
+    ],
+    "world/industry.mjs": [
+      "world/props.mjs"
+    ],
+    "world/architecture.mjs": [
+      "world/land.mjs"
+    ],
+    "world/coast.mjs": [
+      "world/kit.mjs"
+    ],
+    "world/exteriors.mjs": [
+      "world/frontage.mjs",
+      "world/props.mjs",
+      "world/roofs.mjs"
+    ],
+    "world/streets.mjs": [
+      "world/props.mjs"
+    ],
+    "world/terrain.mjs": [
+      "world/kit.mjs",
+      "world/land.mjs",
+      "world/props.mjs",
+      "world/terrain-material.mjs",
+      "world/weather.mjs"
+    ],
+    "world/waters.mjs": [
+      "world/props.mjs"
+    ],
+    "world/wilds.mjs": [
+      "world/props.mjs"
+    ],
+    "src/garment-map.mjs": [],
+    "src/expression.mjs": [
+      "src/expressions.mjs",
+      "src/ink.mjs",
+      "src/lantern.mjs"
+    ],
+    "src/face-shading.mjs": [],
+    "src/hats.mjs": [
+      "src/details.mjs",
+      "src/ink.mjs"
+    ],
+    "production/colliders.mjs": [],
+    "world/frontage.mjs": [
+      "world/props.mjs"
+    ],
+    "world/roofs.mjs": [
+      "world/props.mjs"
+    ],
+    "world/terrain-material.mjs": [
+      "world/accents.mjs"
+    ]
+  }
+}

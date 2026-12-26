@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "format": "vertical",
+  "shots": [
+    {
+      "world": "harvestCheckpoint",
+      "seed": 42,
+      "camera": "worldRoute",
+      "duration": 22,
+      "transition": "cut"
+    },
+    { "world": "gravelRun", "seed": 42, "camera": "worldRoute", "duration": 12, "transition": "cut" },
+    {
+      "world": "gravelCheckpoint",
+      "seed": 42,
+      "camera": "worldRoute",
+      "duration": 22,
+      "transition": "crossfade",
+      "overlap": 0.6
+    }
+  ]
+}

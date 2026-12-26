@@ -1,0 +1,440 @@
+[
+  {
+    "category": "emotions",
+    "id": "neutral",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "angry",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "furious",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "sad",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "crying",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "scared",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "terrified",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "confused",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "suspicious",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "smug",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "bored",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "sleepy",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "deadpan",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "disgusted",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "embarrassed",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "determined",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "evilGrin",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "squint",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "wink",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "scream",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "eyesClosed",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "stern",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "grin",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "laugh",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "whistle",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "nervous",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "shock",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "relief",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "relief open",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "dazed",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "pained",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "smile",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "nameTerms": "ngiti ngumiti",
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "smile closed",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "nameTerms": "ngiti ngumiti",
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "lick",
+    "source": "src/expressions.mjs",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "emotions",
+    "id": "genuineSmile",
+    "source": "src/expressions.mjs",
+    "aliasOf": "smile",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "nameTerms": "ngiti ngumiti",
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "excited",
+    "source": "src/expressions.mjs",
+    "aliasOf": "grin",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "laughing",
+    "source": "src/expressions.mjs",
+    "aliasOf": "laugh",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "disappointment",
+    "source": "src/expressions.mjs",
+    "aliasOf": "sad",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "grief",
+    "source": "src/expressions.mjs",
+    "aliasOf": "crying",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "frozenInFear",
+    "source": "src/expressions.mjs",
+    "aliasOf": "terrified",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "irritated",
+    "source": "src/expressions.mjs",
+    "aliasOf": "angry",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "frustrated",
+    "source": "src/expressions.mjs",
+    "aliasOf": "stern",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "surprised",
+    "source": "src/expressions.mjs",
+    "aliasOf": "shock",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "shocked",
+    "source": "src/expressions.mjs",
+    "aliasOf": "shock",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "disbelief",
+    "source": "src/expressions.mjs",
+    "aliasOf": "confused",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "realization",
+    "source": "src/expressions.mjs",
+    "aliasOf": "shock",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "curious",
+    "source": "src/expressions.mjs",
+    "aliasOf": "suspicious",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "hurt",
+    "source": "src/expressions.mjs",
+    "aliasOf": "pained",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "exhausted",
+    "source": "src/expressions.mjs",
+    "aliasOf": "sleepy",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "struggling",
+    "source": "src/expressions.mjs",
+    "aliasOf": "pained",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "awkwardSmile",
+    "source": "src/expressions.mjs",
+    "aliasOf": "embarrassed",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "nameTerms": "ngiti ngumiti",
+    "capability": "alias"
+  },
+  {
+    "category": "emotions",
+    "id": "exaggeratedShock",
+    "source": "src/expressions.mjs",
+    "aliasOf": "scream",
+    "preview": "Expressions.jpg",
+    "keywords": [],
+    "capability": "alias"
+  }
+]

@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Round Windows · Director</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --base: #10252d;
+        --panel: #18343c;
+        --line: #36525b;
+        --ink: #f4f0df;
+        --muted: #aec8c9;
+        --accent: #f5c880;
+        --mint: #85d8c5;
+        font:
+          15px/1.45 system-ui,
+          sans-serif;
+        color: var(--ink);
+        background: var(--base);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0 auto;
+        max-width: 1600px;
+        padding: 0 3vw 24px;
+      }
+      header,
+      .bar,
+      .tools,
+      .transport,
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      header,
+      .bar {
+        justify-content: space-between;
+      }
+      header {
+        padding: 18px 0;
+        border-bottom: 1px solid var(--line);
+        margin-bottom: 18px;
+      }
+      h1,
+      h2 {
+        font:
+          600 26px Georgia,
+          serif;
+        margin: 0;
+      }
+      h1 {
+        display: flex;
+        gap: 11px;
+        align-items: center;
+      }
+      h1 span {
+        font: 500 15px system-ui;
+        color: var(--muted);
+        border-left: 1px solid var(--line);
+        padding-left: 12px;
+      }
+      h2 {
+        font-size: 21px;
+      }
+      button,
+      select,
+      input,
+      textarea {
+        font: inherit;
+        color: inherit;
+        background: #102932;
+        border: 1px solid #4a656b;
+        border-radius: 7px;
+        padding: 9px 11px;
+        min-width: 0;
+        max-width: 100%;
+      }
+      button,
+      select {
+        cursor: pointer;
+      }
+      button {
+        font-weight: 600;
+        font-size: 14px;
+        min-height: 40px;
+      }
+      button:hover,
+      select:hover {
+        border-color: var(--mint);
+      }
+      button:disabled {
+        cursor: default;
+        opacity: 0.45;
+      }
+      :focus-visible {
+        outline: 3px solid var(--mint);
+        outline-offset: 2px;
+      }
+      .primary {
+        background: var(--accent);
+        border-color: transparent;
+        color: #16272c;
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(325px, 355px);
+        gap: 22px;
+      }
+      section,
+      aside {
+        min-width: 0;
+      }
+      aside {
+        background: var(--panel);
+        padding: 18px;
+        border-radius: 12px;
+        align-self: start;
+      }
+      small,
+      label,
+      summary,
+      output {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      #mat {
+        display: grid;
+        place-items: center;
+        height: clamp(370px, 57vh, 780px);
+        background: #091b21;
+        border-radius: 9px;
+        overflow: hidden;
+        margin: 12px 0;
+        position: relative;
+      }
+      canvas {
+        display: block;
+      }
+      #transport {
+        margin: 10px 0 22px;
+      }
+      #seek {
+        flex: 1;
+        min-width: 90px;
+      }
+      input[type='range'],
+      input[type='checkbox'] {
+        accent-color: var(--accent);
+        padding: 0;
+      }
+      output {
+        font-variant-numeric: tabular-nums;
+      }
+      #strip {
+        display: flex;
+        gap: 5px;
+        overflow-x: auto;
+        padding: 8px 3px;
+        scrollbar-color: var(--line) transparent;
+      }
+      #strip button {
+        min-width: 128px;
+        display: grid;
+        align-content: start;
+        text-align: left;
+        color: var(--ink);
+        background: #1d424b;
+        border: 1px solid transparent;
+        border-top: 4px solid var(--mint);
+        padding: 9px;
+        position: relative;
+      }
+      #strip button[aria-current='true'] {
+        border-color: var(--accent);
+        background: #433e33;
+      }
+      #strip button span {
+        font-weight: 400;
+        font-size: 12px;
+        color: #d3e3de;
+      }
+      #strip i {
+        background: var(--accent);
+        height: 3px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+      }
+      #status {
+        min-height: 22px;
+        color: var(--accent);
+        font-size: 14px;
+        overflow-wrap: anywhere;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .grid label {
+        display: grid;
+        gap: 4px;
+        align-content: start;
+      }
+      label select,
+      label input:not([type='checkbox']) {
+        width: 100%;
+        font-size: 14px;
+        color: var(--ink);
+      }
+      .wide {
+        grid-column: 1/-1;
+      }
+      .grid .check {
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        min-height: 32px;
+        font-size: 14px;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--line);
+        margin: 14px 0;
+      }
+      summary {
+        cursor: pointer;
+        padding: 7px 0;
+        color: var(--mint);
+      }
+      textarea {
+        width: 100%;
+        font:
+          13px/1.5 Consolas,
+          monospace;
+        resize: vertical;
+      }
+      p {
+        margin: 5px 0 10px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .actions {
+        margin-top: 12px;
+      }
+      #remove {
+        color: #ffb6a5;
+      }
+      #play {
+        min-width: 80px;
+      }
+      #title {
+        font-weight: 600;
+      }
+      @media (max-width: 840px) {
+        main {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        #mat {
+          height: 49svh;
+        }
+        header {
+          margin-bottom: 10px;
+        }
+        h1 {
+          font-size: 22px;
+        }
+        #transport {
+          margin: 5px 0 10px;
+        }
+        input,
+        select {
+          font-size: 16px;
+        }
+      }
+      @media (max-width: 470px) {
+        body {
+          padding: 0 12px 16px;
+        }
+        header {
+          padding: 12px 0;
+        }
+        .tools {
+          gap: 6px;
+        }
+        .tools button,
+        button {
+          padding: 8px;
+        }
+        aside {
+          padding: 12px;
+        }
+        .transport {
+          gap: 6px;
+        }
+        #seek {
+          flex-basis: 100%;
+          order: -1;
+        }
+        h1 span {
+          font-size: 13px;
+        }
+        #mat {
+          height: 43svh;
+        }
+      }
+    </style>
+    <!-- import map -->
+  </head>
+  <body>
+    <header>
+      <h1>
+        <svg
+          aria-hidden="true"
+          width="32"
+          height="32"
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="#f5c880"
+          stroke-width="2.5"
+        >
+          <circle cx="16" cy="16" r="14" />
+          <path d="M2 15h28M16 2v28M5 8l11 7 11-7" /></svg
+        >Round Windows <span>Director</span>
+      </h1>
+      <div class="tools">
+        <button id="open">Open sequence</button
+        ><input id="file" hidden type="file" accept=".json,application/json" /><button id="save">
+          Save sequence</button
+        ><button id="still" class="primary">Export PNG</button>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="bar">
+          <div id="title">Preview</div>
+          <select id="format" aria-label="Preview aspect ratio">
+            <option value="vertical">9:16 · Portrait</option>
+            <option value="wide">16:9 · Landscape</option>
+            <option value="square">1:1 · Square</option>
+          </select>
+        </div>
+        <div id="mat" aria-label="Animated scene"></div>
+        <div class="transport" id="transport">
+          <button id="start" aria-label="Return to start">|◀</button
+          ><button id="play" class="primary">Play</button
+          ><input
+            id="seek"
+            type="range"
+            min="0"
+            value="0"
+            step=".001"
+            aria-label="Sequence time"
+          /><output id="read"></output
+          ><select id="speed" aria-label="Playback speed">
+            <option value=".25">¼×</option>
+            <option value=".5">½×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+          </select>
+        </div>
+        <div class="bar">
+          <h2>Sequence</h2>
+          <button id="add">+ Add shot</button>
+        </div>
+        <div id="strip" aria-label="Shots"></div>
+        <div id="status" role="status">Preparing the stage…</div>
+      </section>
+      <aside>
+        <div class="bar">
+          <h2 id="shot">Shot</h2>
+          <small>Shot settings</small>
+        </div>
+        <hr />
+        <div class="grid">
+          <label>Character<select id="actor"></select></label
+          ><label>Direction<select id="direction"></select></label>
+          <label class="wide">Scene partner<select id="partner"></select></label>
+          <label class="wide">Action<select id="action"></select></label>
+          <label>Expression<select id="expression"></select></label
+          ><label>Prop<select id="prop"></select></label>
+          <label class="wide">World<select id="world"></select></label>
+          <label>Lighting<select id="mood"></select></label>
+          <label>Weather<select id="weather"></select></label>
+          <label>Extras<input id="crowd" type="number" min="0" max="12" step="1" required /></label>
+          <label>World seed<input id="seed" type="number" min="0" max="2147483647" step="1" required /></label>
+          <label class="wide">Camera<select id="camera"></select></label>
+          <label>Framing<select id="framing"></select></label
+          ><label>Speed ramp<select id="ramp"></select></label>
+          <label class="check"><input id="reverse" type="checkbox" />Reverse camera</label>
+          <label class="check"><input id="night" type="checkbox" />Night look</label>
+          <label>Duration (s)<input id="duration" type="number" min=".25" max="60" step="any" /></label>
+          <label>Vignette<input id="vignette" type="range" min="0" max="1" step=".01" /></label>
+          <label>Transition in<select id="transition"></select></label>
+          <label>Overlap (s)<input id="overlap" type="number" min="0" max="3" step="any" /></label>
+        </div>
+        <hr />
+        <details>
+          <summary>Keyframes and travel</summary>
+          <p>
+            Use seconds within this shot. Edit tracks for gaze, expression, phoneme, focus, wrist angles and effects. Use cue values from 0 to 1 for set actions.
+          </p>
+          <textarea id="keys" rows="7" aria-label="Shot tracks and travel" spellcheck="false"></textarea>
+          <div class="actions">
+            <button id="apply">Apply keys</button><button id="speech">Speech example</button>
+          </div>
+        </details>
+        <div class="actions">
+          <button id="duplicate">Duplicate</button
+          ><button id="left" aria-label="Move shot earlier">←</button
+          ><button id="right" aria-label="Move shot later">→</button><button id="remove">Remove</button>
+        </div>
+      </aside>
+    </main>
+    <!-- license --><!-- program -->
+  </body>
+</html>

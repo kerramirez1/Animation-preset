@@ -1,0 +1,61 @@
+[
+  {
+    "category": "weather",
+    "id": "clear",
+    "source": "world/weather.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "weather",
+    "id": "overcast",
+    "source": "world/weather.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "weather",
+    "id": "rain",
+    "source": "world/weather.mjs",
+    "keywords": [],
+    "nameTerms": "ulan umuulan",
+    "capability": "registered"
+  },
+  {
+    "category": "weather",
+    "id": "storm",
+    "source": "world/weather.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "weather",
+    "id": "snow",
+    "source": "world/weather.mjs",
+    "keywords": [],
+    "nameTerms": "niyebe",
+    "capability": "registered"
+  },
+  {
+    "category": "weather",
+    "id": "wind",
+    "source": "world/weather.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "weather",
+    "id": "dust",
+    "source": "world/weather.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "weather",
+    "id": "heavyRain",
+    "source": "world/weather.mjs",
+    "keywords": [],
+    "nameTerms": "ulan umuulan",
+    "capability": "registered"
+  }
+]

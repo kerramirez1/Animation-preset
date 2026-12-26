@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "format": "wide",
+  "shots": [
+    {
+      "actor": "nico",
+      "action": "climbLadder",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "climbDown",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "climbRope",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "climbWall",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "climbLedge",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "hang",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "hangSwing",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "pullUp",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "slideRope",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    },
+    {
+      "actor": "nico",
+      "action": "jumpOff",
+      "framing": "full",
+      "prop": "none",
+      "duration": 3,
+      "camera": "cinematicDrift",
+      "transition": "cut"
+    }
+  ]
+}

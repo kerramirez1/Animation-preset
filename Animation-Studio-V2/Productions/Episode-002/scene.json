@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "title": "The courtyard",
+  "world": "royalCourtyard",
+  "weather": "wind",
+  "lighting": "goldenHour",
+  "duration": 10,
+  "characters": [
+    {
+      "id": "king",
+      "model": "bruno",
+      "costume": "king",
+      "at": [
+        -0.68,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "guest",
+      "model": "aya",
+      "at": [
+        0.68,
+        0,
+        0
+      ],
+      "costume": "teacher"
+    },
+    {
+      "id": "guard",
+      "model": "nico",
+      "at": [
+        1.42,
+        0,
+        -2.3
+      ],
+      "costume": "knight"
+    }
+  ],
+  "props": [
+    {
+      "id": "eagle",
+      "at": [
+        -1,
+        3,
+        -4
+      ]
+    }
+  ],
+  "sequence": [
+    {
+      "time": 0,
+      "camera": "establishingShot",
+      "action": "wave"
+    },
+    {
+      "time": 0,
+      "actor": "guest",
+      "action": "listen"
+    },
+    {
+      "time": 0,
+      "actor": "eagle",
+      "move": [
+        2,
+        5,
+        -2
+      ],
+      "duration": 6
+    },
+    {
+      "time": 1.9,
+      "camera": "dialogueScene",
+      "action": "handshake",
+      "target": "guest",
+      "emotion": "smile",
+      "duration": 3.3
+    },
+    {
+      "time": 5.2,
+      "actor": "guest",
+      "action": "talk",
+      "target": "king",
+      "camera": "dialogueScene",
+      "emotion": "excited"
+    },
+    {
+      "time": 5.2,
+      "actor": "king",
+      "action": "listen"
+    },
+    {
+      "time": 7.5,
+      "actor": "king",
+      "action": "laugh",
+      "emotion": "laugh",
+      "camera": "reactionCloseup",
+      "focus": "king"
+    },
+    {
+      "time": 8.9,
+      "camera": "worldRoute"
+    }
+  ]
+}

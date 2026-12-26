@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Round Windows · Character Studio</title>
+<!-- import map -->
+<style>
+*{box-sizing:border-box}
+:root{--ink:#2e202c;--paper:#faf6ea;--red:#9b3430;--teal:#15554f;--rule:#cfc4b1;--serif:Georgia,'Times New Roman',serif;--mono:'Courier New',monospace}
+body{margin:0;background:#f5efe3;color:var(--ink);font:15px/1.4 system-ui,sans-serif}
+main,header{max-width:1130px;margin:auto;width:92%}
+header{display:flex;align-items:center;border-bottom:1px solid var(--ink);padding:22px 0 17px;gap:13px}
+header svg{height:42px;width:42px;color:var(--red)}
+h1{font:700 29px/1 var(--serif);letter-spacing:-1.3px;margin:0}
+.eyebrow,.stamp,small,output{font:700 12px/1.3 var(--mono);letter-spacing:1.4px;text-transform:uppercase}
+.eyebrow{color:var(--red);font-size:11px;margin-bottom:4px}
+.stamp{margin-left:auto;color:var(--teal);letter-spacing:1px;text-align:right}
+main{display:grid;grid-template-columns:1.02fr 1fr;gap:clamp(30px,5vw,72px);padding:28px 0 38px;align-items:start}
+figure{position:sticky;top:15px;margin:0;border:1px solid #634937;border-radius:22px;overflow:hidden;background:var(--paper);box-shadow:0 6px 0 #32211d0d}
+#stage{height:clamp(444px,65svh,720px);position:relative;isolation:isolate;background:radial-gradient(ellipse at 36% 19%,#f4e4cb,transparent 75%),linear-gradient(146deg,#cfb696,#b79c81)}
+#stage:before{content:'';position:absolute;inset:0;background:linear-gradient(127deg,#fff7e730 17%,transparent 17.2%,transparent 21%,#fff8ec26 21.2%,#fff8ec26 44%,transparent 44.2%);pointer-events:none}
+#floor{position:absolute;inset:auto 0 0;height:14%;border-top:1px solid #957759;background:linear-gradient(#d8bf9f,#f5dcb7)}
+#shadow{position:absolute;height:2.25%;border-radius:100%;opacity:.28;background:#381d15;filter:blur(4px);transform:translate(-50%,-45%)}
+#stage canvas{position:absolute;inset:0;display:block;width:100%;height:100%;filter:drop-shadow(12px 8px 0 #42281f24)}
+.grain{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:multiply;opacity:.24;pointer-events:none}
+#stage small{position:absolute;top:20px;left:21px;color:#5a3a29}
+#status{position:absolute;inset:40% 12% auto;padding:18px;border-radius:8px;background:#fff9ed;text-align:center;z-index:2}
+#status:empty{display:none}
+figcaption{display:flex;gap:12px;align-items:center;padding:15px 20px;border-top:1px solid #634937}
+#identity{margin-right:auto}
+#identity strong{display:block;font:700 30px/1 var(--serif);letter-spacing:-1px}
+#identity span{display:block;margin-top:3px;font-size:14px;color:#725845}
+h2{margin:0;font:700 23px/1.2 var(--serif);letter-spacing:-.6px}
+section+section{border-top:1px solid var(--rule);padding-top:15px;margin-top:17px}
+#expressions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#expressions button,#autoFace{font-size:13px;min-height:35px;padding:5px 2px}
+#autoFace{padding-inline:9px}
+#expressions button[aria-pressed=true],#autoFace[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+#faceBar{flex-wrap:wrap;justify-content:flex-start;gap:9px}
+#faceBar h2{margin-right:auto}
+#faceBar label{display:flex;gap:6px;font-size:13px;margin:0}
+#blink{accent-color:var(--teal);width:16px;height:16px;margin:0}
+@media(max-width:490px){#expressions button{font-size:12px}#faceBar h2{font-size:18px}}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.row small{color:var(--red);font-size:11px}
+#actors,#actions{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+button{background:none;border:1px solid var(--rule);cursor:pointer;font:600 14px/1.3 system-ui;color:inherit;border-radius:10px;min-height:41px;padding:8px;transition:background .14s,border-color .14s}
+button:hover{border-color:var(--teal);background:#ebe4d4}
+button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+#collections{display:flex;gap:6px;margin-bottom:10px}
+#collections button{flex:1;min-height:34px;padding:6px 1px;font-size:13px}
+#collections button[aria-pressed=true]{background:var(--teal);color:var(--paper);border-color:var(--teal)}
+#actors button[hidden],#role:empty{display:none}
+#actors button{padding:0 1px 6px;overflow:hidden;font-size:13px;background:#fdf9f0}
+#actors button[aria-pressed=true]{background:#f5dec4;border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+#actors img{width:100%;height:clamp(46px,7.65vh,82px);object-fit:contain;display:block;margin:3px auto}
+#actions{grid-template-columns:repeat(4,1fr)}
+#actions button{text-transform:capitalize}
+#actions button[data-value=sequence]{grid-column:1/-1;text-transform:none}
+#scrub[hidden]{display:none}
+#scrub{margin:14px 0 0}
+#actions button[aria-pressed=true],#toggle{background:var(--teal);color:#fffbed;border-color:var(--teal)}
+#toggle{min-width:76px}
+#toggle:hover{background:#103c39}
+#reset{border:none;min-height:30px;padding:4px 7px;color:var(--red)}
+label{display:grid;grid-template-columns:84px 1fr 43px;gap:10px;align-items:center;font-weight:550;font-size:14px;margin:10px 0}
+input{width:100%;accent-color:var(--teal);cursor:pointer}
+output{text-align:right;letter-spacing:0;font-size:13px}
+#save{width:100%;margin-top:13px;display:flex;align-items:center;justify-content:center;gap:9px;background:var(--ink);color:#fff9ec;min-height:47px}
+#save:hover{background:#503745}
+#save svg{height:19px;width:19px}
+button:disabled{cursor:default;opacity:.6}
+@media(max-width:940px){main{gap:24px;grid-template-columns:1fr 1.15fr}#actors,#actions{gap:5px}#actions button{padding:4px;font-size:13px}figcaption{padding:14px 12px;gap:6px}}
+@media(max-width:740px){
+header,main{width:min(94%,520px)}
+header{padding:13px 0}h1{font-size:24px}.stamp{display:none}
+figure{position:static}main{grid-template-columns:1fr;padding:15px 0 28px;gap:22px}
+#stage{height:clamp(295px,44svh,500px)}#stage small{left:12px;top:12px;font-size:10px}
+#identity strong{font-size:24px}#identity span{font-size:13px}#actors button{font-size:12px}
+#actors img{height:clamp(42px,14vw,72px)}#actions button{font-size:12px;min-height:44px}
+}
+.picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;margin-bottom:14px}
+.picker label{display:flex;align-items:stretch;flex-direction:column;gap:4px;margin:0;min-width:0;font:700 11px/1.3 var(--mono);color:var(--red);letter-spacing:.6px;text-transform:uppercase}
+select{width:100%;min-width:0;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:9px 4px;font:500 14px/1.3 system-ui}
+#facing{display:flex;gap:4px}#facing button{padding:5px 14px;min-height:35px}
+#facing [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.check{display:flex}.check input{width:17px;height:17px}
+#actions button[data-value=march]{grid-column:span 1}
+#actions button[data-value=sequence]{grid-column:span 3}
+label{grid-template-columns:103px 1fr 46px}
+#stage.guides:after{content:"";pointer-events:none;position:absolute;inset:5%;border:1px dashed #52392d77;background:linear-gradient(to right,transparent calc(50% - .5px),#52392d77 50%,transparent calc(50% + .5px)),linear-gradient(transparent calc(50% - .5px),#52392d77 50%,transparent calc(50% + .5px))}
+@media(max-width:740px){#collections button{font-size:11px}select{font-size:12px}figure{position:sticky;top:0;z-index:3}#stage{height:35svh;min-height:178px}figcaption{padding:7px}#identity strong{font-size:18px}#identity span{font-size:11px}}
+@media(max-height:500px){figure{position:static}}
+#actions,#expressions{max-height:15rem;overflow:auto;grid-template-columns:repeat(auto-fit,minmax(min(110px,100%),1fr))}
+#actions button,#expressions button{overflow-wrap:anywhere}
+#actions button[data-value=sequence]{grid-column:1/-1}
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><rect x="7" y="2" width="34" height="44" rx="17"/><rect x="12" y="7" width="24" height="34" rx="12"/><path fill="currentColor" stroke="none" d="m24 11 2 10 8 3-8 2-2 10-2-10-8-2 8-3z"/></svg>
+<div><div class="eyebrow">Round Windows</div><h1>Character Studio</h1></div>
+<div class="stamp">Three.js &nbsp;/&nbsp; 28 characters</div>
+</header>
+<main>
+<figure>
+<div id="stage">
+<div id="floor"></div><div id="shadow"></div>
+<svg class="grain" aria-hidden="true"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+<small id="index"></small>
+<div id="status" role="status">Preparing characters…</div>
+</div>
+<figcaption>
+<div id="identity" aria-live="polite"><strong id="name"></strong><span id="role"></span></div>
+<button type="button" id="restart" aria-label="Restart motion">Restart</button>
+<button type="button" id="toggle">Pause</button>
+</figcaption>
+</figure>
+<div>
+<section><div class="row"><h2>Characters</h2><small>28 characters</small></div>
+<div class="picker">
+<label>Character<select id="character"></select></label>
+<label>View<select id="view">
+<option value="bodyFront">Front stance (bodyFront)</option>
+<option value="bodySide">Side stance (bodySide)</option>
+</select></label>
+<label>Pose / Mode<select id="mode"></select></label>
+<label>Held prop<select id="prop">
+<option value="none">None</option><option value="sword">Sword</option><option value="rifle">Rifle</option>
+<option value="ball">Ball</option><option value="book">Book</option>
+</select></label>
+</div>
+<div id="collections" role="group" aria-label="Character collection">
+<button type="button" data-value="1">Everyday · 11–20</button>
+<button type="button" data-value="0">Original · 01–10</button>
+<button type="button" data-value="2">Story · 21–28</button>
+</div><div id="actors"></div></section>
+<section><div class="row"><h2>Motion</h2><small id="time"></small></div><div id="actions"></div>
+<label id="scrub" hidden>Time (s)<input type="range" id="playhead" min="0" max="8" value="0" step="0.001"><output id="elapsed">0.00</output></label></section>
+<section>
+<div class="row" id="faceBar"><h2>Expression (34)</h2>
+<button id="autoFace" type="button" aria-pressed="true" title="Follow the selected motion">Auto</button>
+<label><input type="checkbox" id="blink" checked>Auto-blink</label></div>
+<div id="expressions" role="group" aria-label="Facial expressions"></div>
+</section>
+<section><div class="row"><h2>Direction</h2><button id="reset" type="button">Reset</button></div>
+<div class="row"><div id="facing" role="group" aria-label="Facing">
+<button type="button" data-value="-1">Left</button><button type="button" data-value="0" aria-pressed="true">Center</button><button type="button" data-value="1">Right</button></div>
+<label class="check"><input type="checkbox" id="guides">Guides</label></div>
+<label>Light angle<input type="range" id="light" min="-180" max="180" step="1" value="-120"><output id="lightVal"></output></label>
+<label>Shape seed<input type="range" id="seed" min="0" max="10" step="1" value="2"><output id="seedVal"></output></label>
+<label>March stomp<input type="range" id="stomp" min="0" max="2" step=".05" value="1"><output id="stompVal"></output></label>
+<label>Body tilt<input type="range" id="lean" min="-12" max="12" step="1" value="0"><output id="leanVal"></output></label>
+<label>Head tilt<input type="range" id="tilt" min="-18" max="18" step="1" value="0"><output id="tiltVal"></output></label>
+<label for="speed">Speed<input id="speed" type="range" min=".25" max="2" step=".05" value="1"><output id="speedVal">1×</output></label>
+<label for="turn">Eye direction<input id="turn" type="range" min="-1" max="1" step=".02" value="0"><output id="turnVal">0%</output></label>
+<button type="button" id="save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Save transparent PNG</button>
+</section>
+</div>
+</main>
+<!-- license -->
+<!-- demo -->
+</body></html>

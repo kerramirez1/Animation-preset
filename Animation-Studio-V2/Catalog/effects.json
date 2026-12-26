@@ -1,0 +1,308 @@
+[
+  {
+    "category": "effects",
+    "id": "flame",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "candle",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "fireplace",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "burningWood",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "steam",
+    "source": "production/effects.mjs",
+    "polish": {
+      "use": "Attach to the hot vessel during heating.",
+      "check": "Keep the plume away from faces.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "singaw",
+      "mainit"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "smoke",
+    "source": "production/effects.mjs",
+    "polish": {
+      "use": "Time the plume to the source.",
+      "check": "Keep smoke clear of the clue.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "usok"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "chimneySmoke",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "exhaust",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "dust",
+    "source": "production/effects.mjs",
+    "polish": {
+      "use": "Use one short burst at footfall or impact.",
+      "check": "Check the frame stays legible.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "alikabok"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "splash",
+    "source": "production/effects.mjs",
+    "polish": {
+      "use": "Time the burst to impact at a measured source.",
+      "check": "Check the surface position.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "talsik"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "ripples",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "bubbles",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "underwaterParticles",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "heavyRain",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "nameTerms": "ulan umuulan",
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "fog",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "lightning",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "snowstorm",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "footstepDust",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "debris",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "sand",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "goldenGlow",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "portal",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "energy",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "sparks",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "shockwave",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "shatteredGlass",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "nameTerms": "baso salamin",
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "lightRays",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "nameTerms": "ilaw",
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "pollen",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "volumetricHaze",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "speedLines",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "motionStreaks",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "tears",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "sweat",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "blush",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "reaction",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "breakGlass",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "nameTerms": "baso salamin",
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "collapseWall",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "breakFurniture",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "effects",
+    "id": "digging",
+    "source": "production/effects.mjs",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

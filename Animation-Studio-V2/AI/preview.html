@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fil">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preset catalog · Animation Studio V2</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f3;color:#152e36;font:16px/1.5 'Segoe UI',sans-serif}
+header{background:#102e3b;color:#fff;border-bottom:4px solid #40c5a9}
+.wrap{width:min(1160px,92%);margin:auto;padding:32px 0}
+.brand,.tag{font-size:12px;letter-spacing:1.5px;font-weight:700;text-transform:uppercase;color:#80e3cc}
+h1{margin:6px 0 20px;font-size:clamp(29px,5vw,44px);letter-spacing:-1px}
+form,.row,.examples{display:flex;gap:10px;align-items:center}
+input,select,button{font:inherit;border-radius:8px;border:1px solid #cddbd8;padding:10px 14px;background:white;color:inherit;min-width:0}
+input,select{color:#102e3b}input{flex:1}button{cursor:pointer;color:#086154;font-weight:600}
+button:hover{background:#d9f6e9}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #eb9626;outline-offset:2px}
+.examples{flex-wrap:wrap;margin-top:13px;font-size:14px}
+.examples button{padding:4px 12px;border-radius:20px;border:1px solid #557581;background:transparent;color:white;font-weight:400}
+.examples button:hover{background:#235365}
+.row{justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}
+#results{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(255px,100%),1fr));gap:18px}
+article{background:white;overflow:hidden;border:1px solid #dce4e0;border-radius:14px;display:flex;flex-direction:column;min-width:0}
+.media{height:182px;display:grid;place-items:center;background:#e4eeec;color:#35575e;text-decoration:none;font-size:14px;overflow:hidden}
+img{width:100%;height:182px;object-fit:contain}
+.media canvas{height:100%;max-height:182px;max-width:100%;object-fit:contain}
+.body{padding:16px;overflow-wrap:anywhere;flex:1}
+.tag{color:#06675a;letter-spacing:1px;font-size:11px}
+h2{font-size:19px;margin:4px 0 8px;font-family:Consolas,monospace}
+p{margin:6px 0;color:#405e66;font-size:14px}
+a{color:#006456;text-underline-offset:3px}
+footer{margin:0 16px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px}
+footer button{padding:5px 9px;font-size:13px}
+#more{margin:24px auto}#more:not([hidden]){display:block}
+@media(max-width:780px){form{flex-wrap:wrap}input{flex-basis:100%}select{flex:1}.wrap{padding:19px 0}.examples{gap:6px}.media,img{height:215px}}
+@media(max-width:520px){#group{order:1;flex-basis:100%}}
+</style>
+<header><div class="wrap">
+<div class="brand">Animation Studio V2 &nbsp; / &nbsp; Three.js</div>
+<h1>Preset catalog</h1>
+<form id="filters">
+<input type="search" id="query" aria-label="Hanapin ang preset" placeholder="Hanapin ang ID, bagay o lugar" maxlength="500">
+<select id="category" aria-label="Kategorya"><option value="">Lahat ng kategorya</option></select>
+<select id="group" aria-label="Grupo ng props"><option value="">Piliin ang grupo ng props</option></select>
+<button type="reset">Reset</button>
+</form>
+<div class="examples">Subukan <button>mekaniko liyabe</button><button>pormal na kurbata</button><button>painting</button><button>larawan ng pamilya</button><button>loob ng barko</button><button>timbangan</button><button>dalawang kausap</button><button>chop</button></div>
+</div></header>
+<main class="wrap">
+<div class="row"><strong id="status" role="status">Binabasa ang catalog…</strong><a href="../AI/START-HERE.md">Gabay sa paggamit</a></div>
+<div id="results"></div><button id="more" hidden>Magpakita pa</button>
+<noscript>Kailangan ng JavaScript. Buksan ang AI/PRESET-INDEX.json para sa listahan.</noscript>
+</main>
+<script type="application/json" id="data"><!-- entries --></script>
+<script>
+'use strict';
+/* search */
+const byId = id => document.getElementById(id);
+const q=byId('query'), filter=byId('category'), results=byId('results'), statusLine=byId('status');
+const group=byId('group');
+function add(parent,tag,text,cls=''){
+  const node=document.createElement(tag);
+  node.textContent=text;node.className=cls;parent.append(node);return node;
+}
+function card(e){
+  const item=add(results,'article','');
+  if(e.hybrid){
+    const link=add(item,'a','','media');
+    link.href='../'+e.hybrid.sheet;
+    link.setAttribute('aria-label','Hybrid 2.5D · '+e.id);
+    link.textContent='Inihahanda ang preview…';
+    const img=new Image();
+    img.onerror=()=>{ link.textContent='Hindi mabasa ang hybrid preview'; };
+    img.onload=()=>{
+      const [x,y,w,h]=e.hybrid.cell;
+      const canvas=document.createElement('canvas');
+      canvas.width=w;canvas.height=h;
+      const ctx=canvas.getContext('2d');
+      if(!ctx){link.textContent='Buksan ang preview';return}
+      ctx.drawImage(img,x,y,w,h,0,0,w,h);
+      link.replaceChildren(canvas);
+    };
+    img.src=link.href;
+  }else if(e.preview){
+    const link=add(item,'a','','media');
+    link.href='../'+e.preview;
+    const img=add(link,'img','');
+    img.loading='lazy';
+    img.alt=(e.previewKind==='object'?'Prop':e.category==='characters'?'Portrait':'Sample sheet')+' · '+e.id;
+    img.onerror=()=>link.replaceWith('Hindi mabasa ang preview');
+    img.src=link.href;
+  }
+  const body=add(item,'div','','body');
+  add(body,'div',e.category+' / '+e.capability,'tag');
+  add(body,'h2',e.id);
+  const detail=(label,v)=>{if(v?.length)add(body,'p',label+' '+(Array.isArray(v)?v.join(', '):v))};
+  detail('',e.cue||e.role||e.group);
+  if(e.hybrid){
+    detail('Hybrid 2.5D',e.hybrid.bodyShape);
+    detail('Movable parts',e.hybrid.parts);
+    detail('',e.hybrid.use);
+    if(e.preview)add(body,'a','Original portrait · ').href='../'+e.preview;
+    add(body,'a','Gabay sa character at damit').href='../'+e.hybrid.guide;
+    add(body,'a','Cutout Depth').href='../'+e.hybrid.cutout.guide;
+    add(body,'a','Tingala, yuko at lingon').href='../'+e.hybrid.cutout.preview;
+  }
+  if(e.polish){
+    detail('Use',e.polish.use);
+    detail('Verify',e.polish.check);
+    const guide=add(body,'a','Story Polish guide');
+    guide.href='../AI/STORY-POLISH.md';
+  }
+  if(e.aerial)detail('Aerial survey',e.aerial.status+' / '+e.aerial.review);
+  if(e.direction){
+    const d=e.direction;
+    if(d.aerial){
+      detail('Requires',d.capability+' / '+d.anchors);
+      detail('Flight',d.start+' to '+d.landing);
+      detail('Fallback',d.fallback);
+    }
+    detail('Motion',d.mode+' · '+d.duration);
+    if(d.expected){
+      detail('Target',d.expected+' / '+d.easing);
+      detail('Use',d.use);
+      add(body,'a','Preview movement').href='../Camera-Presets/Camera-Lab.html#'+encodeURIComponent(e.id);
+    }
+    detail('Frame',d.framing+' · '+d.subjects);
+    detail('Anchors',d.anchors);detail('',d.mobile);detail('',d.avoid);
+    detail('',d.transition);detail('Damping',d.damping);detail('Deadzone',d.deadzone);
+  }
+  detail('Placement',e.placement);
+  if(e.sizeM) detail('W × H × D',e.sizeM.join(' × ')+' m');
+  if(e.artwork) detail('Artwork','setArtwork(texture)');
+  detail('Base',e.aliasOf);detail('Mood',e.mood);detail('Anchors',e.anchors);
+  detail('Actions',e.actions);detail('Phases',e.phases);
+  detail('Joints',e.joints);
+  detail('Target',e.requires?.target);detail('Link',e.requires?.link);detail('Hand',e.requires?.hand);
+  detail('Clean props',e.cleanProps);detail('Worlds',e.compatibleWorlds);detail('Check',e.checks);
+  if(e.preview&&e.category!=='characters'&&e.previewKind!=='object') detail('','Halimbawa ng grupo o eksena');
+  detail('',e.source);
+  const foot=add(item,'footer','');
+  add(foot,'a','Source').href='../'+e.source;
+  const copy=add(foot,'button','Kopyahin ang ID');
+  copy.onclick=async()=>{
+    try {await navigator.clipboard.writeText(e.id);copy.textContent='Nakopya'}
+    catch {copy.textContent='Piliin ang ID sa itaas'}
+  };
+}
+try{
+  const all=JSON.parse(byId('data').textContent);
+  for(const cat of [...new Set(all.map(e=>e.category))].sort())filter.add(new Option(cat,cat));
+  for(const name of [...new Set(all.filter(e=>e.category==='props'&&e.group).map(e=>e.group))].sort())
+    group.add(new Option(name,name));
+  let found;
+  function next(){
+    const n=results.childElementCount;
+    found.slice(n,n+24).forEach(card);
+    byId('more').hidden=results.childElementCount>=found.length;
+    statusLine.textContent=found.length?results.childElementCount+' sa '+found.length+' preset':'Walang tugma. Paikliin ang salita o i-reset ang kategorya.';
+  }
+  function refresh(){
+    found=search(all,q.value,filter.value,group.value);
+    results.replaceChildren();next();
+  }
+  q.oninput=refresh;
+  filter.onchange=()=>{if(filter.value!=='props') group.value='';refresh()};
+  group.onchange=()=>{if(group.value) filter.value='props';refresh()};
+  byId('filters').onsubmit=e=>{e.preventDefault();refresh()};
+  byId('filters').onreset=()=>setTimeout(refresh,0);
+  byId('more').onclick=next;
+  for (const b of document.querySelectorAll('.examples button')) b.onclick=()=>{q.value=b.textContent;filter.value='';group.value='';refresh()};
+  refresh();
+}catch {statusLine.textContent='Hindi mabasa ang catalog. Patakbuhin ang npm run catalog at buksan muli.'}
+</script>
+</html>

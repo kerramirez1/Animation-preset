@@ -1,0 +1,44 @@
+[
+  {
+    "category": "audio",
+    "id": "dialogue",
+    "source": "production/audio.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "audio",
+    "id": "footsteps",
+    "source": "production/audio.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "audio",
+    "id": "ambience",
+    "source": "production/audio.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "audio",
+    "id": "interaction",
+    "source": "production/audio.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "audio",
+    "id": "narration",
+    "source": "production/audio.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "audio",
+    "id": "impact",
+    "source": "production/audio.mjs",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

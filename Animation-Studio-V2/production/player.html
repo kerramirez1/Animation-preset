@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Round Windows | Production</title>
+    <!-- import map -->
+    <style>
+      :root {
+        color-scheme: dark;
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+        color: #f8f8fb;
+        background: #101217;
+        --line: #353941;
+        --muted: #afb6c4;
+        --accent: #ffc879;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body,
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      header,
+      main {
+        max-width: 1320px;
+        margin: auto;
+        padding: 18px 4vw;
+      }
+      header,
+      .tools,
+      .line,
+      .controls {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      header,
+      .line {
+        justify-content: space-between;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+      }
+      strong {
+        letter-spacing: 0.13em;
+        font-size: 12px;
+      }
+      strong b {
+        color: var(--accent);
+      }
+      button,
+      select {
+        font: inherit;
+        color: inherit;
+        border: 1px solid #474d59;
+        padding: 9px 14px;
+        background: #272b34;
+        border-radius: 9px;
+        cursor: pointer;
+      }
+      button:hover,
+      select:hover {
+        border-color: var(--accent);
+      }
+      button:disabled,
+      select:disabled {
+        opacity: 0.55;
+        cursor: default;
+      }
+      input:focus-visible,
+      select:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #7cd6eb;
+        outline-offset: 3px;
+      }
+      .primary {
+        background: var(--accent);
+        color: #231b12;
+        border-color: transparent;
+        font-weight: 700;
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr);
+        gap: 24px;
+      }
+      .stage {
+        position: relative;
+        background: #080a0d;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        height: clamp(380px, 70vh, 860px);
+      }
+      #proxies { pointer-events: none; }
+      #proxies[hidden] { display: none; }
+      #view, #proxies {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+      }
+      .controls {
+        padding: 16px 0 6px;
+      }
+      #seek {
+        flex: 1;
+        min-width: 80px;
+        accent-color: var(--accent);
+      }
+      time {
+        font: 13px monospace;
+        color: #cad1da;
+      }
+      p,
+      small {
+        color: var(--muted);
+      }
+      article {
+        background: #191c23;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 20px;
+        margin-bottom: 16px;
+      }
+      h1 {
+        font-size: clamp(22px, 3vw, 32px);
+        letter-spacing: -0.035em;
+        line-height: 1.2;
+        margin: 11px 0;
+      }
+      h2 {
+        font-size: 16px;
+      }
+      article .tools {
+        margin-top: 14px;
+      }
+      ol {
+        list-style: none;
+        padding: 0;
+        margin: 14px 0 0;
+        max-height: 32vh;
+        overflow: auto;
+      }
+      li button {
+        text-align: left;
+        display: flex;
+        width: 100%;
+        border: none;
+        background: transparent;
+        gap: 14px;
+        align-items: center;
+      }
+      li button[aria-current='true'] {
+        background: #33323a;
+        color: var(--accent);
+      }
+      li span {
+        font: 12px monospace;
+        color: var(--muted);
+      }
+      select {
+        max-width: 100%;
+      }
+      aside,
+      section {
+        min-width: 0;
+      }
+      details summary {
+        font-size: 16px;
+        font-weight: 650;
+        cursor: pointer;
+      }
+      .picker {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 154px), 1fr));
+        gap: 10px;
+        margin: 14px 0;
+      }
+      .picker label {
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .picker select {
+        display: block;
+        width: 100%;
+        margin-top: 5px;
+        font-size: 15px;
+      }
+      #route {
+        margin-top: 14px;
+        padding-top: 12px;
+        border-top: 1px solid #343843;
+      }
+      #segment {
+        color: var(--accent);
+        overflow-wrap: anywhere;
+      }
+      #coverage {
+        width: 100%;
+        height: 6px;
+        accent-color: var(--accent);
+        margin: 10px 0;
+      }
+      #distance {
+        white-space: nowrap;
+      }
+      #status {
+        overflow-wrap: anywhere;
+        min-height: 2em;
+        font-size: 14px;
+      }
+      #status[data-error='true'] {
+        color: #ffac98;
+      }
+      #check {
+        color: var(--accent);
+      }
+      #review {
+        margin-top: 12px;
+      }
+      #review p, #review small {
+        margin-top: 8px;
+        font-size: 14px;
+        font-variant-numeric: tabular-nums;
+      }
+      #checkProgress {
+        width: 100%;
+        accent-color: var(--accent);
+      }
+      #filmstrip {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x proximity;
+        gap: 6px;
+        padding: 8px 6px;
+        margin: 6px -6px;
+      }
+      #filmstrip button {
+        flex: none;
+        scroll-snap-align: start;
+        padding: 4px;
+        background: #101217;
+        border-radius: 5px;
+        font: 12px/2 monospace;
+      }
+      #filmstrip button[aria-current='true'] {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 1px var(--accent);
+      }
+      #filmstrip canvas {
+        display: block;
+        width: 100%;
+        height: 150px;
+        object-fit: contain;
+      }
+      #review [data-grade='PASS'] { color: #94dfc4; }
+      #review [data-grade='WARNING'] { color: var(--accent); }
+      #review [data-grade='FAIL'] { color: #ffac98; }
+      #review output {
+        overflow-wrap: anywhere;
+        display: block;
+        font-size: 14px;
+        font-variant-numeric: tabular-nums;
+      }
+      #sheet {
+        padding: 6px 10px;
+        font-size: 14px;
+      }
+      #storyCues {
+        margin-top: 14px;
+        width: 100%;
+        min-width: 0;
+      }
+      small {
+        display: block;
+        margin-top: 13px;
+      }
+      @media (max-width: 810px) {
+        main {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        header,
+        main {
+          padding: 12px 4vw;
+        }
+        .stage {
+          height: 57vh;
+        }
+        button,
+        select {
+          font-size: 14px;
+        }
+        article {
+          padding: 16px;
+        }
+        ol {
+          max-height: unset;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong><b>ROUND WINDOWS</b> / PRODUCTION</strong>
+      <div class="tools">
+        <!-- library -->
+        <button id="open">Open scene</button>
+        <button id="save">Save JSON</button>
+        <input hidden type="file" id="file" accept=".json" />
+        <!-- end library -->
+        <button id="audio">Load audio</button>
+        <input
+          hidden
+          type="file"
+          id="sounds"
+          multiple
+          accept="audio/*"
+        />
+      </div>
+    </header>
+    <main>
+      <section aria-label="Preview">
+        <!-- diagnostic -->
+        <div class="stage">
+          <canvas id="view" width="405" height="720" aria-label="3D scene"></canvas>
+          <canvas id="proxies" hidden aria-hidden="true"></canvas>
+        </div>
+        <div class="controls">
+          <button class="primary" id="play">Play</button
+          ><input type="range" id="seek" step="0.001" min="0" max="1" value="0" aria-label="Time" /><time
+            id="readout"
+            >0.00 s</time
+          >
+        </div>
+        <details id="pacing" hidden><summary>Playback timing</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details>
+        <p id="status" role="status" aria-live="polite">Loading the scene…</p>
+        <article id="review" aria-labelledby="reviewTitle">
+          <div class="line">
+            <h2 id="reviewTitle">Lighting &amp; motion</h2>
+            <button id="check">Run look check</button>
+          </div>
+          <p id="checkSummary" role="status">Check up to 20 frames before recording or exporting.</p>
+          <label><input type="checkbox" id="showPhysics" /> Show physics in preview</label>
+          <p id="physicsStatus" role="status">Run look check to inspect physics across the full timeline.</p>
+          <progress id="checkProgress" aria-label="Frames checked" hidden></progress>
+          <div id="results" hidden>
+            <div id="filmstrip" role="group" aria-label="Jump to a checked frame"></div>
+            <output id="checkDetails"></output>
+            <small id="targets"></small>
+            <div class="tools">
+              <button id="sheet">Save contact sheet</button>
+              <small>Choose a frame to inspect it in the preview.</small>
+            </div>
+          </div>
+        </article>
+      </section>
+      <aside>
+        <article>
+          <!-- library -->
+          <div class="line">
+            <strong>EPISODE</strong>
+            <select aria-label="Sample production" id="example"></select>
+          </div>
+          <!-- end library -->
+          <h1 id="title">Production preview</h1>
+          <p id="meta"></p>
+          <div id="route" hidden>
+            <div class="line"><strong id="segment"></strong><time id="distance"></time></div>
+            <progress id="coverage" aria-label="Route progress"></progress>
+            <small id="travel"></small>
+          </div>
+        </article>
+        <article>
+          <div class="line">
+            <h2 id="timelineTitle">Camera timeline</h2>
+            <time id="counter"></time>
+          </div>
+          <ol id="cuts"></ol>
+          <select id="storyCues" hidden aria-label="Jump to a caption, reaction or cutaway"></select>
+        </article>
+        <!-- library -->
+        <article>
+          <details id="builder">
+            <summary>Connect two places</summary>
+            <div class="picker">
+              <label>Departure<select id="fromPlace"></select></label>
+              <label>Arrival<select id="toPlace"></select></label>
+              <label>Connection<select id="connector"></select></label>
+              <label>Camera<select id="travelCamera"></select></label>
+            </div>
+            <p id="suggestion"></p>
+            <div class="tools">
+              <button id="previewRoute">Preview route</button
+              ><button id="returnScene" hidden>Back to episode</button>
+            </div>
+            <small
+              >Preview with the current lighting, weather and seed. Save JSON to keep the route.</small
+            >
+          </details>
+        </article>
+        <!-- end library -->
+        <article>
+          <h2>Output</h2>
+          <div class="tools">
+            <select aria-label="Resolution" id="format">
+              <option value="540,960">9∶16 · Preview</option>
+              <option value="1080,1920">9∶16 · Full HD</option>
+              <option value="1920,1080">16∶9 · Full HD</option>
+              <option value="1080,1080">1∶1 · Square</option>
+            </select>
+            <button id="still">PNG</button><button id="movie">Record WebM</button>
+            <select id="sampling" aria-label="PNG motion sampling"><option value="standard">Standard · 4 taps</option><option value="adaptive">Motion · 1–4 taps</option><option value="sharp">Sharp · 1 tap</option></select>
+            <button id="frames" hidden>Export PNG sequence</button>
+            <button id="cancel" hidden>Cancel export</button>
+          </div>
+          <small
+            >Recording runs in real time. Load local files named after the audio cues to include sound.
+            PNG exports are silent. Motion sampling adds up to four renders on fast moves. Preview and WebM stay sharp. Folder export requires a
+            browser with directory access. Everything stays on this device.</small
+          >
+        </article>
+      </aside>
+    </main>
+    <!-- examples -->
+    <!-- program -->
+    <!-- license -->
+  </body>
+</html>

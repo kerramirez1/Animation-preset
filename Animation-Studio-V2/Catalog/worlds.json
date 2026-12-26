@@ -1,0 +1,9371 @@
+[
+  {
+    "category": "worlds",
+    "id": "journey",
+    "source": "world/land.mjs",
+    "group": "Journey",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 248,
+      "instances": 8726,
+      "walls": 0,
+      "roofGroups": 37,
+      "ground": 9,
+      "water": 3,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.26,
+        9.05,
+        9.05,
+        1.25,
+        9.05,
+        9.05,
+        1.26,
+        9.05,
+        9.05
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "box",
+        null,
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        3.58,
+        2.96,
+        3.58
+      ],
+      "extent": [
+        126.8,
+        105.76,
+        108.29
+      ],
+      "shadowCasters": 201,
+      "shadowReceivers": 247,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "forest",
+    "source": "world/land.mjs",
+    "group": "Nature",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 94,
+      "instances": 7034,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        6.51,
+        6.89,
+        5.05,
+        1.26,
+        1.25,
+        6.74,
+        4.37,
+        5.77,
+        1.48
+      ],
+      "surfaceHits": [
+        "broadleaf",
+        "broadleaf",
+        "cluster",
+        null,
+        null,
+        "broadleaf",
+        "bough",
+        "crown",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        129.49,
+        104.01,
+        108.92
+      ],
+      "shadowCasters": 72,
+      "shadowReceivers": 93,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [
+      "puno"
+    ],
+    "nameTerms": "gubat kagubatan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "jungle",
+    "source": "world/land.mjs",
+    "group": "Nature",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 68,
+      "instances": 9242,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.31,
+        1.95,
+        1.91,
+        1.26,
+        1.25,
+        5.96,
+        6.4,
+        4.58,
+        1.48
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        null,
+        null,
+        "palm",
+        "palm",
+        "palm",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        128.39,
+        103.4,
+        107.88
+      ],
+      "shadowCasters": 46,
+      "shadowReceivers": 67,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "mountains",
+    "source": "world/land.mjs",
+    "group": "Nature",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 84,
+      "instances": 4474,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.21,
+        1.59,
+        2.34,
+        1.26,
+        1.25,
+        1.25,
+        2.97,
+        1.61,
+        1.25
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        null,
+        null,
+        null,
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        127.51,
+        103.26,
+        108.62
+      ],
+      "shadowCasters": 62,
+      "shadowReceivers": 83,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "bundok",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "hills",
+    "source": "world/land.mjs",
+    "group": "Nature",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 86,
+      "instances": 4028,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.71,
+        10.62,
+        4.9,
+        1.26,
+        1.25,
+        1.25,
+        5.16,
+        5.03,
+        2.49
+      ],
+      "surfaceHits": [
+        "Ground",
+        "broadleaf",
+        "Ground",
+        null,
+        null,
+        null,
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        129.04,
+        103.38,
+        109
+      ],
+      "shadowCasters": 64,
+      "shadowReceivers": 85,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "waterfalls",
+    "source": "world/land.mjs",
+    "group": "Nature",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 129,
+      "instances": 6610,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.99,
+        8.13,
+        2.7,
+        1.88,
+        1.79,
+        1.79,
+        2.74,
+        6.61,
+        2.71
+      ],
+      "surfaceHits": [
+        "Ground",
+        "broadleaf",
+        "Ground",
+        null,
+        null,
+        null,
+        "Ground",
+        "crown",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        129.04,
+        105.66,
+        109
+      ],
+      "shadowCasters": 81,
+      "shadowReceivers": 128,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "rivers",
+    "source": "world/land.mjs",
+    "group": "Nature",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 123,
+      "instances": 6218,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.79,
+        8.13,
+        2.7,
+        1.74,
+        1.79,
+        7.19,
+        2.74,
+        6.61,
+        2.06
+      ],
+      "surfaceHits": [
+        "Ground",
+        "broadleaf",
+        "Ground",
+        "Ground",
+        null,
+        "cluster",
+        "Ground",
+        "crown",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        129.04,
+        105.66,
+        109
+      ],
+      "shadowCasters": 78,
+      "shadowReceivers": 122,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "sandDunes",
+    "source": "world/land.mjs",
+    "group": "Desert",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 17,
+      "instances": 400,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.67,
+        4.51,
+        4.33,
+        3.83,
+        2.55,
+        1.81,
+        1.55,
+        1.44,
+        1.42
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.1,
+        106.46
+      ],
+      "shadowCasters": 7,
+      "shadowReceivers": 16,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "oasis",
+    "source": "world/land.mjs",
+    "group": "Desert",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 54,
+      "instances": 5851,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 1,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0.48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1.77,
+        0,
+        0.1
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Ground",
+        "Water",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        127.78,
+        105.36,
+        107.88
+      ],
+      "shadowCasters": 41,
+      "shadowReceivers": 53,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "canyon",
+    "source": "world/land.mjs",
+    "group": "Desert",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 49,
+      "instances": 2255,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.58,
+        13.4,
+        14.87,
+        1.26,
+        1.25,
+        1.25,
+        16.48,
+        13.81,
+        2.93
+      ],
+      "surfaceHits": [
+        "Ground",
+        "stone",
+        "stone",
+        null,
+        null,
+        null,
+        "Ground",
+        "stone",
+        "Ground"
+      ],
+      "clearances": [
+        2.5,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.7,
+        108.56
+      ],
+      "shadowCasters": 30,
+      "shadowReceivers": 48,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "rockyDesert",
+    "source": "world/land.mjs",
+    "group": "Desert",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 46,
+      "instances": 2029,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.44,
+        2.85,
+        2.7,
+        1.26,
+        1.25,
+        1.25,
+        2.89,
+        2.98,
+        1.81
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        null,
+        null,
+        null,
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.9,
+        106.46
+      ],
+      "shadowCasters": 27,
+      "shadowReceivers": 45,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "openSea",
+    "source": "world/land.mjs",
+    "group": "Ocean",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 54,
+      "instances": 309,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        111.36,
+        106.46
+      ],
+      "shadowCasters": 35,
+      "shadowReceivers": 53,
+      "review": "Inspect hull, water and horizon"
+    },
+    "keywords": [],
+    "nameTerms": "dagat karagatan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "underwater",
+    "source": "world/land.mjs",
+    "group": "Ocean",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 82,
+      "instances": 6970,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -6.21,
+        -6.24,
+        -6.36,
+        -6.18,
+        -6.22,
+        -6.25,
+        -6.29,
+        -6.19,
+        -6.23
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        96.16,
+        5.59,
+        96.12
+      ],
+      "shadowCasters": 54,
+      "shadowReceivers": 82,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "coralReef",
+    "source": "world/land.mjs",
+    "group": "Ocean",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 82,
+      "instances": 13535,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -6.21,
+        -6.24,
+        -6.36,
+        -6.18,
+        -6.22,
+        -6.25,
+        -6.29,
+        -6.19,
+        -6.23
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        96,
+        5.46,
+        96
+      ],
+      "shadowCasters": 54,
+      "shadowReceivers": 82,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "beach",
+    "source": "world/land.mjs",
+    "group": "Ocean",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 73,
+      "instances": 3801,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 6,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        2.45,
+        2.43,
+        2.38,
+        2.26,
+        1.74,
+        6.41,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "palm",
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        107,
+        107.88
+      ],
+      "shadowCasters": 53,
+      "shadowReceivers": 72,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "dalampasigan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "island",
+    "source": "world/land.mjs",
+    "group": "Ocean",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 70,
+      "instances": 2000,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.54,
+        3.87,
+        3.36,
+        3.95,
+        4.02,
+        7.94,
+        7.65,
+        6.39,
+        3.51
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "palm",
+        "palm",
+        "palm",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        107.36,
+        106.46
+      ],
+      "shadowCasters": 47,
+      "shadowReceivers": 69,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "city",
+    "source": "world/land.mjs",
+    "group": "Urban",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 195,
+      "instances": 15116,
+      "walls": 0,
+      "roofGroups": 9,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.22,
+        10.24,
+        1.22,
+        1.27,
+        1.27,
+        1.27,
+        1.22,
+        4.26,
+        1.22
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        0.13,
+        null,
+        0.13
+      ],
+      "extent": [
+        101.2,
+        123.68,
+        98.55
+      ],
+      "shadowCasters": 147,
+      "shadowReceivers": 194,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "lungsod siyudad",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "downtown",
+    "source": "world/land.mjs",
+    "group": "Urban",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 183,
+      "instances": 18016,
+      "walls": 0,
+      "roofGroups": 9,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.22,
+        15.32,
+        1.22,
+        1.27,
+        1.27,
+        1.27,
+        1.22,
+        18.59,
+        1.22
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        0.13,
+        null,
+        0.13
+      ],
+      "extent": [
+        101.2,
+        123.12,
+        98.55
+      ],
+      "shadowCasters": 135,
+      "shadowReceivers": 182,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [
+      "sentro",
+      "siyudad"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "residentialArea",
+    "source": "world/land.mjs",
+    "group": "Urban",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 214,
+      "instances": 5761,
+      "walls": 0,
+      "roofGroups": 49,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.22,
+        4.87,
+        1.22,
+        1.27,
+        1.27,
+        1.27,
+        1.22,
+        4.96,
+        1.22
+      ],
+      "surfaceHits": [
+        "Ground",
+        "hipped",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        0.13,
+        null,
+        0.13
+      ],
+      "extent": [
+        101.2,
+        123.83,
+        98.55
+      ],
+      "shadowCasters": 182,
+      "shadowReceivers": 213,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "slums",
+    "source": "world/land.mjs",
+    "group": "Urban",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 212,
+      "instances": 7730,
+      "walls": 0,
+      "roofGroups": 27,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.22,
+        5.35,
+        1.22,
+        1.27,
+        1.27,
+        1.27,
+        1.22,
+        4.67,
+        1.22
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        0.13,
+        null,
+        0.13
+      ],
+      "extent": [
+        101.2,
+        123.12,
+        106.55
+      ],
+      "shadowCasters": 165,
+      "shadowReceivers": 211,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "harvestCheckpoint",
+    "source": "world/checkpoint.mjs",
+    "group": "Rural",
+    "preview": "Harvest-Preview.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 157,
+      "instances": 8396,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 0,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.21,
+        1.2,
+        1.21,
+        1.25,
+        1.25,
+        1.25,
+        1.19,
+        1.42,
+        1.37
+      ],
+      "surfaceHits": [
+        "stubble",
+        "rock",
+        "stubble",
+        "asphalt",
+        "asphalt",
+        "asphalt",
+        "grass",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        0.95
+      ],
+      "extent": [
+        360,
+        106.58,
+        386.86
+      ],
+      "shadowCasters": 107,
+      "shadowReceivers": 154,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "gravelCheckpoint",
+    "source": "world/checkpoint.mjs",
+    "group": "Rural",
+    "preview": "Harvest-Preview.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 149,
+      "instances": 8215,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 0,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.2,
+        1.42,
+        1.37,
+        1.25,
+        1.25,
+        1.25,
+        1.19,
+        7.85,
+        1.25
+      ],
+      "surfaceHits": [
+        "grass",
+        "box",
+        "box",
+        "haulRoad",
+        "haulRoad",
+        "haulRoad",
+        "grass",
+        "box",
+        "tuft"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        360,
+        106.58,
+        386.86
+      ],
+      "shadowCasters": 100,
+      "shadowReceivers": 146,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "gravelRun",
+    "source": "world/checkpoint.mjs",
+    "group": "Rural",
+    "preview": "Harvest-Preview.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 176,
+      "instances": 8215,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 0,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.2,
+        1.42,
+        1.37,
+        1.25,
+        1.25,
+        1.25,
+        1.19,
+        7.85,
+        1.25
+      ],
+      "surfaceHits": [
+        "grass",
+        "box",
+        "box",
+        "haulRoad",
+        "haulRoad",
+        "haulRoad",
+        "grass",
+        "box",
+        "tuft"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        360,
+        106.58,
+        386.86
+      ],
+      "shadowCasters": 126,
+      "shadowReceivers": 173,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "takbo tumakbo",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "village",
+    "source": "world/land.mjs",
+    "group": "Rural",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 273,
+      "instances": 6928,
+      "walls": 0,
+      "roofGroups": 42,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.29,
+        6.25,
+        1.28,
+        1.25,
+        1.25,
+        1.25,
+        1.28,
+        7.71,
+        1.29
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "Ground",
+        null,
+        null,
+        null,
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        127.75,
+        103.55,
+        108.01
+      ],
+      "shadowCasters": 223,
+      "shadowReceivers": 272,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "farmland",
+    "source": "world/land.mjs",
+    "group": "Rural",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 205,
+      "instances": 4647,
+      "walls": 0,
+      "roofGroups": 15,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.21,
+        1.29,
+        1.69,
+        1.26,
+        1.25,
+        1.25,
+        1.69,
+        1.29,
+        1.23
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "box",
+        null,
+        null,
+        null,
+        "box",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        102.78,
+        106.5
+      ],
+      "shadowCasters": 177,
+      "shadowReceivers": 204,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "sakahan bukid",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "riceFields",
+    "source": "world/land.mjs",
+    "group": "Rural",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 116,
+      "instances": 5217,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.21,
+        1.29,
+        1.58,
+        1.26,
+        1.25,
+        1.25,
+        1.59,
+        1.29,
+        1.23
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "box",
+        null,
+        null,
+        null,
+        "box",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        102.64,
+        106.5
+      ],
+      "shadowCasters": 94,
+      "shadowReceivers": 115,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [
+      "palayan"
+    ],
+    "nameTerms": "kanin bigas",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "countryside",
+    "source": "world/land.mjs",
+    "group": "Rural",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 145,
+      "instances": 5507,
+      "walls": 0,
+      "roofGroups": 15,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.71,
+        11.41,
+        4.9,
+        1.26,
+        1.25,
+        1.25,
+        5.16,
+        9.22,
+        2.49
+      ],
+      "surfaceHits": [
+        "Ground",
+        "broadleaf",
+        "Ground",
+        null,
+        null,
+        null,
+        "Ground",
+        "crown",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        129.13,
+        103.38,
+        109.13
+      ],
+      "shadowCasters": 123,
+      "shadowReceivers": 144,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "snowyForest",
+    "source": "world/land.mjs",
+    "group": "Snow",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 62,
+      "instances": 6843,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.31,
+        3.59,
+        2.93,
+        1.26,
+        1.25,
+        1.25,
+        4.37,
+        2,
+        1.93
+      ],
+      "surfaceHits": [
+        "Ground",
+        "bough",
+        "bough",
+        null,
+        null,
+        null,
+        "bough",
+        "Ground",
+        "pebble"
+      ],
+      "clearances": [
+        0.39,
+        null,
+        null
+      ],
+      "extent": [
+        128.26,
+        104.65,
+        108.62
+      ],
+      "shadowCasters": 41,
+      "shadowReceivers": 61,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "gubat kagubatan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "frozenLake",
+    "source": "world/land.mjs",
+    "group": "Snow",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 64,
+      "instances": 5326,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 1,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0.48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1.77,
+        0,
+        0.1
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Ground",
+        "Water",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        128.26,
+        105.36,
+        108.62
+      ],
+      "shadowCasters": 51,
+      "shadowReceivers": 63,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "glacier",
+    "source": "world/land.mjs",
+    "group": "Snow",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 48,
+      "instances": 1162,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 7,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0.41,
+        0,
+        0,
+        0,
+        2.29,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "Water",
+        "Water",
+        "Ground",
+        "Water",
+        "Water",
+        "Water",
+        "pebble",
+        "Water",
+        "Water"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        130.1,
+        106.76,
+        109.66
+      ],
+      "shadowCasters": 29,
+      "shadowReceivers": 47,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "philippineProvince",
+    "source": "world/land.mjs",
+    "group": "Tropical",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 251,
+      "instances": 7884,
+      "walls": 0,
+      "roofGroups": 43,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.29,
+        5.47,
+        1.28,
+        1.25,
+        1.25,
+        1.25,
+        1.28,
+        4.77,
+        1.29
+      ],
+      "surfaceHits": [
+        "Ground",
+        "hipped",
+        "Ground",
+        null,
+        null,
+        null,
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.8,
+        102.82,
+        108.01
+      ],
+      "shadowCasters": 204,
+      "shadowReceivers": 250,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "coconutPlantation",
+    "source": "world/land.mjs",
+    "group": "Tropical",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 68,
+      "instances": 9209,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.21,
+        1.29,
+        1.29,
+        1.26,
+        1.25,
+        1.25,
+        1.29,
+        1.29,
+        5.43
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        null,
+        null,
+        null,
+        "Ground",
+        "Ground",
+        "palm"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        127.8,
+        103.26,
+        107.46
+      ],
+      "shadowCasters": 46,
+      "shadowReceivers": 67,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "coastalVillage",
+    "source": "world/land.mjs",
+    "group": "Tropical",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 178,
+      "instances": 5708,
+      "walls": 0,
+      "roofGroups": 24,
+      "ground": 9,
+      "water": 6,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.36,
+        2.32,
+        2.38,
+        1.26,
+        1.25,
+        5.93,
+        0,
+        0,
+        0.43
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        null,
+        null,
+        "palm",
+        "Water",
+        "Water",
+        "pebble"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        107,
+        107.01
+      ],
+      "shadowCasters": 134,
+      "shadowReceivers": 177,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "medievalTown",
+    "source": "world/land.mjs",
+    "group": "Historical",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 271,
+      "instances": 9956,
+      "walls": 0,
+      "roofGroups": 35,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.29,
+        8.06,
+        1.28,
+        1.27,
+        1.27,
+        1.27,
+        1.28,
+        3.92,
+        1.29
+      ],
+      "surfaceHits": [
+        "Ground",
+        "hipped",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        102.78,
+        108.01
+      ],
+      "shadowCasters": 220,
+      "shadowReceivers": 270,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "ancientCivilization",
+    "source": "world/land.mjs",
+    "group": "Historical",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 192,
+      "instances": 8102,
+      "walls": 0,
+      "roofGroups": 18,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.77,
+        1.29,
+        1.29,
+        1.26,
+        1.27,
+        1.27,
+        1.29,
+        1.29,
+        1.23
+      ],
+      "surfaceHits": [
+        "panel",
+        "Ground",
+        "Ground",
+        null,
+        "box",
+        "box",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        102.78,
+        106.5
+      ],
+      "shadowCasters": 158,
+      "shadowReceivers": 191,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "oldVillage",
+    "source": "world/land.mjs",
+    "group": "Historical",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 278,
+      "instances": 7035,
+      "walls": 0,
+      "roofGroups": 48,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.29,
+        5.64,
+        1.28,
+        1.25,
+        1.25,
+        1.25,
+        1.28,
+        5.36,
+        1.29
+      ],
+      "surfaceHits": [
+        "Ground",
+        "hipped",
+        "Ground",
+        null,
+        null,
+        null,
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        127.75,
+        103.55,
+        108.01
+      ],
+      "shadowCasters": 229,
+      "shadowReceivers": 277,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "floatingIslands",
+    "source": "world/land.mjs",
+    "group": "Fantasy",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "ADAPTATION_REQUIRED",
+      "meshes": 84,
+      "instances": 1343,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 0,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 9,
+      "heights": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "surfaceHits": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        110.22,
+        80.36,
+        135.69
+      ],
+      "shadowCasters": 74,
+      "shadowReceivers": 83,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "magicalForest",
+    "source": "world/land.mjs",
+    "group": "Fantasy",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 84,
+      "instances": 9797,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        7.07,
+        7.39,
+        5.01,
+        1.26,
+        1.25,
+        6.65,
+        7.05,
+        5.93,
+        4.32
+      ],
+      "surfaceHits": [
+        "broadleaf",
+        "broadleaf",
+        "cluster",
+        null,
+        null,
+        "cluster",
+        "broadleaf",
+        "crown",
+        "crown"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        112.87,
+        79.78,
+        138.17
+      ],
+      "shadowCasters": 58,
+      "shadowReceivers": 83,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "gubat kagubatan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "enchantedKingdom",
+    "source": "world/land.mjs",
+    "group": "Fantasy",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 300,
+      "instances": 10572,
+      "walls": 0,
+      "roofGroups": 35,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.29,
+        11.31,
+        1.28,
+        1.27,
+        1.27,
+        1.27,
+        1.28,
+        8.04,
+        1.29
+      ],
+      "surfaceHits": [
+        "Ground",
+        "cone",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "hipped",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        109.52,
+        79.33,
+        137.65
+      ],
+      "shadowCasters": 248,
+      "shadowReceivers": 299,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "futuristicCity",
+    "source": "world/land.mjs",
+    "group": "Science fiction",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 191,
+      "instances": 19292,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.22,
+        22.23,
+        1.22,
+        1.27,
+        1.27,
+        1.27,
+        1.22,
+        19.56,
+        1.22
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        0.13,
+        null,
+        0.13
+      ],
+      "extent": [
+        101.2,
+        123.12,
+        98.55
+      ],
+      "shadowCasters": 126,
+      "shadowReceivers": 190,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "lungsod siyudad",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "alienPlanet",
+    "source": "world/land.mjs",
+    "group": "Science fiction",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 46,
+      "instances": 1875,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.15,
+        7.87,
+        3.83,
+        5.29,
+        5.37,
+        5.12,
+        3.76,
+        3.82,
+        3.52
+      ],
+      "surfaceHits": [
+        "Ground",
+        "ball",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        109.84,
+        80.16,
+        136.37
+      ],
+      "shadowCasters": 24,
+      "shadowReceivers": 45,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "space",
+    "source": "world/land.mjs",
+    "group": "Science fiction",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "ADAPTATION_REQUIRED",
+      "meshes": 24,
+      "instances": 130,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 0,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 8,
+      "heights": [
+        8.05,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "surfaceHits": [
+        "orbit",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        99.05,
+        15.27,
+        97.38
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 24,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "cave",
+    "source": "world/land.mjs",
+    "group": "Underground",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 89,
+      "instances": 3294,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.1,
+        5.26,
+        3.11
+      ],
+      "extent": [
+        96,
+        8.15,
+        98
+      ],
+      "shadowCasters": 59,
+      "shadowReceivers": 89,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "mine",
+    "source": "world/land.mjs",
+    "group": "Underground",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 102,
+      "instances": 3936,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.18,
+        5.26,
+        5.31
+      ],
+      "extent": [
+        96,
+        7.9,
+        98.12
+      ],
+      "shadowCasters": 72,
+      "shadowReceivers": 102,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "tunnel",
+    "source": "world/land.mjs",
+    "group": "Underground",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 100,
+      "instances": 2790,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        5.31,
+        5.26,
+        5.31
+      ],
+      "extent": [
+        96,
+        7.9,
+        96.85
+      ],
+      "shadowCasters": 70,
+      "shadowReceivers": 100,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "sewer",
+    "source": "world/land.mjs",
+    "group": "Underground",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 104,
+      "instances": 3330,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 3,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6,
+        7.6
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        5.31,
+        6.6,
+        5.31
+      ],
+      "extent": [
+        96,
+        8.6,
+        96.85
+      ],
+      "shadowCasters": 77,
+      "shadowReceivers": 104,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "floodedTown",
+    "source": "world/land.mjs",
+    "group": "Disaster",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 243,
+      "instances": 7780,
+      "walls": 0,
+      "roofGroups": 50,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        5.06,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5.66,
+        0
+      ],
+      "surfaceHits": [
+        "Water",
+        "hipped",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "Water",
+        "box",
+        "Water"
+      ],
+      "clearances": [
+        3.48,
+        0.18,
+        3.48
+      ],
+      "extent": [
+        101.2,
+        124.59,
+        98.55
+      ],
+      "shadowCasters": 180,
+      "shadowReceivers": 242,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "baha binaha",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "ruinedCity",
+    "source": "world/land.mjs",
+    "group": "Disaster",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 160,
+      "instances": 15741,
+      "walls": 0,
+      "roofGroups": 9,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.22,
+        4.84,
+        1.22,
+        1.27,
+        1.27,
+        1.27,
+        1.22,
+        13.3,
+        1.22
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        0.13,
+        null,
+        0.13
+      ],
+      "extent": [
+        101.2,
+        123.12,
+        98.55
+      ],
+      "shadowCasters": 118,
+      "shadowReceivers": 159,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "lungsod siyudad",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "volcanicLandscape",
+    "source": "world/land.mjs",
+    "group": "Disaster",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 30,
+      "instances": 1482,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 5,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.25,
+        1.2,
+        1.02,
+        1.3,
+        1.23,
+        1.19,
+        1.13,
+        1.28,
+        1.22
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        109.52,
+        82.2,
+        135.29
+      ],
+      "shadowCasters": 13,
+      "shadowReceivers": 29,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "simpleHouse",
+    "source": "world/interiors.mjs",
+    "group": "Interior",
+    "preview": "Home-Interiors.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 194,
+      "instances": 4277,
+      "walls": 0,
+      "roofGroups": 31,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.64,
+        6.21,
+        4.97,
+        1.23,
+        6.41,
+        6.41,
+        6.21,
+        6.8,
+        4.97
+      ],
+      "surfaceHits": [
+        "crown",
+        "crown",
+        "box",
+        "box",
+        "box",
+        "box",
+        "broadleaf",
+        "crown",
+        "box"
+      ],
+      "clearances": [
+        0.91,
+        2.64,
+        0.91
+      ],
+      "extent": [
+        129.04,
+        103.55,
+        109.01
+      ],
+      "shadowCasters": 158,
+      "shadowReceivers": 193,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "bahay tahanan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "bahayKubo",
+    "source": "world/interiors.mjs",
+    "group": "Interior",
+    "preview": "Home-Interiors.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 204,
+      "instances": 5306,
+      "walls": 0,
+      "roofGroups": 25,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.2,
+        5.69,
+        5.69,
+        1.23,
+        8.3,
+        8.3,
+        1.2,
+        5.69,
+        5.69
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        0.92,
+        2.64,
+        0.92
+      ],
+      "extent": [
+        127.56,
+        102.87,
+        108.01
+      ],
+      "shadowCasters": 160,
+      "shadowReceivers": 203,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "mountainCabin",
+    "source": "world/interiors.mjs",
+    "group": "Interior",
+    "preview": "Home-Interiors.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 235,
+      "instances": 4453,
+      "walls": 0,
+      "roofGroups": 25,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.2,
+        5.19,
+        5.19,
+        1.23,
+        8.68,
+        8.68,
+        1.2,
+        5.19,
+        5.19
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        0.91,
+        2.64,
+        0.91
+      ],
+      "extent": [
+        128.98,
+        103.55,
+        108.01
+      ],
+      "shadowCasters": 189,
+      "shadowReceivers": 234,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "bundok kabina",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "studioApartment",
+    "source": "world/interiors.mjs",
+    "group": "Interior",
+    "preview": "Home-Interiors.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 193,
+      "instances": 4324,
+      "walls": 0,
+      "roofGroups": 28,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.64,
+        8.21,
+        8.21,
+        1.23,
+        8.21,
+        8.21,
+        6.21,
+        8.21,
+        8.21
+      ],
+      "surfaceHits": [
+        "crown",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "broadleaf",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        0.91,
+        2.64,
+        0.91
+      ],
+      "extent": [
+        129.04,
+        103.55,
+        109.01
+      ],
+      "shadowCasters": 157,
+      "shadowReceivers": 192,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "connectedRooms",
+    "source": "world/land.mjs",
+    "group": "Interior",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 188,
+      "instances": 4163,
+      "walls": 0,
+      "roofGroups": 30,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.2,
+        9.05,
+        9.05,
+        1.27,
+        9.05,
+        9.05,
+        1.2,
+        9.05,
+        9.05
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        3.58,
+        2.96,
+        3.58
+      ],
+      "extent": [
+        129.04,
+        103.55,
+        109.01
+      ],
+      "shadowCasters": 154,
+      "shadowReceivers": 187,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "hallways",
+    "source": "world/land.mjs",
+    "group": "Interior",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 181,
+      "instances": 4266,
+      "walls": 0,
+      "roofGroups": 23,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.2,
+        9.05,
+        9.05,
+        1.27,
+        9.05,
+        9.05,
+        1.2,
+        9.05,
+        9.05
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        3.58,
+        2.96,
+        3.58
+      ],
+      "extent": [
+        129.04,
+        103.55,
+        109.01
+      ],
+      "shadowCasters": 147,
+      "shadowReceivers": 180,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "floors",
+    "source": "world/land.mjs",
+    "group": "Interior",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 184,
+      "instances": 4280,
+      "walls": 0,
+      "roofGroups": 30,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.2,
+        9.05,
+        9.05,
+        1.27,
+        9.05,
+        9.05,
+        1.2,
+        9.05,
+        9.05
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        3.58,
+        2.96,
+        3.58
+      ],
+      "extent": [
+        129.04,
+        103.55,
+        109.01
+      ],
+      "shadowCasters": 150,
+      "shadowReceivers": 183,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "staircases",
+    "source": "world/land.mjs",
+    "group": "Interior",
+    "preview": "World-Catalog.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 183,
+      "instances": 4280,
+      "walls": 0,
+      "roofGroups": 28,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.2,
+        9.05,
+        9.05,
+        1.27,
+        9.05,
+        9.05,
+        1.2,
+        9.05,
+        9.05
+      ],
+      "surfaceHits": [
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        3.58,
+        2.96,
+        3.58
+      ],
+      "extent": [
+        129.04,
+        103.55,
+        109.01
+      ],
+      "shadowCasters": 149,
+      "shadowReceivers": 182,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "hagdan hagdanan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "castle",
+    "source": "world/estates.mjs",
+    "group": "Crown & keep",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 41,
+      "instances": 804,
+      "walls": 577,
+      "roofGroups": 1,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        0.02,
+        0.02,
+        0.02,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.28,
+        106.46
+      ],
+      "shadowCasters": 29,
+      "shadowReceivers": 40,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "throneRoom",
+    "source": "world/rooms.mjs",
+    "group": "Crown & keep",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 30,
+      "instances": 171,
+      "walls": 103,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 18,
+      "shadowReceivers": 29,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "dungeon",
+    "source": "world/rooms.mjs",
+    "group": "Crown & keep",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 27,
+      "instances": 223,
+      "walls": 140,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 15,
+      "shadowReceivers": 26,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "fortress",
+    "source": "world/estates.mjs",
+    "group": "Crown & keep",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 34,
+      "instances": 852,
+      "walls": 581,
+      "roofGroups": 1,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        0.02,
+        0.02,
+        0.02,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.28,
+        106.46
+      ],
+      "shadowCasters": 22,
+      "shadowReceivers": 33,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "royalCourtyard",
+    "source": "world/estates.mjs",
+    "group": "Crown & keep",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 43,
+      "instances": 834,
+      "walls": 607,
+      "roofGroups": 1,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        0.02,
+        0.02,
+        0.02,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        0.3,
+        null,
+        0.3
+      ],
+      "extent": [
+        126.26,
+        105.28,
+        106.46
+      ],
+      "shadowCasters": 31,
+      "shadowReceivers": 42,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "railway",
+    "source": "world/transport.mjs",
+    "group": "Iron & steam",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 58,
+      "instances": 409,
+      "walls": 40,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -12,
+        -12,
+        -12,
+        -0.15,
+        -0.02,
+        -0.15,
+        -12,
+        -12,
+        -12
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        117.84,
+        106.46
+      ],
+      "shadowCasters": 47,
+      "shadowReceivers": 57,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "trainStation",
+    "source": "world/transport.mjs",
+    "group": "Iron & steam",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 64,
+      "instances": 399,
+      "walls": 70,
+      "roofGroups": 1,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -0.07,
+        -0.07,
+        -0.07,
+        5.51,
+        5.51,
+        5.51,
+        5.17,
+        5.17,
+        5.17
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "pitched",
+        "pitched",
+        "pitched",
+        "pitched",
+        "pitched",
+        "pitched"
+      ],
+      "clearances": [
+        null,
+        0.54,
+        0.44
+      ],
+      "extent": [
+        126.26,
+        104.49,
+        106.46
+      ],
+      "shadowCasters": 51,
+      "shadowReceivers": 63,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "tren",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "trainInterior",
+    "source": "world/rooms.mjs",
+    "group": "Iron & steam",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 28,
+      "instances": 196,
+      "walls": 125,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 16,
+      "shadowReceivers": 27,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "tren inside loob panloob",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "suspensionBridge",
+    "source": "world/transport.mjs",
+    "group": "Iron & steam",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 58,
+      "instances": 423,
+      "walls": 90,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -12,
+        -12,
+        -12,
+        -0.15,
+        -0.02,
+        -0.15,
+        -12,
+        -12,
+        -12
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        117.84,
+        106.46
+      ],
+      "shadowCasters": 47,
+      "shadowReceivers": 57,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "tulay",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "office",
+    "source": "world/rooms.mjs",
+    "group": "Work & trade",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 38,
+      "instances": 182,
+      "walls": 55,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 26,
+      "shadowReceivers": 37,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "workplace",
+    "source": "world/rooms.mjs",
+    "group": "Work & trade",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 58,
+      "instances": 458,
+      "walls": 83,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 46,
+      "shadowReceivers": 57,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "warehouse",
+    "source": "world/rooms.mjs",
+    "group": "Work & trade",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 30,
+      "instances": 665,
+      "walls": 213,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 18,
+      "shadowReceivers": 29,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "workshop",
+    "source": "world/rooms.mjs",
+    "group": "Work & trade",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 34,
+      "instances": 595,
+      "walls": 204,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 22,
+      "shadowReceivers": 33,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "sailingShip",
+    "source": "world/transport.mjs",
+    "group": "On the water",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 37,
+      "instances": 359,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        9.06,
+        1.21,
+        8.25,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "Water",
+        "Water",
+        "Water",
+        "box",
+        "panel",
+        "box",
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "clearances": [
+        null,
+        0.58,
+        null
+      ],
+      "extent": [
+        126.26,
+        111.36,
+        106.46
+      ],
+      "shadowCasters": 17,
+      "shadowReceivers": 36,
+      "review": "Inspect hull, water and horizon"
+    },
+    "keywords": [],
+    "nameTerms": "barko sasakyang pandagat",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "shipDeck",
+    "source": "world/transport.mjs",
+    "group": "On the water",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 37,
+      "instances": 359,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        9.06,
+        1.21,
+        8.25,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "Water",
+        "Water",
+        "Water",
+        "box",
+        "panel",
+        "box",
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "clearances": [
+        null,
+        0.58,
+        null
+      ],
+      "extent": [
+        126.26,
+        111.36,
+        106.46
+      ],
+      "shadowCasters": 17,
+      "shadowReceivers": 36,
+      "review": "Inspect hull, water and horizon"
+    },
+    "keywords": [
+      "kubierta",
+      "labas",
+      "open",
+      "air"
+    ],
+    "nameTerms": "barko sasakyang pandagat",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "captainsCabin",
+    "source": "world/rooms.mjs",
+    "group": "On the water",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 43,
+      "instances": 269,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        2.17,
+        2.17,
+        2.17
+      ],
+      "extent": [
+        126.26,
+        111.36,
+        106.46
+      ],
+      "shadowCasters": 21,
+      "shadowReceivers": 42,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "kabina",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "shipKitchen",
+    "source": "world/rooms.mjs",
+    "group": "On the water",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 41,
+      "instances": 163,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44,
+        7.44
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        2.17,
+        2.17,
+        2.17
+      ],
+      "extent": [
+        126.26,
+        111.36,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 40,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [
+      "galley",
+      "lutuan",
+      "loob",
+      "inside"
+    ],
+    "nameTerms": "barko sasakyang pandagat kusina pagluluto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "sinkingShipInterior",
+    "source": "world/below-deck.mjs",
+    "group": "Below deck",
+    "preview": "Below-Deck.png",
+    "checks": [
+      "deck motion",
+      "water level",
+      "door swing",
+      "foot contact"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 50,
+      "instances": 530,
+      "walls": 115,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        4.53,
+        4.45,
+        4.37,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "Water",
+        "Water",
+        "Water",
+        "box",
+        "box",
+        "box",
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "clearances": [
+        0.27,
+        0.27,
+        0.27
+      ],
+      "extent": [
+        126.26,
+        111.36,
+        106.46
+      ],
+      "shadowCasters": 29,
+      "shadowReceivers": 49,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [
+      "flood",
+      "flooding",
+      "leak",
+      "water",
+      "tubig",
+      "tagas",
+      "pinapasok",
+      "tumatagilid",
+      "baha",
+      "pasilyo",
+      "alarm",
+      "watertight",
+      "door",
+      "pinto"
+    ],
+    "nameTerms": "lumulubog paglubog lumubog barko sasakyang pandagat inside loob panloob",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "shipEngineRoom",
+    "source": "world/below-deck.mjs",
+    "group": "Below deck",
+    "preview": "Below-Deck.png",
+    "checks": [
+      "deck motion",
+      "water level",
+      "door swing",
+      "foot contact"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 59,
+      "instances": 569,
+      "walls": 126,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        4.79,
+        4.71,
+        4.63,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "Water",
+        "Water",
+        "Water",
+        "box",
+        "box",
+        "box",
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "clearances": [
+        0.53,
+        0.53,
+        0.53
+      ],
+      "extent": [
+        126.26,
+        111.36,
+        106.46
+      ],
+      "shadowCasters": 39,
+      "shadowReceivers": 58,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [
+      "machinery",
+      "makina",
+      "silid",
+      "loob",
+      "inside",
+      "below",
+      "deck"
+    ],
+    "nameTerms": "barko sasakyang pandagat silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "victorianHouse",
+    "source": "world/estates.mjs",
+    "group": "House & garden",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 45,
+      "instances": 2251,
+      "walls": 1110,
+      "roofGroups": 2,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -0.07,
+        -0.07,
+        -0.07,
+        6.13,
+        0,
+        0,
+        -0.07,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "mansard",
+        "box",
+        "box",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.28,
+        106.46
+      ],
+      "shadowCasters": 34,
+      "shadowReceivers": 44,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "bahay tahanan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "attic",
+    "source": "world/rooms.mjs",
+    "group": "House & garden",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 32,
+      "instances": 264,
+      "walls": 90,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 31,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "basement",
+    "source": "world/rooms.mjs",
+    "group": "House & garden",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 39,
+      "instances": 626,
+      "walls": 224,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 26,
+      "shadowReceivers": 38,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "snowyNeighborhood",
+    "source": "world/estates.mjs",
+    "group": "House & garden",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 41,
+      "instances": 2457,
+      "walls": 1313,
+      "roofGroups": 2,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -0.07,
+        -0.07,
+        -0.07,
+        6.13,
+        0,
+        0,
+        -0.07,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "mansard",
+        "box",
+        "box",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        104.8,
+        106.46
+      ],
+      "shadowCasters": 30,
+      "shadowReceivers": 40,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "cemetery",
+    "source": "world/estates.mjs",
+    "group": "House & garden",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 33,
+      "instances": 2948,
+      "walls": 1406,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.23,
+        106.46
+      ],
+      "shadowCasters": 23,
+      "shadowReceivers": 32,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "burialGround",
+    "source": "world/estates.mjs",
+    "group": "House & garden",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 44,
+      "instances": 3488,
+      "walls": 1875,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        -7.4,
+        0,
+        0,
+        -7.4,
+        0,
+        0,
+        -7.4
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        111.3,
+        106.46
+      ],
+      "shadowCasters": 33,
+      "shadowReceivers": 43,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "excavationSite",
+    "source": "world/estates.mjs",
+    "group": "House & garden",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 30,
+      "instances": 2916,
+      "walls": 1393,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        -7.4,
+        0,
+        0,
+        -7.4,
+        0,
+        0,
+        -7.4
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box",
+        "Ground",
+        "box",
+        "box",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        111.3,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 29,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "highwayOak",
+    "source": "world/estates.mjs",
+    "group": "On the road",
+    "preview": "World-Sets.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 95,
+      "instances": 2132,
+      "walls": 733,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0.01,
+        0.01,
+        0.01,
+        7.52,
+        5.98,
+        0,
+        7.24,
+        5.72,
+        0.71
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "canopy",
+        "broadleaf",
+        "box",
+        "cluster",
+        "canopy",
+        "box"
+      ],
+      "clearances": [
+        null,
+        3.77,
+        4.7
+      ],
+      "extent": [
+        126.26,
+        105.3,
+        106.46
+      ],
+      "shadowCasters": 84,
+      "shadowReceivers": 94,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "carInterior",
+    "source": "world/transport.mjs",
+    "group": "On the road",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 32,
+      "instances": 455,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.6,
+        -0.07,
+        -0.07,
+        0.01,
+        2.2,
+        0,
+        2.74,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "cluster",
+        "Ground",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "bough",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        0.1,
+        null
+      ],
+      "extent": [
+        126.26,
+        104.89,
+        106.46
+      ],
+      "shadowCasters": 18,
+      "shadowReceivers": 31,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "kotse sasakyan inside loob panloob",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "truckCabin",
+    "source": "world/transport.mjs",
+    "group": "On the road",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 35,
+      "instances": 497,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.6,
+        -0.07,
+        -0.07,
+        0.01,
+        2.2,
+        0,
+        2.74,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "cluster",
+        "Ground",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "bough",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        0.1,
+        null
+      ],
+      "extent": [
+        126.26,
+        104.89,
+        106.46
+      ],
+      "shadowCasters": 21,
+      "shadowReceivers": 34,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "kabina",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "policeInterior",
+    "source": "world/transport.mjs",
+    "group": "On the road",
+    "preview": "World-Sets.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 33,
+      "instances": 463,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.6,
+        -0.07,
+        -0.07,
+        0.01,
+        2.2,
+        0,
+        2.74,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "cluster",
+        "Ground",
+        "Ground",
+        "box",
+        "box",
+        "box",
+        "bough",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        0.1,
+        null
+      ],
+      "extent": [
+        126.26,
+        104.89,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 32,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "pulis inside loob panloob",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "hospital",
+    "source": "world/venues.mjs",
+    "group": "Medical",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 36,
+      "instances": 199,
+      "walls": 101,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 23,
+      "shadowReceivers": 35,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "ospital",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "operatingRoom",
+    "source": "world/venues.mjs",
+    "group": "Medical",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 39,
+      "instances": 164,
+      "walls": 60,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 25,
+      "shadowReceivers": 38,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "emergencyRoom",
+    "source": "world/venues.mjs",
+    "group": "Medical",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 40,
+      "instances": 206,
+      "walls": 92,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 26,
+      "shadowReceivers": 39,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "clinic",
+    "source": "world/venues.mjs",
+    "group": "Medical",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 36,
+      "instances": 196,
+      "walls": 61,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 23,
+      "shadowReceivers": 35,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "classroom",
+    "source": "world/venues.mjs",
+    "group": "Education",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 34,
+      "instances": 158,
+      "walls": 87,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 22,
+      "shadowReceivers": 33,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "silid aralan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "schoolHallway",
+    "source": "world/venues.mjs",
+    "group": "Education",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 31,
+      "instances": 261,
+      "walls": 102,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 30,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "paaralan eskwela",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "playground",
+    "source": "world/landmarks.mjs",
+    "group": "Education",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 23,
+      "instances": 666,
+      "walls": 499,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 13,
+      "shadowReceivers": 22,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "policeStation",
+    "source": "world/venues.mjs",
+    "group": "Emergency",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 33,
+      "instances": 150,
+      "walls": 52,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 21,
+      "shadowReceivers": 32,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "pulis",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "prison",
+    "source": "world/venues.mjs",
+    "group": "Emergency",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 31,
+      "instances": 230,
+      "walls": 144,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        3.53,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 30,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "fireStation",
+    "source": "world/landmarks.mjs",
+    "group": "Emergency",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 34,
+      "instances": 615,
+      "walls": 489,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.3,
+        0,
+        0,
+        3.13,
+        0,
+        0,
+        3.3,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 22,
+      "shadowReceivers": 33,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "nameTerms": "apoy sunog",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "restaurant",
+    "source": "world/venues.mjs",
+    "group": "Commercial",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 34,
+      "instances": 200,
+      "walls": 105,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 21,
+      "shadowReceivers": 33,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "kainan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "grocery",
+    "source": "world/venues.mjs",
+    "group": "Commercial",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 33,
+      "instances": 554,
+      "walls": 375,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 21,
+      "shadowReceivers": 32,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "mall",
+    "source": "world/venues.mjs",
+    "group": "Commercial",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 33,
+      "instances": 206,
+      "walls": 106,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        3.86,
+        4.86,
+        3.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 20,
+      "shadowReceivers": 32,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "convenienceStore",
+    "source": "world/venues.mjs",
+    "group": "Commercial",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 33,
+      "instances": 528,
+      "walls": 307,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 21,
+      "shadowReceivers": 32,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "airport",
+    "source": "world/landmarks.mjs",
+    "group": "Transportation",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 29,
+      "instances": 561,
+      "walls": 483,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.3,
+        0,
+        0,
+        4.1,
+        3.52,
+        0,
+        3.3,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "ball",
+        "cushion",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        1.79,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 28,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "airplaneInterior",
+    "source": "world/venues.mjs",
+    "group": "Transportation",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 34,
+      "instances": 236,
+      "walls": 175,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        1.61,
+        4.86,
+        1.61
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 22,
+      "shadowReceivers": 33,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "nameTerms": "eroplano inside loob panloob",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "subway",
+    "source": "world/venues.mjs",
+    "group": "Transportation",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 37,
+      "instances": 260,
+      "walls": 199,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        1.6,
+        4.86,
+        1.6
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 24,
+      "shadowReceivers": 36,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "busTerminal",
+    "source": "world/landmarks.mjs",
+    "group": "Transportation",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 32,
+      "instances": 593,
+      "walls": 455,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.3,
+        0,
+        0,
+        3.13,
+        0,
+        0,
+        3.3,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 20,
+      "shadowReceivers": 31,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "factory",
+    "source": "world/venues.mjs",
+    "group": "Industrial",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 35,
+      "instances": 213,
+      "walls": 62,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 23,
+      "shadowReceivers": 34,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "constructionSite",
+    "source": "world/landmarks.mjs",
+    "group": "Industrial",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 27,
+      "instances": 549,
+      "walls": 435,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        10.19,
+        0,
+        0,
+        10.19,
+        0,
+        0,
+        10.19,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 17,
+      "shadowReceivers": 26,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "powerPlant",
+    "source": "world/landmarks.mjs",
+    "group": "Industrial",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 23,
+      "instances": 515,
+      "walls": 428,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 13,
+      "shadowReceivers": 22,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "apartment",
+    "source": "world/venues.mjs",
+    "group": "Residential",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 35,
+      "instances": 112,
+      "walls": 60,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 23,
+      "shadowReceivers": 34,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "mansion",
+    "source": "world/landmarks.mjs",
+    "group": "Residential",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 33,
+      "instances": 550,
+      "walls": 454,
+      "roofGroups": 1,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        6.12,
+        0,
+        0,
+        6.12,
+        0.57,
+        0,
+        6.12,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "pole",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        0.51,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 22,
+      "shadowReceivers": 32,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "bathroom",
+    "source": "world/venues.mjs",
+    "group": "Residential",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 32,
+      "instances": 90,
+      "walls": 39,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 20,
+      "shadowReceivers": 31,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "garage",
+    "source": "world/venues.mjs",
+    "group": "Residential",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 32,
+      "instances": 202,
+      "walls": 68,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 20,
+      "shadowReceivers": 31,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "piratePort",
+    "source": "world/landmarks.mjs",
+    "group": "Heritage",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 24,
+      "instances": 661,
+      "walls": 471,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.41,
+        -0.01,
+        -0.01,
+        0.11,
+        0.11,
+        0.11,
+        1.41,
+        -0.01,
+        -0.01
+      ],
+      "surfaceHits": [
+        "cushion",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "cushion",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 13,
+      "shadowReceivers": 23,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "ancientTemple",
+    "source": "world/landmarks.mjs",
+    "group": "Heritage",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 24,
+      "instances": 1371,
+      "walls": 801,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        1.3,
+        -0.07,
+        -0.07,
+        6.57,
+        -0.07,
+        -0.07,
+        1.3,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "box",
+        "Ground",
+        "Ground",
+        "box",
+        "Ground",
+        "Ground",
+        "box",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 13,
+      "shadowReceivers": 23,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "battlefield",
+    "source": "world/landmarks.mjs",
+    "group": "Heritage",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 19,
+      "instances": 1437,
+      "walls": 866,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 9,
+      "shadowReceivers": 18,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "deepSwamp",
+    "source": "world/landmarks.mjs",
+    "group": "Wilderness",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 20,
+      "instances": 2564,
+      "walls": 2301,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        9.65,
+        7.37,
+        5.52,
+        7.95,
+        0.21,
+        0.21,
+        6.29,
+        5.44,
+        7.05
+      ],
+      "surfaceHits": [
+        "broadleaf",
+        "broadleaf",
+        "cluster",
+        "crown",
+        "panel",
+        "panel",
+        "cluster",
+        "broadleaf",
+        "cluster"
+      ],
+      "clearances": [
+        3.25,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 10,
+      "shadowReceivers": 19,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "cliffside",
+    "source": "world/landmarks.mjs",
+    "group": "Wilderness",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 19,
+      "instances": 727,
+      "walls": 439,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        2.52,
+        2.92,
+        2.61,
+        -0.07,
+        -0.07,
+        -0.07,
+        -7.66,
+        -7.66,
+        -7.66
+      ],
+      "surfaceHits": [
+        "stone",
+        "stone",
+        "stone",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        0.34,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        114.83,
+        106.46
+      ],
+      "shadowCasters": 9,
+      "shadowReceivers": 18,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "denseRainforest",
+    "source": "world/landmarks.mjs",
+    "group": "Wilderness",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 21,
+      "instances": 3382,
+      "walls": 2467,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        8.36,
+        8.04,
+        6.75,
+        -0.07,
+        -0.07,
+        -0.07,
+        6.86,
+        5.32,
+        5.52
+      ],
+      "surfaceHits": [
+        "palm",
+        "palm",
+        "palm",
+        "Ground",
+        "Ground",
+        "Ground",
+        "palm",
+        "palm",
+        "palm"
+      ],
+      "clearances": [
+        5.06,
+        null,
+        3.84
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 11,
+      "shadowReceivers": 20,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "earthquake",
+    "source": "world/landmarks.mjs",
+    "group": "Disaster scenes",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 41,
+      "instances": 1402,
+      "walls": 776,
+      "roofGroups": 8,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 31,
+      "shadowReceivers": 40,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "landslide",
+    "source": "world/landmarks.mjs",
+    "group": "Disaster scenes",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 38,
+      "instances": 1453,
+      "walls": 878,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.03,
+        1.83,
+        2.7,
+        -0.07,
+        -0.07,
+        2.36,
+        2.27,
+        2.48,
+        2.83
+      ],
+      "surfaceHits": [
+        "stone",
+        "stone",
+        "stone",
+        "Ground",
+        "Ground",
+        "stone",
+        "stone",
+        "stone",
+        "stone"
+      ],
+      "clearances": [
+        0.51,
+        null,
+        1
+      ],
+      "extent": [
+        126.26,
+        107.1,
+        106.46
+      ],
+      "shadowCasters": 28,
+      "shadowReceivers": 37,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "tornado",
+    "source": "world/landmarks.mjs",
+    "group": "Disaster scenes",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 60,
+      "instances": 1534,
+      "walls": 776,
+      "roofGroups": 8,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        -0.07,
+        -0.07,
+        -0.07,
+        10.4,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07,
+        -0.07
+      ],
+      "surfaceHits": [
+        "Ground",
+        "Ground",
+        "Ground",
+        "canopy",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground",
+        "Ground"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        105.47,
+        106.46
+      ],
+      "shadowCasters": 50,
+      "shadowReceivers": 59,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "sinkingShip",
+    "source": "world/transport.mjs",
+    "group": "Disaster scenes",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 37,
+      "instances": 359,
+      "walls": 0,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 9,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        0,
+        0,
+        0,
+        9.06,
+        1.21,
+        8.25,
+        0,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "Water",
+        "Water",
+        "Water",
+        "box",
+        "panel",
+        "box",
+        "Water",
+        "Water",
+        "Water"
+      ],
+      "clearances": [
+        null,
+        0.58,
+        null
+      ],
+      "extent": [
+        126.26,
+        111.36,
+        106.46
+      ],
+      "shadowCasters": 17,
+      "shadowReceivers": 36,
+      "review": "Inspect hull, water and horizon"
+    },
+    "keywords": [
+      "exterior",
+      "labas",
+      "paglubog"
+    ],
+    "nameTerms": "lumulubog paglubog lumubog barko sasakyang pandagat",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "secretBunker",
+    "source": "world/venues.mjs",
+    "group": "Below ground",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 33,
+      "instances": 437,
+      "walls": 84,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        3.53,
+        4.86
+      ],
+      "extent": [
+        96,
+        5.27,
+        96
+      ],
+      "shadowCasters": 21,
+      "shadowReceivers": 33,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "buriedTunnel",
+    "source": "world/venues.mjs",
+    "group": "Below ground",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 33,
+      "instances": 270,
+      "walls": 144,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        0.53,
+        3.53,
+        0.55
+      ],
+      "extent": [
+        96,
+        5.78,
+        96
+      ],
+      "shadowCasters": 22,
+      "shadowReceivers": 33,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "undergroundChamber",
+    "source": "world/venues.mjs",
+    "group": "Below ground",
+    "preview": "World-Districts.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 31,
+      "instances": 234,
+      "walls": 135,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        0.53,
+        3.53,
+        0.55
+      ],
+      "extent": [
+        96,
+        5.78,
+        96
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 31,
+      "review": "Measure an opening or use a built section"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "sariSariStore",
+    "source": "world/landmarks.mjs",
+    "group": "Philippines",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 32,
+      "instances": 1246,
+      "walls": 535,
+      "roofGroups": 1,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.18,
+        0,
+        0,
+        3.18,
+        0,
+        0,
+        3.18,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        104.1,
+        106.46
+      ],
+      "shadowCasters": 21,
+      "shadowReceivers": 31,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [
+      "tindahan",
+      "retail",
+      "tindera"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "palengke",
+    "source": "world/landmarks.mjs",
+    "group": "Philippines",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 32,
+      "instances": 1770,
+      "walls": 847,
+      "roofGroups": 1,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.02,
+        0,
+        0,
+        3.15,
+        0,
+        0,
+        5.02,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "pitched",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "pitched",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        104.1,
+        106.46
+      ],
+      "shadowCasters": 20,
+      "shadowReceivers": 31,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [
+      "market",
+      "puwesto",
+      "tindahan",
+      "prutas",
+      "gulay",
+      "stall"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "barangayHall",
+    "source": "world/landmarks.mjs",
+    "group": "Philippines",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 30,
+      "instances": 614,
+      "walls": 199,
+      "roofGroups": 1,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        6.12,
+        0,
+        0,
+        6.12,
+        0,
+        0,
+        6.12,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        104.1,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 29,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "jeepneyTerminal",
+    "source": "world/landmarks.mjs",
+    "group": "Philippines",
+    "preview": "World-Districts.png",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 31,
+      "instances": 650,
+      "walls": 199,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        3.3,
+        0,
+        0,
+        2.37,
+        0,
+        0,
+        3.3,
+        0,
+        0
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        104.1,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 30,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "cockpit",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 26,
+      "instances": 399,
+      "walls": 115,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 15,
+      "shadowReceivers": 25,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "fireExtinguisher",
+      "suitcase"
+    ],
+    "keywords": [
+      "apoy",
+      "sunog"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "shipBridge",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 31,
+      "instances": 414,
+      "walls": 125,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 20,
+      "shadowReceivers": 30,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "fireExtinguisher",
+      "rescueKit"
+    ],
+    "keywords": [
+      "apoy",
+      "sunog"
+    ],
+    "nameTerms": "barko sasakyang pandagat tulay",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "submarineInterior",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 30,
+      "instances": 463,
+      "walls": 121,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 29,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "fireExtinguisher",
+      "rescueKit"
+    ],
+    "keywords": [
+      "apoy",
+      "sunog"
+    ],
+    "nameTerms": "inside loob panloob",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "controlRoom",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 28,
+      "instances": 507,
+      "walls": 110,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 17,
+      "shadowReceivers": 27,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "fireExtinguisher",
+      "rescueKit"
+    ],
+    "keywords": [
+      "apoy",
+      "sunog"
+    ],
+    "nameTerms": "silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "cargoHold",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 21,
+      "instances": 402,
+      "walls": 111,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 10,
+      "shadowReceivers": 20,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "waterPump",
+      "toolbox",
+      "generator"
+    ],
+    "keywords": [
+      "tubig",
+      "dagat"
+    ],
+    "nameTerms": "kargamento hawak humawak",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "passengerCabin",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 22,
+      "instances": 110,
+      "walls": 53,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 11,
+      "shadowReceivers": 21,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "slippers",
+      "suitcase",
+      "aircon"
+    ],
+    "keywords": [],
+    "nameTerms": "kabina",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "boilerRoom",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 22,
+      "instances": 206,
+      "walls": 95,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 11,
+      "shadowReceivers": 21,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "waterPump",
+      "toolbox",
+      "generator"
+    ],
+    "keywords": [
+      "tubig",
+      "dagat"
+    ],
+    "nameTerms": "silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "floodedBasement",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 23,
+      "instances": 207,
+      "walls": 95,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 12,
+      "shadowReceivers": 22,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "waterPump",
+      "toolbox",
+      "generator"
+    ],
+    "keywords": [
+      "baha",
+      "tubig",
+      "silong",
+      "dagat"
+    ],
+    "nameTerms": "baha binaha",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "bedroom",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 27,
+      "instances": 96,
+      "walls": 53,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 15,
+      "shadowReceivers": 26,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "slippers",
+      "suitcase",
+      "aircon"
+    ],
+    "keywords": [],
+    "nameTerms": "silid tulugan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "laundryRoom",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 25,
+      "instances": 90,
+      "walls": 55,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 13,
+      "shadowReceivers": 24,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "washingMachine",
+      "laundryBasket",
+      "table",
+      "towel",
+      "soap",
+      "hanger"
+    ],
+    "keywords": [
+      "mesa",
+      "lamesa"
+    ],
+    "nameTerms": "silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "dirtyKitchen",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 27,
+      "instances": 123,
+      "walls": 64,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 15,
+      "shadowReceivers": 26,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "kitchenSink",
+      "gasTank",
+      "stove",
+      "refrigerator",
+      "table",
+      "riceCooker",
+      "kettle",
+      "cookingOil"
+    ],
+    "keywords": [
+      "kusina",
+      "pagluluto",
+      "kalan",
+      "lutuan",
+      "ref",
+      "pridyider",
+      "mesa",
+      "lamesa",
+      "kanin",
+      "bigas"
+    ],
+    "nameTerms": "kusina pagluluto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "diningRoom",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 28,
+      "instances": 108,
+      "walls": 58,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 16,
+      "shadowReceivers": 27,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "cookedMeal",
+      "glass",
+      "fan"
+    ],
+    "keywords": [
+      "hapag",
+      "kainan",
+      "baso",
+      "salamin"
+    ],
+    "nameTerms": "kainan silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "library",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 24,
+      "instances": 449,
+      "walls": 235,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 12,
+      "shadowReceivers": 23,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "table",
+      "book",
+      "tissue",
+      "phone",
+      "backpack"
+    ],
+    "keywords": [
+      "mesa",
+      "lamesa"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "schoolCanteen",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 31,
+      "instances": 169,
+      "walls": 92,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 30,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "table",
+      "juice",
+      "spaghetti",
+      "hotdog",
+      "basket"
+    ],
+    "keywords": [
+      "mesa",
+      "lamesa"
+    ],
+    "nameTerms": "paaralan eskwela",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "karinderya",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 31,
+      "instances": 169,
+      "walls": 92,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 30,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "table",
+      "sinigang",
+      "adobo",
+      "silog",
+      "basket"
+    ],
+    "keywords": [
+      "mesa",
+      "lamesa"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "wetMarket",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 26,
+      "instances": 189,
+      "walls": 127,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 14,
+      "shadowReceivers": 25,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "table",
+      "rawFish",
+      "weighingScale",
+      "mango",
+      "basket"
+    ],
+    "keywords": [
+      "mesa",
+      "lamesa",
+      "isda",
+      "mangga",
+      "prutas",
+      "fruit"
+    ],
+    "nameTerms": "palengke tindahan",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "bakery",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 31,
+      "instances": 162,
+      "walls": 92,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 30,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "table",
+      "cake",
+      "pandesal",
+      "cookies",
+      "basket"
+    ],
+    "keywords": [
+      "mesa",
+      "lamesa"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "pharmacy",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 24,
+      "instances": 650,
+      "walls": 419,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 12,
+      "shadowReceivers": 23,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "medicineBottle",
+      "thermometer",
+      "medicalKit"
+    ],
+    "keywords": [
+      "bote"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "icu",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 32,
+      "instances": 162,
+      "walls": 71,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 19,
+      "shadowReceivers": 31,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "ivStand",
+      "oxygenTank",
+      "table",
+      "heartMonitor",
+      "medicineBottle",
+      "bandage"
+    ],
+    "keywords": [
+      "tumayo",
+      "tayo",
+      "mesa",
+      "lamesa",
+      "bote"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "waitingRoom",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 28,
+      "instances": 128,
+      "walls": 71,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 16,
+      "shadowReceivers": 27,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "table",
+      "book",
+      "tissue",
+      "phone",
+      "backpack"
+    ],
+    "keywords": [
+      "mesa",
+      "lamesa"
+    ],
+    "nameTerms": "silid kwarto",
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "laboratory",
+    "source": "world/story-rooms.mjs",
+    "group": "Story rooms",
+    "preview": "Story-Rooms.png",
+    "checks": [
+      "floor support",
+      "door clearance",
+      "camera path"
+    ],
+    "aerial": {
+      "status": "INTERIOR_ONLY",
+      "meshes": 26,
+      "instances": 675,
+      "walls": 435,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03,
+        5.03
+      ],
+      "surfaceHits": [
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box",
+        "box"
+      ],
+      "clearances": [
+        4.86,
+        4.86,
+        4.86
+      ],
+      "extent": [
+        126.26,
+        104,
+        106.46
+      ],
+      "shadowCasters": 14,
+      "shadowReceivers": 25,
+      "review": "Measure an opening or use a built section"
+    },
+    "cleanProps": [
+      "medicineBottle",
+      "thermometer",
+      "medicalKit"
+    ],
+    "keywords": [
+      "bote"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "worlds",
+    "id": "lanternCourt",
+    "source": "world/lantern-court.mjs",
+    "group": "Courtyards",
+    "preview": "Previews/Lantern-Court.jpg",
+    "checks": [
+      "ground or water",
+      "route",
+      "sight lines"
+    ],
+    "aerial": {
+      "status": "AERIAL_LIMITED",
+      "meshes": 68,
+      "instances": 4715,
+      "walls": 618,
+      "roofGroups": 0,
+      "ground": 9,
+      "water": 0,
+      "invalid": 0,
+      "gaps": 0,
+      "heights": [
+        4.59,
+        5.07,
+        0,
+        5.89,
+        0,
+        -0.02,
+        4.59,
+        5.23,
+        0
+      ],
+      "surfaceHits": [
+        "pole",
+        "crown",
+        "panel",
+        "pole",
+        "panel",
+        "box",
+        "pole",
+        "crown",
+        "panel"
+      ],
+      "clearances": [
+        null,
+        null,
+        null
+      ],
+      "extent": [
+        126.26,
+        103.96,
+        106.46
+      ],
+      "shadowCasters": 56,
+      "shadowReceivers": 67,
+      "review": "Verify the actual frustum, roof backs and swept route"
+    },
+    "keywords": [],
+    "capability": "registered"
+  }
+]

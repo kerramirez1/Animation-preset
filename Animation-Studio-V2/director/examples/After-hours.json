@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "format": "vertical",
+  "shots": [
+    {"actor":"tala","action":"listen","camera":"windowThrough","duration":2.6,"night":true},
+    {"actor":"tala","action":"lookRight","camera":"focusAndPush","duration":2.2,"transition":"focusBlur","night":true},
+    {"actor":"tala","action":"pullRope","camera":"pullAndDrift","duration":1.8,"transition":"matchCut","night":true},
+    {"actor":"kid","action":"wakeUp","camera":"undergroundReveal","duration":3.2,"night":true,"transition":"crossfade"},
+    {"actor":"tala","action":"whisper","camera":"push","duration":2.6,"night":true,"tracks":{"phoneme":[[0,"SIL"],[0.48,"MBP"],[0.61,"AA"],[0.82,"L"],[0.94,"O"],[1.35,"SIL"]],"raise":[[0,0],[0.7,1],[1.6,0]],"gaze":[[0,0],[0.55,0.8],[1.86,-0.6]]}},
+    {"actor":"tala","action":"sigh","camera":"cinematicDrift","duration":2.1,"transition":"crossfade","overlap":0.8}
+  ]
+}

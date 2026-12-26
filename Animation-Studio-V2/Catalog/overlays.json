@@ -1,0 +1,65 @@
+[
+  {
+    "category": "overlays",
+    "id": "underground",
+    "source": "production/composition.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "overlays",
+    "id": "transparentWall",
+    "source": "production/composition.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "overlays",
+    "id": "reactionBubble",
+    "source": "production/composition.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "overlays",
+    "id": "magnify",
+    "source": "production/composition.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "overlays",
+    "id": "splitScreen",
+    "source": "production/composition.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "overlays",
+    "id": "beforeAfter",
+    "source": "production/composition.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "overlays",
+    "id": "mechanism",
+    "source": "production/composition.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "overlays",
+    "id": "arrow",
+    "source": "production/composition.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "overlays",
+    "id": "highlight",
+    "source": "production/composition.mjs",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

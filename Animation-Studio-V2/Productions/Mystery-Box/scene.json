@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "title": "Nico · Ang lihim ng kahon",
+  "world": "farmland",
+  "lighting": "morning",
+  "duration": 12,
+  "fps": 30,
+  "characters": [{ "id": "nico", "at": [-1.55, 0, 0], "costume": "student" }],
+  "props": [
+    { "id": "chest", "type": "mysteriousBox", "at": [0.46, 0, 0.53] },
+    { "id": "bell", "at": [0.46, 0.15, 0.53], "scale": 0.8 }
+  ],
+  "crowds": [
+    { "id": "friends", "formation": "groupReaction", "count": 4, "at": [0, 0, -2.6], "lookAt": "bell", "time": 7.6 }
+  ],
+  "stories": [
+    { "actor": "nico", "target": "chest", "times": [0, 1.7, 3.5, 5, 6.6, 9.8] }
+  ],
+  "sequence": [
+    { "time": 0, "action": "walk", "direction": "right", "move": [-0.43, 0, 0], "duration": 2.3 },
+    { "time": 1.82, "lookAt": "chest" },
+    { "time": 2.3, "action": "idle" },
+    { "time": 3.6, "actor": "chest", "move": [0.5, 0.055, 0.53], "duration": 0.16 },
+    { "time": 3.76, "actor": "chest", "move": [0.46, 0, 0.53], "duration": 0.16 },
+    { "time": 5, "action": "doubleTake", "duration": 1.2 },
+    { "time": 6.35, "action": "point" },
+    { "time": 6.9, "actor": "chest", "value": 1, "duration": 0.65 },
+    { "time": 7.35, "actor": "bell", "move": [0.46, 1.47, 0.53], "duration": 1.2 },
+    { "time": 7.36, "lookAt": "bell" },
+    { "time": 7.55, "actor": "bell", "effect": "sparks", "duration": 0.9 },
+    { "time": 7.65, "action": "surprise", "duration": 1.3 },
+    { "time": 9.8, "action": "laugh", "gaze": 0, "emotion": "grin" }
+  ],
+  "overlays": [
+    { "time": 3.65, "duration": 1.15, "type": "arrow", "target": "chest" },
+    { "time": 7.6, "duration": 2.05, "type": "reactionBubble", "target": "nico" }
+  ],
+  "captions": [
+    { "time": 0.15, "text": "May" },
+    { "time": 0.52, "text": "kahon!", "emphasis": true },
+    { "time": 2.35, "text": "Bakit", "react": { "actor": "nico", "emotion": "curious" } },
+    { "time": 2.9, "text": "ito" },
+    { "time": 3.58, "text": "gumalaw?", "emphasis": true },
+    { "time": 5.05, "text": "Ano", "react": { "actor": "nico", "emotion": "confused" } },
+    { "time": 5.48, "text": "kaya" },
+    { "time": 5.9, "text": "ang" },
+    { "time": 6.45, "text": "laman?" },
+    { "time": 7.6, "text": "Isang", "react": { "actor": "nico", "emotion": "shock", "hold": 1.42 } },
+    { "time": 8.4, "text": "kampana!", "emphasis": true, "duration": 1.08 },
+    { "time": 10.15, "text": "Akala" },
+    { "time": 10.61, "text": "ko" },
+    { "time": 10.95, "text": "ginto!", "emphasis": true }
+  ]
+}

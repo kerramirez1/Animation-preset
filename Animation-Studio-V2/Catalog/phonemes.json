@@ -1,0 +1,79 @@
+[
+  {
+    "category": "phonemes",
+    "id": "SIL",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "MBP",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "AA",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "E",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "I",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "O",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "U",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "FV",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "L",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "S",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "phonemes",
+    "id": "TH",
+    "source": "src/expressions.mjs",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

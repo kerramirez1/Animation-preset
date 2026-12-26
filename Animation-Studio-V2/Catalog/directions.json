@@ -1,0 +1,58 @@
+[
+  {
+    "category": "directions",
+    "id": "front",
+    "source": "src/views.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "directions",
+    "id": "frontRight",
+    "source": "src/views.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "directions",
+    "id": "right",
+    "source": "src/views.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "directions",
+    "id": "backRight",
+    "source": "src/views.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "directions",
+    "id": "back",
+    "source": "src/views.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "directions",
+    "id": "backLeft",
+    "source": "src/views.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "directions",
+    "id": "left",
+    "source": "src/views.mjs",
+    "keywords": [],
+    "capability": "registered"
+  },
+  {
+    "category": "directions",
+    "id": "frontLeft",
+    "source": "src/views.mjs",
+    "keywords": [],
+    "capability": "registered"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "format": "wide",
+  "shots": [
+    {"actor":"oscar","action":"carry","camera":"lead","duration":2.4,"framing":"full"},
+    {"actor":"oscar","partner":"tomas","action":"give","prop":"pot","camera":"dialogue","framing":"full","duration":2.4,"transition":"crossfade"},
+    {"actor":"tomas","action":"pour","camera":"insert","duration":2.1,"transition":"zoomThrough"},
+    {"actor":"tomas","action":"lookDown","camera":"verticalFollow","duration":1.6,"transition":"motionBlur"},
+    {"actor":"tomas","action":"stumble","camera":"floatingCamera","duration":2.3,"transition":"cut"},
+    {"actor":"tomas","action":"panic","camera":"orbitPullOut","duration":2.3,"transition":"flash","overlap":0.16}
+  ]
+}

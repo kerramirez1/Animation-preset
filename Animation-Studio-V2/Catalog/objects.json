@@ -1,0 +1,6842 @@
+[
+  {
+    "category": "props",
+    "id": "sword",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "espada tabak",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rifle",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "ball",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "book",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "phone",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "phases": [
+      "off",
+      "on",
+      "ringing",
+      "cracked"
+    ],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cup",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [
+      "tasa"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "box",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pot",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "kaldero",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "shovel",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pencil",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "spoon",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [
+      "kutsara"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rope",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "button",
+    "source": "src/story.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "door",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "pinto pintuan",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "lifeRing",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Ship-Props.png",
+    "keywords": [
+      "barko",
+      "rescue",
+      "salbabida"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "lifeJacket",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Ship-Props.png",
+    "keywords": [
+      "barko",
+      "rescue",
+      "salbabida"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "watertightDoor",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Ship-Props.png",
+    "keywords": [
+      "barko",
+      "ship",
+      "marine"
+    ],
+    "nameTerms": "pinto pintuan",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "valveWheel",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Ship-Props.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pressureGauge",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Ship-Props.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "porthole",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Ship-Props.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "sofa",
+    "source": "production/props.mjs",
+    "anchors": [
+      "seat",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "chair",
+    "source": "production/props.mjs",
+    "anchors": [
+      "seat",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "upuan silya",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "officeChair",
+    "source": "production/props.mjs",
+    "anchors": [
+      "seat",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "upuan silya",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rockingChair",
+    "source": "production/props.mjs",
+    "anchors": [
+      "seat",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "upuan silya",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "wheelchair",
+    "source": "production/props.mjs",
+    "anchors": [
+      "seat",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "table",
+    "source": "production/props.mjs",
+    "anchors": [
+      "surface",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "mesa lamesa",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "desk",
+    "source": "production/props.mjs",
+    "anchors": [
+      "surface",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bed",
+    "source": "production/props.mjs",
+    "anchors": [
+      "surface",
+      "seat",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "kama higaan",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "hospitalBed",
+    "source": "production/props.mjs",
+    "anchors": [
+      "surface",
+      "seat",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "ospital kama higaan",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "stretcher",
+    "source": "production/props.mjs",
+    "anchors": [
+      "surface",
+      "seat",
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cabinet",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bookshelf",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "refrigerator",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "ref pridyider",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "stove",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "kalan lutuan",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "television",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "laptop",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "computer",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "camera",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "wallet",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bag",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "supot",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "backpack",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "hat",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "glasses",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "watch",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "certificate",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "hammer",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "axe",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "ladder",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "hagdan",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "flashlight",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "lens"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "fireExtinguisher",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "apoy sunog",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "knife",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "kutsilyo",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "shield",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "crown",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bell",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "katana",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "guard",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Previews/Lantern-Court.jpg",
+    "keywords": [
+      "espada",
+      "tabak",
+      "sword"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "apple",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "phases": [
+      "whole",
+      "bitten",
+      "half",
+      "core"
+    ],
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "mansanas prutas fruit",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "banana",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "saging prutas fruit",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bread",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "tinapay",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rice",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "kanin bigas",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "plate",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "phases": [
+      "empty",
+      "full",
+      "half",
+      "broken"
+    ],
+    "preview": "Food-Props.png",
+    "keywords": [],
+    "nameTerms": "plato",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bottle",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "bote",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "drinks",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cookedMeal",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "treasureChest",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "inside"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "mysteriousBox",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "inside"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "coffin",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "inside"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "treasureMap",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "lantern",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "crate",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "barrel",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "plant",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "basket",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "surface"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "farmTools",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "tractorTools",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rescueKit",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "medicalKit",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "window",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "nameTerms": "bintana",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "fence",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "gear",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pulley",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "flag",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "curtain",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "polish": {
+      "use": "Set polish.wind from zero to one.",
+      "check": "Keep the lower edge clear of props.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "keywords": [
+      "kurtina",
+      "hangin",
+      "sway"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "blanket",
+    "source": "production/props.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "mango",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "mangga prutas fruit",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "coconut",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "orange",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "watermelonSlice",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "grapes",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pineapple",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "tomato",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "carrot",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "phases": [
+      "whole",
+      "sliced"
+    ],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "eggplant",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "corn",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "onion",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "garlic",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "friedEgg",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "itlog",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "friedChicken",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "manok",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "grilledFish",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "isda",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "adobo",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pancit",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "sinigang",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "silog",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pandesal",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "lumpia",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "barbecue",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "burger",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "sandwich",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pizzaSlice",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "donut",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bowl",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip",
+      "support"
+    ],
+    "actions": [
+      "stir",
+      "scoop"
+    ],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "mangkok"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "fork",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "fryingPan",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip",
+      "surface"
+    ],
+    "actions": [
+      "stir",
+      "scoop"
+    ],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "kawali"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "choppingBoard",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip",
+      "surface"
+    ],
+    "actions": [
+      "chop"
+    ],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "sangkalan",
+      "tadtaran"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "servingTray",
+    "source": "production/food.mjs",
+    "anchors": [
+      "grip",
+      "support",
+      "surface"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "weighingScale",
+    "source": "production/food.mjs",
+    "anchors": [
+      "surface",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Food-Props.png",
+    "keywords": [
+      "timbangan",
+      "timbang",
+      "sukatan",
+      "bigat"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "sardines",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cannedGoods",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cookingOil",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "seasoning",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "ketchup",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "coffee",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "softDrink",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "nameTerms": "inom uminom",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "milk",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "juice",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "shampoo",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "medicineBottle",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "nameTerms": "bote",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bandage",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "rim",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "microwave",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "washingMachine",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "aircon",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "heartMonitor",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "generator",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "toolbox",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "suitcase",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "circuitBreaker",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "screwdriver",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "wrench",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "thermometer",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "syringe",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "toothbrush",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "broom",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "mop",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "crutch",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "ladle",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [
+      "stir",
+      "scoop"
+    ],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "sandok",
+      "pagsandok"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "spatula",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [
+      "stir"
+    ],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "kitchenKnife",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [
+      "chop"
+    ],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "nameTerms": "kusina pagluluto kutsilyo",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "riceCooker",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "lid",
+      "inside"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "nameTerms": "kanin bigas",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "kettle",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "lid",
+      "inside"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "blender",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "kitchenSink",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "spout",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "nameTerms": "kusina pagluluto",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "faucet",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "spout",
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "gasTank",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "oxygenTank",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "ivStand",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "nameTerms": "tumayo tayo",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "stethoscope",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "oxygenMask",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "fan",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "puddle",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "key",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "coin",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "banknote",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "nameTerms": "pera salapi",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "idCard",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "umbrella",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "soap",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "trashBin",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "laundryBasket",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "tissue",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "towel",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "hanger",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "slippers",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "remote",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "charger",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "earphones",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "drill",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip",
+      "tip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "padlock",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "chain",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "handcuffs",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pliers",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cable",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "waterPump",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [],
+    "nameTerms": "tubig dagat",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cake",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "iceCream",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cookies",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "chocolate",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "hotdog",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "tocino",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "longganisa",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "spaghetti",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "noodles",
+    "source": "production/supplies.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "preview": "Story-Supplies.png",
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rawChicken",
+    "source": "production/phases.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "phases": [
+      "raw",
+      "cooking",
+      "cooked",
+      "burnt"
+    ],
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "manok",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rawMeat",
+    "source": "production/phases.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "phases": [
+      "raw",
+      "cooking",
+      "cooked",
+      "burnt"
+    ],
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rawFish",
+    "source": "production/phases.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "phases": [
+      "raw",
+      "cooking",
+      "cooked",
+      "burnt"
+    ],
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "isda",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "glass",
+    "source": "production/phases.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "phases": [
+      "empty",
+      "full",
+      "spilled",
+      "broken"
+    ],
+    "keywords": [],
+    "nameTerms": "baso salamin",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "egg",
+    "source": "production/phases.mjs",
+    "anchors": [
+      "grip"
+    ],
+    "actions": [],
+    "phases": [
+      "whole",
+      "cracked",
+      "fried"
+    ],
+    "keywords": [
+      "food",
+      "pagkain"
+    ],
+    "nameTerms": "itlog",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "painting",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "wall",
+    "keywords": [
+      "painting",
+      "landscape",
+      "larawan",
+      "pinta",
+      "tanawin",
+      "bundok",
+      "sunset",
+      "paint",
+      "wet",
+      "detail"
+    ],
+    "anchors": [
+      "image",
+      "grip",
+      "leftGrip",
+      "rightGrip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "phases": [
+      "intact",
+      "cracked",
+      "broken"
+    ],
+    "sizeM": [
+      1.4,
+      0.91,
+      0.112
+    ],
+    "collider": "obb",
+    "artwork": {
+      "width": 1.191155,
+      "height": 0.701155
+    },
+    "previewKind": "object",
+    "preview": "Previews/objects/painting.webp",
+    "polish": {
+      "use": "Use image for the whole artwork or measure the precise spot in local space.",
+      "check": "Require a visible part and matching contact.",
+      "guide": "AI/STORY-POLISH.md"
+    },
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "familyPortrait",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "wall",
+    "keywords": [
+      "family",
+      "photo",
+      "larawan",
+      "pamilya",
+      "litrato"
+    ],
+    "anchors": [
+      "image",
+      "grip",
+      "leftGrip",
+      "rightGrip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "phases": [
+      "intact",
+      "cracked",
+      "broken"
+    ],
+    "sizeM": [
+      0.94,
+      1.04,
+      0.112
+    ],
+    "collider": "obb",
+    "artwork": {
+      "width": 0.72427,
+      "height": 0.8242700000000001
+    },
+    "previewKind": "object",
+    "preview": "Previews/objects/familyPortrait.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pictureFrame",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "wall",
+    "keywords": [
+      "photo",
+      "frame",
+      "kuwadro",
+      "litrato",
+      "larawan"
+    ],
+    "anchors": [
+      "image",
+      "grip",
+      "leftGrip",
+      "rightGrip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "phases": [
+      "intact",
+      "cracked",
+      "broken"
+    ],
+    "sizeM": [
+      0.72,
+      0.54,
+      0.112
+    ],
+    "collider": "obb",
+    "artwork": {
+      "width": 0.59607,
+      "height": 0.41607000000000005
+    },
+    "previewKind": "object",
+    "preview": "Previews/objects/pictureFrame.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "abstractPainting",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "wall",
+    "keywords": [
+      "painting",
+      "modern",
+      "print",
+      "sining",
+      "abstract"
+    ],
+    "anchors": [
+      "image",
+      "grip",
+      "leftGrip",
+      "rightGrip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "phases": [
+      "intact",
+      "cracked",
+      "broken"
+    ],
+    "sizeM": [
+      0.74,
+      1.12,
+      0.112
+    ],
+    "collider": "obb",
+    "artwork": {
+      "width": 0.57017,
+      "height": 0.9501700000000001
+    },
+    "previewKind": "object",
+    "preview": "Previews/objects/abstractPainting.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "poster",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "wall",
+    "keywords": [
+      "paskil",
+      "print",
+      "poster"
+    ],
+    "anchors": [
+      "image",
+      "grip",
+      "leftGrip",
+      "rightGrip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "phases": [
+      "intact",
+      "cracked",
+      "broken"
+    ],
+    "sizeM": [
+      0.68,
+      0.98,
+      0.112
+    ],
+    "collider": "obb",
+    "artwork": {
+      "width": 0.5239400000000001,
+      "height": 0.8239399999999999
+    },
+    "previewKind": "object",
+    "preview": "Previews/objects/poster.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "sculpture",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "surface",
+    "keywords": [
+      "bust",
+      "statue",
+      "rebulto",
+      "iskultura"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.556,
+      0.885,
+      0.41
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/sculpture.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "vase",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "surface",
+    "keywords": [
+      "plorera",
+      "flower",
+      "vase",
+      "ceramic"
+    ],
+    "anchors": [
+      "opening",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.351,
+      0.561,
+      0.334
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/vase.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "wallClock",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "wall",
+    "keywords": [
+      "orasan",
+      "oras",
+      "clock"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.63,
+      0.621,
+      0.132
+    ],
+    "collider": "obb",
+    "joints": [
+      "hand43200",
+      "hand3600",
+      "hand60"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/wallClock.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "mirror",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "wall",
+    "keywords": [
+      "salamin",
+      "looking",
+      "glass"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.96,
+      1.36,
+      0.12
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/mirror.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "wallBasket",
+    "source": "production/object-art.mjs",
+    "group": "Wall art",
+    "placement": "wall",
+    "keywords": [
+      "basket",
+      "bilao",
+      "bayong",
+      "woven"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.78,
+      0.78,
+      0.088
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/wallBasket.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "canvas",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "surface",
+    "keywords": [
+      "painting",
+      "canvas",
+      "kambas",
+      "blank"
+    ],
+    "anchors": [
+      "image",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.71,
+      0.92,
+      0.073
+    ],
+    "collider": "obb",
+    "artwork": {
+      "width": 0.68,
+      "height": 0.89
+    },
+    "previewKind": "object",
+    "preview": "Previews/objects/canvas.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "easel",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "floor",
+    "keywords": [
+      "painting",
+      "stand",
+      "patungan",
+      "ng",
+      "kambas"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.12,
+      2.147,
+      0.944
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/easel.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "paintbrush",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "hand",
+    "keywords": [
+      "brush",
+      "painting",
+      "brotsa",
+      "pinsel"
+    ],
+    "anchors": [
+      "grip",
+      "tip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.074,
+      0.381,
+      0.03
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/paintbrush.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "paintRoller",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "hand",
+    "keywords": [
+      "roller",
+      "pintor",
+      "pintura"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.277,
+      0.439,
+      0.078
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/paintRoller.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "paintBucket",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "surface",
+    "keywords": [
+      "paint",
+      "can",
+      "timba",
+      "pintura"
+    ],
+    "anchors": [
+      "grip",
+      "opening",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.34,
+      0.46,
+      0.307
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/paintBucket.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "palette",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "hand",
+    "keywords": [
+      "paint",
+      "mixing",
+      "palette",
+      "pintura",
+      "kulay"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.429,
+      0.344,
+      0.048
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/palette.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "sketchbook",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "surface",
+    "keywords": [
+      "drawing",
+      "notebook",
+      "guhit",
+      "pad"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.365,
+      0.08,
+      0.46
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/sketchbook.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "paintTube",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "hand",
+    "keywords": [
+      "tube",
+      "acrylic",
+      "pintura"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.086,
+      0.19,
+      0.069
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/paintTube.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "coloredPencils",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "surface",
+    "keywords": [
+      "lapis",
+      "de",
+      "kulay",
+      "pencil",
+      "cup"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.122,
+      0.278,
+      0.12
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/coloredPencils.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "artistBeret",
+    "source": "production/object-art.mjs",
+    "group": "Art supplies",
+    "placement": "surface",
+    "keywords": [
+      "beret",
+      "sumbrero",
+      "pintor"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.441,
+      0.181,
+      0.371
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/artistBeret.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "carpet",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "floor",
+    "keywords": [
+      "rug",
+      "alpombra",
+      "karpet"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      3.3,
+      0.044,
+      2.15
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/carpet.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "chandelier",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "ceiling",
+    "keywords": [
+      "ilaw",
+      "kisame",
+      "kristal"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.018,
+      1.035,
+      1.144
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/chandelier.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "floorLamp",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "floor",
+    "keywords": [
+      "lampara",
+      "ilaw",
+      "sahig"
+    ],
+    "anchors": [
+      "bulb",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.559,
+      1.88,
+      0.559
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/floorLamp.webp",
+    "nameTerms": "sahig ilaw lampara",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pillow",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "surface",
+    "keywords": [
+      "unan",
+      "cushion"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.76,
+      0.264,
+      0.482
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/pillow.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "coffeeTable",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "floor",
+    "keywords": [
+      "mesa",
+      "sala",
+      "kape"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.53,
+      0.56,
+      0.78
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/coffeeTable.webp",
+    "nameTerms": "mesa lamesa",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "electricFireplace",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "floor",
+    "keywords": [
+      "heater",
+      "tsiminea",
+      "apoy"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "phases": [
+      "off",
+      "lit"
+    ],
+    "sizeM": [
+      1.87,
+      1.32,
+      0.65
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/electricFireplace.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "sideTable",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "floor",
+    "keywords": [
+      "patungan",
+      "mesa",
+      "gilid"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.62,
+      0.79,
+      0.58
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/sideTable.webp",
+    "nameTerms": "mesa lamesa",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "ottoman",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "floor",
+    "keywords": [
+      "upuan",
+      "paa",
+      "footstool"
+    ],
+    "anchors": [
+      "seat",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.79,
+      0.615,
+      0.776
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/ottoman.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "tableLamp",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "surface",
+    "keywords": [
+      "lampara",
+      "ilaw",
+      "mesa"
+    ],
+    "anchors": [
+      "bulb",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.416,
+      0.73,
+      0.416
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/tableLamp.webp",
+    "nameTerms": "mesa lamesa ilaw lampara",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "wallShelf",
+    "source": "production/object-home.mjs",
+    "group": "Living room",
+    "placement": "wall",
+    "keywords": [
+      "patungan",
+      "dingding",
+      "shelf"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.5,
+      0.372,
+      0.39
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/wallShelf.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "wardrobe",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "floor",
+    "keywords": [
+      "aparador",
+      "damit",
+      "cabinet"
+    ],
+    "anchors": [
+      "doorHandle",
+      "handle",
+      "surface",
+      "inside",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.67,
+      2.34,
+      0.844
+    ],
+    "collider": "obb",
+    "joints": [
+      "door-1",
+      "door1"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/wardrobe.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bedsideTable",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "floor",
+    "keywords": [
+      "nightstand",
+      "mesa",
+      "tabi",
+      "kama"
+    ],
+    "anchors": [
+      "doorHandle",
+      "handle",
+      "surface",
+      "inside",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.78,
+      0.68,
+      0.66
+    ],
+    "collider": "obb",
+    "joints": [
+      "door-1",
+      "door1"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/bedsideTable.webp",
+    "nameTerms": "mesa lamesa",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "alarmClock",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "surface",
+    "keywords": [
+      "orasan",
+      "alarma",
+      "gising"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.343,
+      0.355,
+      0.136
+    ],
+    "collider": "obb",
+    "joints": [
+      "hand43200",
+      "hand3600",
+      "hand60"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/alarmClock.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "mattress",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "floor",
+    "keywords": [
+      "kutson",
+      "higaan",
+      "foam"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.68,
+      0.379,
+      2.554
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/mattress.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "vanityMirror",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "surface",
+    "keywords": [
+      "salamin",
+      "makeup",
+      "tokador"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.68,
+      0.991,
+      0.378
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/vanityMirror.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "dresser",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "floor",
+    "keywords": [
+      "drawer",
+      "cabinet",
+      "tokador"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.46,
+      1.212,
+      0.761
+    ],
+    "collider": "obb",
+    "joints": [
+      "drawer0",
+      "drawer1",
+      "drawer2"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/dresser.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bolster",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "surface",
+    "keywords": [
+      "hotdog",
+      "pillow",
+      "unan",
+      "mahaba"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.08,
+      0.309,
+      0.305
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/bolster.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "coatRack",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "floor",
+    "keywords": [
+      "sabitan",
+      "damit"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.71,
+      2.065,
+      0.601
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/coatRack.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "nightLight",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "surface",
+    "keywords": [
+      "ilaw",
+      "gabi",
+      "buwan"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.325,
+      0.412,
+      0.32
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/nightLight.webp",
+    "nameTerms": "gabi madilim ilaw",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "foldedClothes",
+    "source": "production/object-home.mjs",
+    "group": "Bedroom",
+    "placement": "surface",
+    "keywords": [
+      "damit",
+      "nakatupi",
+      "stack"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.662,
+      0.44,
+      0.501
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/foldedClothes.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "toilet",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "floor",
+    "keywords": [
+      "inidoro",
+      "kubeta",
+      "banyo"
+    ],
+    "anchors": [
+      "seat",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.699,
+      1.09,
+      0.993
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/toilet.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bathtub",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "floor",
+    "keywords": [
+      "tub",
+      "paliguan",
+      "liguan"
+    ],
+    "anchors": [
+      "inside",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      2.408,
+      0.945,
+      1.038
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/bathtub.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "shower",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "wall",
+    "keywords": [
+      "dutsa",
+      "paligo",
+      "tubig"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.384,
+      1.352,
+      0.715
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/shower.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bathroomMirror",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "wall",
+    "keywords": [
+      "salamin",
+      "banyo"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.07,
+      1.28,
+      0.106
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/bathroomMirror.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "shampooRack",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "wall",
+    "keywords": [
+      "sabit",
+      "patungan",
+      "bote",
+      "banyo"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.73,
+      0.76,
+      0.299
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/shampooRack.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bathMat",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "floor",
+    "keywords": [
+      "basahan",
+      "tapakan"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.22,
+      0.044,
+      0.72
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/bathMat.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "toiletPaper",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "surface",
+    "keywords": [
+      "tisyu",
+      "tissue",
+      "roll"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.281,
+      0.262,
+      0.228
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/toiletPaper.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "plunger",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "floor",
+    "keywords": [
+      "pangbara",
+      "pambomba"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.303,
+      0.92,
+      0.299
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/plunger.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "washBasin",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "surface",
+    "keywords": [
+      "palanggana",
+      "lababo"
+    ],
+    "anchors": [
+      "inside",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.75,
+      0.295,
+      0.75
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/washBasin.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "toothbrushHolder",
+    "source": "production/object-home.mjs",
+    "group": "Bathroom",
+    "placement": "surface",
+    "keywords": [
+      "lalagyan",
+      "sipilyo"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.147,
+      0.421,
+      0.145
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/toothbrushHolder.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "knifeSet",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "surface",
+    "keywords": [
+      "kutsilyo",
+      "kusina",
+      "blades",
+      "cutting",
+      "block"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.418,
+      0.662,
+      0.178
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/knifeSet.webp",
+    "nameTerms": "kutsilyo",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "choppingBlock",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "surface",
+    "keywords": [
+      "sangkalan",
+      "tadtaran",
+      "kahoy"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.798,
+      0.195,
+      0.786
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/choppingBlock.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rollingPin",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "hand",
+    "keywords": [
+      "masa",
+      "pangmasa",
+      "rodilyo"
+    ],
+    "anchors": [
+      "leftGrip",
+      "rightGrip",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.88,
+      0.146,
+      0.144
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/rollingPin.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "spiceRack",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "surface",
+    "keywords": [
+      "pampalasa",
+      "rekado",
+      "garapon"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.052,
+      0.67,
+      0.24
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/spiceRack.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "whisk",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "hand",
+    "keywords": [
+      "pambati",
+      "itlog",
+      "batidor"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.146,
+      0.451,
+      0.044
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/whisk.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "tongs",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "hand",
+    "keywords": [
+      "sipit",
+      "pang",
+      "barbecue"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.207,
+      0.416,
+      0.056
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/tongs.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "strainer",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "hand",
+    "keywords": [
+      "salaan",
+      "pansala"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.656,
+      0.162,
+      0.334
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/strainer.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "mortarPestle",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "surface",
+    "keywords": [
+      "lusong",
+      "pambayo",
+      "almires"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.484,
+      0.565,
+      0.362
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/mortarPestle.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "measuringCup",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "surface",
+    "keywords": [
+      "panukat",
+      "tasa",
+      "sukat"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.355,
+      0.288,
+      0.256
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/measuringCup.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "kitchenUtensils",
+    "source": "production/object-work.mjs",
+    "group": "Kitchen",
+    "placement": "surface",
+    "keywords": [
+      "utensil",
+      "holder",
+      "sandok",
+      "kutsara",
+      "kubyertos"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.376,
+      0.626,
+      0.228
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/kitchenUtensils.webp",
+    "nameTerms": "kusina pagluluto",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "printer",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "surface",
+    "keywords": [
+      "imprenta",
+      "print",
+      "papel",
+      "dokumento"
+    ],
+    "anchors": [
+      "output",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.8,
+      0.406,
+      0.524
+    ],
+    "collider": "obb",
+    "joints": [
+      "paper"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/printer.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "folder",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "surface",
+    "keywords": [
+      "file",
+      "folder",
+      "papeles"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.426,
+      0.124,
+      0.51
+    ],
+    "collider": "obb",
+    "joints": [
+      "cover"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/folder.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "documents",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "surface",
+    "keywords": [
+      "papers",
+      "dokumento",
+      "papeles"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.393,
+      0.09,
+      0.484
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/documents.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "stapler",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "hand",
+    "keywords": [
+      "pang",
+      "staple",
+      "opisina"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.284,
+      0.162,
+      0.084
+    ],
+    "collider": "obb",
+    "joints": [
+      "lever"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/stapler.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "scissors",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "hand",
+    "keywords": [
+      "gunting",
+      "cut"
+    ],
+    "anchors": [
+      "grip",
+      "pivot",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.12,
+      0.349,
+      0.033
+    ],
+    "collider": "obb",
+    "joints": [
+      "blade-1",
+      "blade1"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/scissors.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "whiteboard",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "wall",
+    "keywords": [
+      "pisara",
+      "puti",
+      "meeting",
+      "board"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      2.37,
+      1.49,
+      0.241
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/whiteboard.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "clipboard",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "hand",
+    "keywords": [
+      "papel",
+      "tala",
+      "clip"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.39,
+      0.489,
+      0.07
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/clipboard.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "deskCalendar",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "surface",
+    "keywords": [
+      "kalendaryo",
+      "petsa"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.425,
+      0.318,
+      0.156
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/deskCalendar.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "ballpen",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "hand",
+    "keywords": [
+      "pen",
+      "bolpen",
+      "panulat"
+    ],
+    "anchors": [
+      "tip",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.031,
+      0.277,
+      0.03
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/ballpen.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "fileTray",
+    "source": "production/object-work.mjs",
+    "group": "Office",
+    "placement": "surface",
+    "keywords": [
+      "tray",
+      "papel",
+      "papeles",
+      "lalagyan"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.536,
+      0.24,
+      0.61
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/fileTray.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "blackboard",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "wall",
+    "keywords": [
+      "pisara",
+      "chalkboard",
+      "eskwela"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      2.98,
+      1.66,
+      0.241
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/blackboard.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "chalk",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "hand",
+    "keywords": [
+      "tisa",
+      "pangsulat"
+    ],
+    "anchors": [
+      "tip",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.032,
+      0.168,
+      0.032
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/chalk.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "schoolDesk",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "floor",
+    "keywords": [
+      "mesa",
+      "estudyante",
+      "paaralan"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.13,
+      0.975,
+      0.72
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/schoolDesk.webp",
+    "nameTerms": "paaralan eskwela",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "globe",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "surface",
+    "keywords": [
+      "mundo",
+      "daigdig",
+      "mapa",
+      "earth"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.746,
+      0.9,
+      0.557
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/globe.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "notebook",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "surface",
+    "keywords": [
+      "kwaderno",
+      "sulatan"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.336,
+      0.124,
+      0.42
+    ],
+    "collider": "obb",
+    "joints": [
+      "cover"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/notebook.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "crayons",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "surface",
+    "keywords": [
+      "krayola",
+      "pangkulay",
+      "kulay"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.41,
+      0.329,
+      0.103
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/crayons.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "ruler",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "hand",
+    "keywords": [
+      "panukat",
+      "sukat"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.556,
+      0.072,
+      0.017
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/ruler.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "eraser",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "hand",
+    "keywords": [
+      "pambura",
+      "goma"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.18,
+      0.068,
+      0.082
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/eraser.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pencilCase",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "surface",
+    "keywords": [
+      "lalagyan",
+      "lapis"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.46,
+      0.134,
+      0.212
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/pencilCase.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "diploma",
+    "source": "production/object-work.mjs",
+    "group": "School",
+    "placement": "hand",
+    "keywords": [
+      "katibayan",
+      "graduation",
+      "sertipiko"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.59,
+      0.413,
+      0.041
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/diploma.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "streetlight",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "poste",
+      "ilaw",
+      "kalsada",
+      "lamp",
+      "post"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.547,
+      4.29,
+      0.417
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/streetlight.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "trafficLight",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "stoplight",
+      "signal",
+      "trapiko",
+      "semaporo"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "phases": [
+      "red",
+      "amber",
+      "green"
+    ],
+    "sizeM": [
+      0.49,
+      3.095,
+      0.611
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/trafficLight.webp",
+    "nameTerms": "ilaw",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "roadSign",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "arrow",
+      "direksyon",
+      "karatula",
+      "kalsada"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.61,
+      2.086,
+      0.343
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/roadSign.webp",
+    "nameTerms": "daan kalsada",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bench",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "park",
+      "upuan",
+      "bangko"
+    ],
+    "anchors": [
+      "seat",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.81,
+      1,
+      0.54
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/bench.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "mailbox",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "koreo",
+      "sulatan",
+      "post",
+      "mail"
+    ],
+    "anchors": [
+      "slot",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.492,
+      1.68,
+      0.777
+    ],
+    "collider": "obb",
+    "joints": [
+      "lid"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/mailbox.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "manhole",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "takip",
+      "kanal",
+      "sewer",
+      "cover"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.837,
+      0.066,
+      0.824
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/manhole.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "trafficCone",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "orange",
+      "babala",
+      "harang",
+      "caution",
+      "cone"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.55,
+      0.815,
+      0.55
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/trafficCone.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bollard",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "harang",
+      "poste",
+      "barrier"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.325,
+      1.115,
+      0.32
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/bollard.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "fireHydrant",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "bombero",
+      "tubig",
+      "sunog",
+      "hydrant"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.826,
+      1.09,
+      0.603
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/fireHydrant.webp",
+    "nameTerms": "apoy sunog",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "busStopSign",
+    "source": "production/object-city.mjs",
+    "group": "Street",
+    "placement": "floor",
+    "keywords": [
+      "sakayan",
+      "hintayan",
+      "bus",
+      "stop"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.55,
+      2.195,
+      0.188
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/busStopSign.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "scroll",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "hand",
+    "keywords": [
+      "pergamino",
+      "sinauna",
+      "kasulatan",
+      "parchment"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.734,
+      0.772,
+      0.086
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/scroll.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "quill",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "hand",
+    "keywords": [
+      "pluma",
+      "panulat",
+      "balahibo",
+      "feather",
+      "pen"
+    ],
+    "anchors": [
+      "tip",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.273,
+      0.517,
+      0.039
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/quill.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "waxSeal",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "hand",
+    "keywords": [
+      "selyo",
+      "kandila",
+      "stamp"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.135,
+      0.217,
+      0.133
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/waxSeal.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "armor",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "surface",
+    "keywords": [
+      "baluti",
+      "knight",
+      "armor",
+      "armour",
+      "breastplate"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.896,
+      0.758,
+      0.373
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/armor.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "torch",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "hand",
+    "keywords": [
+      "sulo",
+      "apoy",
+      "fire"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "phases": [
+      "unlit",
+      "lit"
+    ],
+    "sizeM": [
+      0.204,
+      0.963,
+      0.201
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/torch.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cannon",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "floor",
+    "keywords": [
+      "kanyon",
+      "artillery",
+      "siege"
+    ],
+    "anchors": [
+      "muzzle",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.902,
+      1.344,
+      0.91
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/cannon.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "antiqueChair",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "floor",
+    "keywords": [
+      "upuan",
+      "trono",
+      "throne",
+      "royal"
+    ],
+    "anchors": [
+      "seat",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.787,
+      1.71,
+      0.745
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/antiqueChair.webp",
+    "nameTerms": "upuan silya",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "inkwell",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "surface",
+    "keywords": [
+      "tinta",
+      "ink",
+      "pot"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.224,
+      0.207,
+      0.224
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/inkwell.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "hourglass",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "surface",
+    "keywords": [
+      "orasan",
+      "buhangin",
+      "sand",
+      "timer"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.364,
+      0.608,
+      0.359
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/hourglass.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "antiqueChest",
+    "source": "production/object-city.mjs",
+    "group": "Historical",
+    "placement": "floor",
+    "keywords": [
+      "baul",
+      "lumang",
+      "kahon",
+      "trunk"
+    ],
+    "anchors": [
+      "latch",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.021,
+      0.724,
+      0.644
+    ],
+    "collider": "obb",
+    "joints": [
+      "cover"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/antiqueChest.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cementBag",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "floor",
+    "keywords": [
+      "semento",
+      "sako",
+      "concrete",
+      "sack"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.712,
+      0.332,
+      0.477
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/cementBag.webp",
+    "nameTerms": "supot",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "brickStack",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "floor",
+    "keywords": [
+      "ladrilyo",
+      "tisa",
+      "bricks"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.866,
+      0.443,
+      0.178
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/brickStack.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "woodPlanks",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "floor",
+    "keywords": [
+      "tabla",
+      "kahoy",
+      "lumber",
+      "boards"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      2.022,
+      0.4,
+      0.87
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/woodPlanks.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "spade",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "hand",
+    "keywords": [
+      "pala",
+      "panghukay",
+      "shovel"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.347,
+      1.35,
+      0.135
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/spade.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "snowShovel",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "hand",
+    "keywords": [
+      "malapad",
+      "pala",
+      "niyebe",
+      "shovel"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.74,
+      1.35,
+      0.135
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/snowShovel.webp",
+    "nameTerms": "niyebe",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "scaffolding",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "floor",
+    "keywords": [
+      "andamyo",
+      "plantsa",
+      "construction"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      2.48,
+      3.223,
+      1.06
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/scaffolding.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "hardHat",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "hand",
+    "keywords": [
+      "helmet",
+      "casco",
+      "proteksyon",
+      "construction"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.443,
+      0.308,
+      0.489
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/hardHat.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "wheelbarrow",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "floor",
+    "keywords": [
+      "kariton",
+      "panghakot",
+      "cart"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.82,
+      0.791,
+      0.61
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/wheelbarrow.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "saw",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "hand",
+    "keywords": [
+      "lagari",
+      "handsaw"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.864,
+      0.22,
+      0.068
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/saw.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "trowel",
+    "source": "production/object-city.mjs",
+    "group": "Construction",
+    "placement": "hand",
+    "keywords": [
+      "kutsara",
+      "mason",
+      "palitada"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.438,
+      0.139,
+      0.348
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/trowel.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "letter",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "hand",
+    "keywords": [
+      "sulat",
+      "liham",
+      "papel",
+      "message"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.34,
+      0.45,
+      0.019
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/letter.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "photograph",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "hand",
+    "keywords": [
+      "polaroid",
+      "litrato",
+      "larawan",
+      "photo",
+      "snapshot"
+    ],
+    "anchors": [
+      "image",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.242,
+      0.29,
+      0.029
+    ],
+    "collider": "obb",
+    "artwork": {
+      "width": 0.212,
+      "height": 0.214
+    },
+    "previewKind": "object",
+    "preview": "Previews/objects/photograph.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "diary",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "hand",
+    "keywords": [
+      "journal",
+      "talaarawan",
+      "sikreto"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.276,
+      0.124,
+      0.36
+    ],
+    "collider": "obb",
+    "joints": [
+      "cover"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/diary.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "newspaper",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "hand",
+    "keywords": [
+      "balita",
+      "diyaryo",
+      "pahayagan",
+      "news"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.61,
+      0.72,
+      0.035
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/newspaper.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "weddingRing",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "hand",
+    "keywords": [
+      "singsing",
+      "kasal",
+      "diamond",
+      "engagement"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.08,
+      0.1,
+      0.031
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/weddingRing.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "invitation",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "hand",
+    "keywords": [
+      "imbitasyon",
+      "kasal",
+      "paanyaya",
+      "card"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.34,
+      0.45,
+      0.037
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/invitation.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "giftBox",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "hand",
+    "keywords": [
+      "regalo",
+      "kahon",
+      "present",
+      "ribbon"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.534,
+      0.591,
+      0.494
+    ],
+    "collider": "obb",
+    "joints": [
+      "lid"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/giftBox.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "envelope",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "hand",
+    "keywords": [
+      "sobre",
+      "liham",
+      "sulat",
+      "mail"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.425,
+      0.244,
+      0.042
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/envelope.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "locket",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "hand",
+    "keywords": [
+      "kuwintas",
+      "palawit",
+      "pendant",
+      "necklace"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.211,
+      0.414,
+      0.049
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/locket.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "photoAlbum",
+    "source": "production/object-story.mjs",
+    "group": "Storytelling",
+    "placement": "surface",
+    "keywords": [
+      "album",
+      "litrato",
+      "alaala",
+      "pictures"
+    ],
+    "anchors": [
+      "surface",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.486,
+      0.143,
+      0.412
+    ],
+    "collider": "obb",
+    "joints": [
+      "cover"
+    ],
+    "previewKind": "object",
+    "preview": "Previews/objects/photoAlbum.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "tablet",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "hand",
+    "keywords": [
+      "screen",
+      "gadget",
+      "aparato",
+      "touch"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.302,
+      0.414,
+      0.048
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/tablet.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "radio",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "surface",
+    "keywords": [
+      "radyo",
+      "balita",
+      "antenna"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.618,
+      0.765,
+      0.283
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/radio.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "microphone",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "hand",
+    "keywords": [
+      "mikropono",
+      "mic",
+      "boses",
+      "kanta"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.158,
+      0.461,
+      0.155
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/microphone.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "speaker",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "surface",
+    "keywords": [
+      "loudspeaker",
+      "tunog",
+      "audio",
+      "sound"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.479,
+      0.782,
+      0.491
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/speaker.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "projector",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "surface",
+    "keywords": [
+      "proyektor",
+      "palabas",
+      "pelikula"
+    ],
+    "anchors": [
+      "lens",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "phases": [
+      "off",
+      "on"
+    ],
+    "sizeM": [
+      0.622,
+      0.252,
+      0.526
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/projector.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "cctvCamera",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "wall",
+    "keywords": [
+      "kamera",
+      "seguridad",
+      "surveillance",
+      "security"
+    ],
+    "anchors": [
+      "lens",
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.36,
+      0.377,
+      0.989
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/cctvCamera.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "headphones",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "hand",
+    "keywords": [
+      "headset",
+      "pandinig",
+      "earphones"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.509,
+      0.452,
+      0.168
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/headphones.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "router",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "surface",
+    "keywords": [
+      "wifi",
+      "internet",
+      "modem",
+      "koneksyon"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.461,
+      0.453,
+      0.334
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/router.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "gameController",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "hand",
+    "keywords": [
+      "laro",
+      "joystick",
+      "gamepad"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.608,
+      0.302,
+      0.173
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/gameController.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "videoCamera",
+    "source": "production/object-story.mjs",
+    "group": "Electronics",
+    "placement": "hand",
+    "keywords": [
+      "kamera",
+      "camcorder",
+      "pelikula",
+      "video"
+    ],
+    "anchors": [
+      "lens",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.484,
+      0.373,
+      0.631
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/videoCamera.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "flowerArrangement",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "surface",
+    "keywords": [
+      "bulaklak",
+      "bouquet",
+      "palumpon",
+      "floral",
+      "vase"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.61,
+      0.633,
+      0.278
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/flowerArrangement.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "flower",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "hand",
+    "keywords": [
+      "daisy",
+      "bulaklak",
+      "wildflower"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.277,
+      0.642,
+      0.102
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/flower.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rose",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "hand",
+    "keywords": [
+      "rosas",
+      "bulaklak",
+      "red",
+      "rose"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.277,
+      0.624,
+      0.14
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/rose.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "sunflower",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "hand",
+    "keywords": [
+      "mirasol",
+      "bulaklak",
+      "araw",
+      "yellow"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.419,
+      0.731,
+      0.102
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/sunflower.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "branch",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "hand",
+    "keywords": [
+      "sanga",
+      "puno",
+      "twig"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.976,
+      0.58,
+      0.105
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/branch.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "stone",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "floor",
+    "keywords": [
+      "bato",
+      "rock",
+      "boulder"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.773,
+      0.554,
+      0.552
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/stone.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "mushroom",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "floor",
+    "keywords": [
+      "kabute",
+      "fungus"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.357,
+      0.334,
+      0.339
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/mushroom.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "fallenLog",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "floor",
+    "keywords": [
+      "troso",
+      "natumbang",
+      "puno",
+      "kahoy",
+      "log"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.914,
+      0.742,
+      0.518
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/fallenLog.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pottedFern",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "floor",
+    "keywords": [
+      "pako",
+      "paso",
+      "halaman",
+      "fern",
+      "plant"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.049,
+      1.271,
+      0.505
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/pottedFern.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "pebbles",
+    "source": "production/object-outdoors.mjs",
+    "group": "Nature",
+    "placement": "floor",
+    "keywords": [
+      "maliliit",
+      "bato",
+      "graba",
+      "gravel"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.448,
+      0.159,
+      0.502
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/pebbles.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "brokenChair",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "floor",
+    "keywords": [
+      "sirang",
+      "upuan",
+      "sira",
+      "wreck"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.799,
+      1.089,
+      0.767
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/brokenChair.webp",
+    "nameTerms": "upuan silya",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "brokenTable",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "floor",
+    "keywords": [
+      "sirang",
+      "mesa",
+      "sira",
+      "wreck"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.4,
+      0.821,
+      0.967
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/brokenTable.webp",
+    "nameTerms": "mesa lamesa",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "debris",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "floor",
+    "keywords": [
+      "kalat",
+      "wasak",
+      "guho",
+      "wreckage"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.022,
+      0.475,
+      1.01
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/debris.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "shatteredWindow",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "wall",
+    "keywords": [
+      "basag",
+      "bintana",
+      "salamin",
+      "broken",
+      "glass"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.311,
+      1.042,
+      0.101
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/shatteredWindow.webp",
+    "nameTerms": "bintana",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "damagedPipe",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "floor",
+    "keywords": [
+      "sirang",
+      "tubo",
+      "tagas",
+      "leak"
+    ],
+    "anchors": [
+      "leak",
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.889,
+      0.817,
+      0.349
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/damagedPipe.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "rubble",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "floor",
+    "keywords": [
+      "guho",
+      "bato",
+      "gumuho",
+      "semento",
+      "ruins"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      2.142,
+      0.603,
+      2.027
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/rubble.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "crackedWall",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "wall",
+    "keywords": [
+      "bitak",
+      "pader",
+      "sira",
+      "damaged"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.79,
+      1.489,
+      0.167
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/crackedWall.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "fallenBeam",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "floor",
+    "keywords": [
+      "poste",
+      "biga",
+      "bagsak",
+      "kahoy",
+      "timber"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      2.287,
+      0.389,
+      0.309
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/fallenBeam.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "bentSign",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "floor",
+    "keywords": [
+      "karatula",
+      "baluktot",
+      "sirang",
+      "sign"
+    ],
+    "anchors": [
+      "grip",
+      "base"
+    ],
+    "actions": [],
+    "sizeM": [
+      0.832,
+      2.197,
+      0.343
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/bentSign.webp",
+    "capability": "measured anchors"
+  },
+  {
+    "category": "props",
+    "id": "brokenDoor",
+    "source": "production/object-outdoors.mjs",
+    "group": "Disaster",
+    "placement": "wall",
+    "keywords": [
+      "wasak",
+      "pinto",
+      "sirang",
+      "pintuan"
+    ],
+    "anchors": [
+      "grip",
+      "base",
+      "attachment"
+    ],
+    "actions": [],
+    "sizeM": [
+      1.046,
+      1.931,
+      0.197
+    ],
+    "collider": "obb",
+    "previewKind": "object",
+    "preview": "Previews/objects/brokenDoor.webp",
+    "nameTerms": "pinto pintuan",
+    "capability": "measured anchors"
+  }
+]
