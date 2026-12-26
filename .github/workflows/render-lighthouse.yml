@@ -1,0 +1,96 @@
+name: Render Lighthouse Trap Preview (20 chunks)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [render/lighthouse-trap-preview]
+    paths:
+      - '.github/workflows/render-lighthouse.yml'
+      - 'render/render-chunk.mjs'
+      - 'Animation-Studio-V2/Episode-LighthouseTrap/diagnostic.html'
+      - 'Animation-Studio-V2/Episode-LighthouseTrap/voice.mp3'
+
+permissions:
+  contents: read
+
+jobs:
+  chunk:
+    name: chunk-${{ matrix.chunk }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install ffmpeg and locate Chrome
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          CHROME_BIN="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium-browser || command -v chromium || true)"
+          if [ -z "$CHROME_BIN" ]; then
+            npx -y @puppeteer/browsers install chrome@stable --path "$HOME/.cache/puppeteer"
+            CHROME_BIN="$(find "$HOME/.cache/puppeteer" -type f -name chrome | head -1)"
+          fi
+          echo "CHROME_BIN=$CHROME_BIN" >> "$GITHUB_ENV"
+          "$CHROME_BIN" --version
+          ffmpeg -version | head -1
+      - name: Render chunk frames (540x960, 30fps)
+        env:
+          DURATION: '65.15'
+          FPS: '30'
+          CHUNKS: '20'
+        run: node render/render-chunk.mjs ${{ matrix.chunk }} frames
+      - name: Encode chunk MP4
+        run: |
+          ls frames | wc -l
+          ffmpeg -y -framerate 30 -i frames/%04d.png \
+            -vf "scale=540:960:flags=lanczos,format=yuv420p" \
+            -c:v libx264 -preset medium -crf 20 -r 30 \
+            chunk-${{ matrix.chunk }}.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 chunk-${{ matrix.chunk }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: chunk-${{ matrix.chunk }}.mp4
+          if-no-files-found: error
+          retention-days: 7
+
+  merge:
+    name: merge-final
+    needs: chunk
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+          merge-multiple: true
+      - name: Concat 20 chunks and mux voice
+        run: |
+          ls -la chunks
+          : > concat.txt
+          for i in $(seq 0 19); do echo "file 'chunks/chunk-$i.mp4'" >> concat.txt; done
+          cat concat.txt
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c copy video-only.mp4
+          ffmpeg -y -i video-only.mp4 \
+            -i Animation-Studio-V2/Episode-LighthouseTrap/voice.mp3 \
+            -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 160k \
+            -movflags +faststart LighthouseTrap-Preview.mp4
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=codec_name,width,height,r_frame_rate \
+            -of default=noprint_wrappers=1 LighthouseTrap-Preview.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LighthouseTrap-Preview
+          path: LighthouseTrap-Preview.mp4
+          if-no-files-found: error
+          retention-days: 7
