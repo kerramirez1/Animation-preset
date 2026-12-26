@@ -3,7 +3,7 @@
 //
 // Usage:
 //   node proof.mjs <diagnosticHtmlPath> <outDir> <t1,t2,...>
-//   node proof.mjs .../Episode-LighthouseTrap/diagnostic.html ./out 1,9,23.2,36,45.8,62
+//   node proof.mjs .../Episode-LighthouseTrap/index.html ./out 1,9,23.2,36,45.8,62
 //   node proof.mjs .../diagnostic.html ./out        (default beat times below)
 //
 // No puppeteer/playwright: spawns Chrome headless and speaks CDP over the
@@ -198,7 +198,7 @@ async function main() {
   const TOTAL = Math.ceil(DURATION * FPS), PER = Math.ceil(TOTAL / CHUNKS);
   const START = CHUNK * PER, END = Math.min(TOTAL, START + PER);
   const indexHtml = path.resolve(path.dirname(fileURLToPath(import.meta.url)),
-    '../Animation-Studio-V2/Episode-LighthouseTrap/diagnostic.html');
+    '../Animation-Studio-V2/Episode-LighthouseTrap/index.html');
   console.error(`[render] chunk ${CHUNK}/${CHUNKS} frames ${START}..${END-1} (${END-START})`);
   const outDir = path.resolve(outArg);
   if (!existsSync(indexHtml)) throw new Error(`diagnostic html not found: ${indexHtml}`);

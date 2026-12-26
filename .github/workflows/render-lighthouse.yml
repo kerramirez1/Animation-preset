@@ -1,4 +1,4 @@
-name: Render Lighthouse Trap Final (20 chunks)
+name: Render Lighthouse Trap Upload (20 chunks)
 
 on:
   workflow_dispatch:
@@ -7,7 +7,7 @@ on:
     paths:
       - '.github/workflows/render-lighthouse.yml'
       - 'render/render-chunk.mjs'
-      - 'Animation-Studio-V2/Episode-LighthouseTrap/diagnostic.html'
+      - 'Animation-Studio-V2/Episode-LighthouseTrap/index.html'
       - 'Animation-Studio-V2/Episode-LighthouseTrap/voice.mp3'
 
 permissions:
@@ -39,18 +39,18 @@ jobs:
           echo "CHROME_BIN=$CHROME_BIN" >> "$GITHUB_ENV"
           "$CHROME_BIN" --version
           ffmpeg -version | head -1
-      - name: Render chunk frames (540x960, 30fps)
+      - name: Render chunk frames (540x960, 60fps)
         env:
-          DURATION: '65.15'
-          FPS: '30'
+          DURATION: '64.5'
+          FPS: '60'
           CHUNKS: '20'
         run: node render/render-chunk.mjs ${{ matrix.chunk }} frames
       - name: Encode chunk MP4
         run: |
           ls frames | wc -l
-          ffmpeg -y -framerate 30 -i frames/%04d.png \
+          ffmpeg -y -framerate 60 -i frames/%04d.png \
             -vf "scale=540:960:flags=lanczos,format=yuv420p" \
-            -c:v libx264 -preset medium -crf 20 -r 30 \
+            -c:v libx264 -preset medium -crf 20 -r 60 \
             chunk-${{ matrix.chunk }}.mp4
           ffprobe -v error -show_entries format=duration -of csv=p=0 chunk-${{ matrix.chunk }}.mp4
       - uses: actions/upload-artifact@v4
@@ -84,13 +84,13 @@ jobs:
           ffmpeg -y -i video-only.mp4 \
             -i Animation-Studio-V2/Episode-LighthouseTrap/voice.mp3 \
             -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 160k \
-            -movflags +faststart LighthouseTrap-Final.mp4
+            -movflags +faststart LighthouseTrap-Upload-Final.mp4
           ffprobe -v error -show_entries format=duration,size \
             -show_entries stream=codec_name,width,height,r_frame_rate \
-            -of default=noprint_wrappers=1 LighthouseTrap-Final.mp4
+            -of default=noprint_wrappers=1 LighthouseTrap-Upload-Final.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: LighthouseTrap-Final
-          path: LighthouseTrap-Final.mp4
+          name: LighthouseTrap-Upload-Final
+          path: LighthouseTrap-Upload-Final.mp4
           if-no-files-found: error
           retention-days: 7
