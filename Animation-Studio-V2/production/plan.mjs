@@ -1,3 +1,4 @@
+import {validateActionMap} from './action-map.mjs';
 import { connected, validatePath } from './connected-camera.mjs';
 import { reelProfiles } from '../Camera-Presets/Camera-Kit.mjs';
 import { planConnections } from '../world/connection-plan.mjs';
@@ -49,7 +50,7 @@ function choices(o, map, path) {
 }
 const objectKeys = 'id at scale yaw state traveler physical place';
 function physical(body, path) {
-  record(body, 'kind shape size center base mass friction restitution gravity buoyancy layer mask clearance support anchors interactions surfaces velocity breakSpeed parts tolerance', path);
+  record(body, 'kind shape size center base mass friction restitution gravity buoyancy layer mask clearance support anchors interactions surfaces velocity breakSpeed parts tolerance surfaceRole', path);
   if ('kind' in body) check(['static','kinematic','dynamic','carried','attached','decorative','liquid',
     'breakable','trigger','effect'].includes(body.kind),path+'.kind');
   const shape = (part, p) => {
@@ -245,7 +246,7 @@ export function resolveScene(input, assets={}) {
   const phasesFor=type=>local.props.get(type)?.phases??phases[type];
   record(
     input,
-    'version cameraPolicy stability polish title world dressing blueprint weather lighting duration fps seed characters props sequence audio locations connections quality continuousCamera preserveCharacters terrainBlending reactions stories crowds captions overlays exceptions',
+    'version cameraPolicy stability polish actionMap title world dressing blueprint weather lighting duration fps seed characters props sequence audio locations connections quality continuousCamera preserveCharacters terrainBlending reactions stories crowds captions overlays exceptions',
     'scene',
   );
   const doc = {
@@ -351,6 +352,8 @@ export function resolveScene(input, assets={}) {
       }
       vec(o.at, p + '.at');
       if ('physical' in o) physical(o.physical,p+'.physical');
+      if (o.physical?.surfaceRole !== undefined)
+        check((human ? ['wade'] : ['watercraft','coast']).includes(o.physical.surfaceRole),p+'.physical.surfaceRole');
       if (human && o.physical?.kind)
         check(['kinematic','attached','carried'].includes(o.physical.kind),p+'.physical.kind');
       scalar(o.scale, 0.02, 12, p + '.scale');
@@ -369,6 +372,7 @@ export function resolveScene(input, assets={}) {
         cast.add(o.id);
       } else {
         o.type ??= o.id;
+        if (o.physical?.surfaceRole) check(local.props.has(o.type),p+'.physical.surfaceRole requires a local coast or hull');
         check(
           local.props.has(o.type) || [R.props, R.vehicles, R.animals].some((a) => a.includes(o.type)),
           p + '.type',
@@ -807,6 +811,7 @@ export function resolveScene(input, assets={}) {
       96,
     'effect budget',
   );
+  validateActionMap(doc.actionMap,doc.duration);
   return {doc:structuredClone(doc),local};
 }
 export function track(rows, key, end, initial) {

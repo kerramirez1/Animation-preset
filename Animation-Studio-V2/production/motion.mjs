@@ -23,7 +23,9 @@ export function gaitPose(row, t, options, world) {
   if (path.total < 0.01) return;
   const running = ['run', 'sprint'].includes(action.id);
   const scale = actor.profile.height * desc.scale;
-  const count = Math.max(2, Math.ceil(path.total / (scale * (running ? 0.42 : 0.29))) + 1);
+  const load = Math.min(1, (row.held?.object.desc.physical?.mass ?? 0) / 10);
+  const stride = (running ? 0.42 : 0.29) * (1 - .2 * load);
+  const count = Math.max(2, Math.ceil(path.total / (scale * stride)) + 1);
   const phase = clamp(path.x / path.total) * count;
   const i = Math.min(count - 1, Math.floor(phase)),
     u = phase - i;

@@ -1,7 +1,9 @@
+import { contactPoint } from './acting-v3.mjs';
 import { Box3, Vector3 } from 'three';
 import { position, volumes } from './spatial.mjs';
 import { capsule } from './colliders.mjs';
 import { phoneFrame } from './story-camera.mjs';
+import { surfaceAudit } from './surface-audit.mjs';
 
 // A sibling canvas is never sampled by the renderer, encoder or masks.
 export function drawPhysics(canvas, session, frame, report, view) {
@@ -80,17 +82,18 @@ export function drawPhysics(canvas, session, frame, report, view) {
   const region = new Box3();
   for (const [id, row] of session.items) {
     if (!row.root.visible) continue;
-    const color = tint(id);
+    const status = tint(id);
+    const color = status === '#53ff9f' && (row.owner || row.support) ? '#ce96ff' : status;
     for (const body of volumes(row)) {
       wire(body, color);
       region.union(body.box);
     }
     dot(row.root.localToWorld(row.physical.center.clone()), color, 4);
-    for (const node of new Set(row.asset?.anchors.values())) dot(position(node), '#50aaff');
+    for (const node of new Set(row.asset?.anchors.values())) dot(position(node), color);
     if (row.actor)
       for (const limb of [row.actor.left, row.actor.right]) {
-        dot(position(limb.hand), '#50aaff');
-        dot(position(limb.foot), '#50aaff');
+        dot(position(limb.hand), color);
+        dot(position(limb.foot), color);
       }
     const leg = row.sample.leg;
     if (leg) {
@@ -105,6 +108,16 @@ export function drawPhysics(canvas, session, frame, report, view) {
       }
     }
   }
+  surfaceAudit(session, frame, () => {}, ({point, hit, water, valid, attachment}) => {
+    if (water != null) {
+      const wave = point.clone().setY(water);
+      line(point, wave, '#50aaff');
+      dot(wave, '#50aaff', 4);
+    }
+    const color = !valid ? '#ff4141' : attachment ? '#ce96ff' : '#53ff9f';
+    line(point, hit ?? point.clone().addScaledVector(new Vector3(0,-1,0), .22), color);
+    dot(point, color, 5);
+  });
   session.environment.refresh();
   if (!region.isEmpty())
     for (const surface of session.environment.query(region.expandByScalar(0.4)))
@@ -115,6 +128,22 @@ export function drawPhysics(canvas, session, frame, report, view) {
     camera.near * 1.02,
   );
   wire(capsule(near, near, camera.near * 0.08), tint('camera'));
+  for(const b of session.doc.actionMap?.actions??[]){
+    if(time<b.startTime||time>=b.endTime)continue;
+    const actor=session.items.get(b.actorId),target=session.items.get(b.targetId);
+    if(!actor)continue;
+    const label=position(actor.actor?.head??actor.root);
+    const [x,y,z]=project(label);
+    if(Math.abs(z)<=1){
+      ctx.fillStyle='#50aaff';
+      ctx.font='bold '+Math.max(12,width*.03)+'px sans-serif';
+      ctx.fillText(b.actionId,Math.max(0,x-30),y-15);
+    }
+    if(target&&actor.actor){
+      const goal=contactPoint(target,b.targetAnchor);
+      if(goal){line(position((b.hand==='L'?actor.actor.left:actor.actor.right).hand),goal,'#ce96ff');dot(goal,'#ce96ff',5)}
+    }
+  }
   if (frame.stability) drawPlan(ctx, frame, width, height);
 }
 

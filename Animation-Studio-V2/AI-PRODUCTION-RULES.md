@@ -1,5 +1,9 @@
 # Code-driven episodes
 
+Use [Action Director V3](AI/ACTION-DIRECTOR.md). Preserve the approved action IDs, check every critical event after direction, and inspect the silent diagnostic on mobile before saving action-review.json for delivery.
+
+Follow [Physics Validation V2](AI/PHYSICS-V2.md). Plan real supports for every beat, then validate final transforms across every frame. Never ship an incomplete or critical report.
+
 Use the [local asset workflow](AI/CUSTOM-ASSETS.md) and [rendered style guide](AI/STYLE-GUIDE.md) for missing geometry. Keep trusted builders in a flat custom-assets.mjs and export assets from main.mjs. Pass the same definitions to validation, preview, inspection and export. Require approval before promotion.
 
 Keep [Cutout Depth](AI/CUTOUT-DEPTH.md) in Episode-Flow. Use timeline cues for eye, head and body intent. Let the final camera determine the edge. Inspect the rendered jaw, accessories and contacts at phone size.
@@ -10,7 +14,7 @@ Keep [Story Polish v1](AI/STORY-POLISH.md) in every new copy of Episode-Flow. Pl
 
 ## Default workflow for AI-directed storytelling
 
-Start at [AI/START-HERE.md](AI/START-HERE.md). Follow the [six phases of v32](AI/WORKFLOW.md). Complete the source audit before requesting voice-over and script. Use the [user camera plan](AI/CAMERA-PLAN.md) before final set selection in Phase 3. No reference video is required. Never request or source one.
+Start at [AI/START-HERE.md](AI/START-HERE.md). Follow the [six phases of v33](AI/WORKFLOW.md). Complete the source audit before requesting voice-over and script. Use the [user camera plan](AI/CAMERA-PLAN.md) before final set selection in Phase 3. No reference video is required. Never request or source one.
 
 Follow the [required physical adaptation and validation steps](PHYSICS.md) for every beat. Measure clearances, contacts and the swept path in the destination before submitting the blueprint for approval. Never reuse unchecked XYZ marks. Run `npm run check:physics -- Episode-Name` after editing the local modules. Inspect `physics.issues`, `physics.repairs`, animation notes and camera results. A build can fail after custom direction, including at an exact blueprint time between output frames. Run the rendered Look Check in the final format before delivery.
 

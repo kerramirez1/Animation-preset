@@ -23,6 +23,7 @@ const fleet = {
 const bikes = ['motorcycle', 'bicycle', 'tricycle', 'pedicab'],
   boats = ['fishingBoat', 'yacht', 'sailingShip', 'banca'],
   air = ['airplane', 'helicopter', 'hotAirBalloon'];
+export const watercraft = Object.freeze(boats);
 export const vehicleIds = [...Object.keys(fleet), ...bikes, ...boats, ...air];
 export function vehicle(lib, id, model) {
   const { b, part, anchor, finish, root } = rig(lib, id);

@@ -8,6 +8,6 @@ export const environment = {
       type: 'tideStation',
       place: { relation: 'attached', target: 'boat', anchor: 'deckCenter', offset: [0, 0, 2.4] },
     },
-    { id: 'shore', type: 'tidalSpit', physical: { base: [0, 0, 0] }, at: [-1, 0, -9] },
+    { id: 'shore', type: 'tidalSpit', physical: { surfaceRole: 'coast', base: [0, 0, 0] }, at: [-1, 0, -9] },
   ],
 };

@@ -1,4 +1,8 @@
-# Universal Story Workflow v32
+# Universal Story Workflow v33
+
+Sundin ang [Action Director V3](ACTION-DIRECTOR.md) sa anim na yugto. Sa Phase 1 tukuyin ang mga recipe. Sa Phase 2 itala ang bawat kilos at parirala. Sa Phase 3 sukatin ang abot at ruta. Sa Phase 4 ipaapruba ang listahan ng mga action ID, timing at nakikitang resulta. Sa Phase 5 isulat ang action map at choreography. Sa Phase 6 siyasatin ang actions.rows at warnings, panoorin ang silent stages at maikling reels sa telepono, at i-save ang action-review.json sa tabi ng main.mjs bago ang final build.
+
+Sa Phases 1–4, isama sa bawat beat ang [mapa ng suporta at ruta](PHYSICS-V2.md). Sa Phases 5–6, patunayan ang contact pagkatapos ng `direct` sa lahat ng frames. Harangin ang delivery kung incomplete o CRITICAL ang Physics Validation V2.
 
 **Ang user ang magbibigay ng [camera plan](CAMERA-PLAN.md). Hindi kailangan ng reference video.** Huwag humingi, maghanap o gumamit ng lumang clip. Puwede ang sariling format. Sa Phase 1–4 sa chat lang ang pagsusuri at blueprint. Sa Phase 5 lang simulan ang episode pagkatapos ng approval.
 

@@ -118,7 +118,7 @@ export function artifacts(entries) {
     }
   }
   const index = {
-    workflow: 32,
+    workflow: 33,
     entry: 'AI/START-HERE.md',
     cameraDirection: {
       source: 'user',
@@ -128,6 +128,8 @@ export function artifacts(entries) {
     authoring: {
       template: 'Episode-Flow/main.mjs',
       workflow: 'AI/WORKFLOW.md',
+      acting: 'AI/ACTION-DIRECTOR.md',
+      physics: 'AI/PHYSICS-V2.md',
       cameraPlan: 'AI/CAMERA-PLAN.md',
       cameraPlanTemplate: 'AI/CAMERA-PLAN-TEMPLATE.md',
       polish: 'AI/STORY-POLISH.md',
@@ -164,6 +166,8 @@ export function guideIssues(load = read) {
   const guides = [
     'AI/START-HERE.md',
     'AI/WORKFLOW.md',
+    'AI/ACTION-DIRECTOR.md',
+    'AI/PHYSICS-V2.md',
     'AI/CAMERA-PLAN.md',
     'AI/CAMERA-PLAN-TEMPLATE.md',
     'AI/FILE-MAP.md',

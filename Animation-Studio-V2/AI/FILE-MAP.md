@@ -1,6 +1,8 @@
 # File map
 
-- [Workflow v32](WORKFLOW.md) starts at [Start Here](START-HERE.md). Use the [user camera plan](CAMERA-PLAN.md) for shot decisions and compliance. The [brief template](CAMERA-PLAN-TEMPLATE.md) is optional.
+[Action Director V3](ACTION-DIRECTOR.md) · [Approved beats](../Episode-Flow/action-map.mjs) · [Recipes](../production/action-recipes.mjs) · [Evidence checks](../production/action-check.mjs)
+
+- [Workflow v33](WORKFLOW.md) starts at [Start Here](START-HERE.md). Use the [user camera plan](CAMERA-PLAN.md) for shot decisions and compliance. The [brief template](CAMERA-PLAN-TEMPLATE.md) is optional.
 
 - [Cutout Depth](CUTOUT-DEPTH.md) connects [paper and ink](../src/cutout.mjs), [head pose](../src/portrait.mjs), [final lens](../src/index.mjs), [inspection](../production/cutout-check.mjs), [diagnostics](cutout-review.mjs) and [rendered story review](cutout-story.mjs).
 
@@ -23,7 +25,7 @@ Buksan muna ang angkop na category sa [index](PRESET-INDEX.json). Hanapin ang en
 | Camera | [Cameras](../Catalog/cameras.json) | [Keys](../Camera-Presets/Camera-Kit.mjs), [portrait guard](../production/story-camera.mjs) |
 | Ilaw | [Lighting](../Catalog/lighting.json) | [Kulay](../world/story-light.mjs), [Look Check](../production/look-check.mjs) |
 | Ruta | [Connectors](../Catalog/connectors.json) | [Planning](../world/connection-plan.mjs), [navigation](../production/navigation.mjs) |
-| Physics | [Behaviors](../Catalog/physics.json) | [Physics Check](../production/physics-check.mjs), [validation](../production/validation.mjs) |
+| Physics | [Behaviors](../Catalog/physics.json) | [Physics Validation V2](PHYSICS-V2.md), [surface audit](../production/surface-audit.mjs), [Physics Check](../production/physics-check.mjs), [validation](../production/validation.mjs) |
 
 ## Apat na module ng episode
 

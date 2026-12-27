@@ -6,7 +6,7 @@
   "exports": "./src/index.mjs",
   "scripts": {
     "audit:aerial": "node AI/audit-aerial.mjs",
-    "test": "node --test connected-camera.test.mjs custom-assets.test.mjs aerial.test.mjs test.mjs director/test.mjs Camera-Presets/camera-test.mjs world/test.mjs production/test.mjs physics.test.mjs AI/catalog.test.mjs object-pack.test.mjs camera-stability.test.mjs story-polish.test.mjs hybrid.test.mjs cutout.test.mjs",
+    "test": "node --test action-v3.test.mjs connected-camera.test.mjs custom-assets.test.mjs aerial.test.mjs test.mjs director/test.mjs Camera-Presets/camera-test.mjs world/test.mjs production/test.mjs physics.test.mjs physics-v2.test.mjs AI/catalog.test.mjs object-pack.test.mjs camera-stability.test.mjs story-polish.test.mjs hybrid.test.mjs cutout.test.mjs",
     "preview:cutout": "node AI/render-characters.mjs --review",
     "bench:cutout": "node AI/render-characters.mjs --benchmark",
     "review:cutout": "node AI/render-characters.mjs --lighting && node AI/render-characters.mjs --story",

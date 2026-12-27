@@ -1,5 +1,7 @@
 # Physics and preset adaptation
 
+Start with [Physics Validation V2](AI/PHYSICS-V2.md) for the per-beat support map, water roles, diagnostic overlay and delivery checks. Ground callbacks alone cannot certify contact.
+
 For a [local prop or room](AI/CUSTOM-ASSETS.md), register the recipe before validation. Measure sockets in the destination. Sample the entire sweep, including intermediate orientations and the receiving hand before release. Keep the supported object still until contact. Check the same instance after every cut and seek. Report any unverified view separately.
 
 ## Required workflow for new stories

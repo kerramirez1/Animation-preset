@@ -48,7 +48,7 @@ export function audioMixer() {
     }
     await ctx.resume();
   }
-  async function load(files) {
+  async function load(files,hashes={}) {
     if (files.length > 32 || files.reduce((a, f) => a + f.size, 0) > 64 * 1024 * 1024)
       throw RangeError('Choose up to 32 files totalling 64 MB');
     await ready();
@@ -58,7 +58,13 @@ export function audioMixer() {
       const id = file.name.replace(/\.[^.]+$/, '');
       if (decoded.has(id) || !/^[a-zA-Z][\w-]{0,63}$/.test(id))
         throw RangeError('Use unique cue filenames such as line1.wav');
-      const data = await ctx.decodeAudioData(await file.arrayBuffer());
+      const bytes=await file.arrayBuffer();
+      if(Object.hasOwn(hashes,id)){
+        const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+        const hex=[...digest].map(v=>v.toString(16).padStart(2,'0')).join('');
+        if(hex!==hashes[id])throw Error('Audio changed for '+id+'. Rebuild and repeat the action review.');
+      }
+      const data = await ctx.decodeAudioData(bytes);
       samples += data.length * data.numberOfChannels;
       if (samples > 32e6) throw RangeError('Use shorter audio clips');
       decoded.set(id, data);

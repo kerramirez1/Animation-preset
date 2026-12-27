@@ -1,3 +1,4 @@
+import {actionCheck,requireActions} from './action-check.mjs';
 import { connected } from './connected-camera.mjs';
 import { aerialProfiles } from '../Camera-Presets/Camera-Kit.mjs';
 import * as T from 'three';
@@ -144,6 +145,7 @@ export function requireDelivery(result) {
     throw Error('Camera preflight failed\n'+failures.slice(0,12).map(n=>
       'Frame '+n.firstFrame+' ('+(n.firstFrame/result.fps).toFixed(3)+'s) '+n.message).join('\n'));
   requirePhysics(result.physics);
+  requireActions(result.actions);
   if (result.route?.issues.length)
     throw Error('Connected route failed — '+result.route.issues[0].message);
   return result.camera;
@@ -151,6 +153,7 @@ export function requireDelivery(result) {
 
 export function animationCheck(p) {
   const physics = physicsCheck(p);
+  const actions = actionCheck(p);
   const stability=p.doc.stability?stabilityCheck(p):undefined;
   const polish=p.doc.polish?polishCheck(p):undefined;
   const notes = new Map();
@@ -182,6 +185,7 @@ export function animationCheck(p) {
       priorIndex = i;
       frames++;
       const layout = captionLayout(p, frame);
+      actions.read(frame,i,layout);
       stability?.read(frame,i,layout);
       polish?.read(frame,i,layout);
       if (layout?.conflicts.length) report('Caption overlaps ' + layout.conflicts.join(', '), i);
@@ -313,7 +317,7 @@ export function animationCheck(p) {
         duration: p.doc.duration, fps: p.doc.fps, totalFrames: p.count, sampledFrames: frames,
         ...(!stability&&p.doc.sequence.some(s=>connected(s.camera))?{unplannedConnected:true}:{}),
         ...(!stability&&p.doc.sequence.some(s=>Object.hasOwn(aerialProfiles,s.camera))?{unplannedFlight:true}:{}),
-        camera: metrics, notes: [...notes.values()], physics: physics.summary(),
+        camera: metrics, notes: [...notes.values()], physics: physics.summary(), actions: actions.summary(),
         ...(stability?{stability:stability.result(metrics,frames===p.count)}:{}),
         ...(polish?{polish:polish.summary()}:{}),
       };

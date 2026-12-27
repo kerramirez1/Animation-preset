@@ -1,9 +1,11 @@
+import { actionMap } from './action-map.mjs';
 import { environment } from './environment.mjs';
 import { characters, actions, ringBell } from './choreography.mjs';
 import { shots, film } from './camera.mjs';
 
 export const episode = {
   version: 1,
+  actionMap,
   cameraPolicy: 'story',
   stability: { version: 1, strict: true },
   polish: { version: 1, wind: .22, characters: 'hybrid', cutout: { version: 1 } },

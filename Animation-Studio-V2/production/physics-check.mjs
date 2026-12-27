@@ -1,5 +1,6 @@
 import { spatialAudit } from './validation.mjs';
 import { handContact } from './contacts.mjs';
+import { surfaceAudit } from './surface-audit.mjs';
 
 export function physicsCheck(session) {
   const { doc, items } = session;
@@ -7,6 +8,9 @@ export function physicsCheck(session) {
   const spatial = spatialAudit(session);
   const repairs = new Map();
   const coverage = new Set();
+  const supports = new Map();
+  let previous = new Map(),
+    previousIndex = -2;
   let frames = 0;
   function read(frame, index, extra = false) {
     if (
@@ -20,7 +24,17 @@ export function physicsCheck(session) {
       frames++;
     }
     const time = frame.time;
-    function issue(type, id, other, distance, expected, actual, repair, severity = 'CRITICAL') {
+    function issue(
+      type,
+      id,
+      other,
+      distance,
+      expected,
+      actual,
+      repair,
+      severity = 'CRITICAL',
+      evidence,
+    ) {
       const key = JSON.stringify([type, id, other, severity]);
       const entry = issues.get(key) ?? {
         type,
@@ -35,7 +49,10 @@ export function physicsCheck(session) {
         objectId: items.get(id)?.asset ? id : items.get(other)?.asset ? other : undefined,
         suggestedRepair: repair,
         automaticRepair: 'Author revision required',
+        ...evidence,
       };
+      if (time < entry.timestamp)
+        Object.assign(entry, { actual, expected, suggestedRepair: repair }, evidence);
       if (Number.isFinite(distance)) {
         entry.distance = Math.max(entry.distance ?? 0, Math.abs(distance));
         if (type === 'penetration') entry.penetrationDepth = entry.distance;
@@ -63,11 +80,71 @@ export function physicsCheck(session) {
       entry.lastFrame = index;
       repairs.set(key, entry);
     }
-    for(const face of session.world.set?.shell??[]){
-      if(!face.visible||!face.parent||!face.children.some(c=>c.visible&&c.isMesh&&c.material.visible))
-        issue('room shell',doc.world,face.name,null,'Closed visible shell','Missing '+face.name,'Restore the '+face.name+' or build an opening.');
+    for (const face of session.world.set?.shell ?? []) {
+      if (
+        !face.visible ||
+        !face.parent ||
+        !face.children.some((c) => c.visible && c.isMesh && c.material.visible)
+      )
+        issue(
+          'room shell',
+          doc.world,
+          face.name,
+          null,
+          'Closed visible shell',
+          'Missing ' + face.name,
+          'Restore the ' + face.name + ' or build an opening.',
+        );
     }
     spatial(frame, index, issue, extra);
+    const standing = new Map();
+    surfaceAudit(session, frame, issue, ({ id, point, water, hit, carrier, valid }) => {
+      const record = supports.get(id) ?? { id, probes: 0, unsupported: 0, wet: 0, maxGap: 0 };
+      supports.set(id, record);
+      record.probes++;
+      if (!valid) record.unsupported++;
+      if (water != null && water > point.y) record.wet++;
+      if (hit) record.maxGap = Math.max(record.maxGap, Math.abs(hit.y - point.y));
+      const row = items.get(id);
+      if (
+        extra ||
+        !valid ||
+        !row.actor ||
+        standing.has(id) ||
+        !['idle', 'talk', 'listen'].includes(row.sample.action.value) ||
+        (row.sample.leg && time <= row.sample.leg.end)
+      )
+        return;
+      // Track in carrier space. A broad moving deck can stay under the feet
+      // while the actor silently slides across it. Reset on seeks or a new mesh.
+      const old = previousIndex + 1 === index && previous.get(id);
+      const current = row.root.getWorldPosition(point.clone());
+      const mark =
+        old?.carrier === carrier
+          ? old
+          : {
+              carrier,
+              local: carrier.worldToLocal(current.clone()),
+              transform: carrier.matrixWorld.clone(),
+            };
+      standing.set(id, mark);
+      if (mark.transform.equals(carrier.matrixWorld)) return;
+      const slip = current.distanceTo(carrier.localToWorld(mark.local.clone()));
+      if (slip > 0.12)
+        issue(
+          'moving support drift',
+          id,
+          carrier.name || 'deck',
+          slip,
+          'Follow the moving surface',
+          'Stationary actor separated from deck mark',
+          'Use a local anchor on the moving deck.',
+        );
+    });
+    if (!extra) {
+      previous = standing;
+      previousIndex = index;
+    }
     for (const message of frame.warnings) {
       if (message.includes(' cannot reach '))
         issue(
@@ -143,6 +220,8 @@ export function physicsCheck(session) {
     summary() {
       const list = [...issues.values()];
       return {
+        version: 2,
+        supports: [...supports.values()],
         episode: doc.title,
         world: doc.world,
         duration: doc.duration,
@@ -162,6 +241,8 @@ export function physicsCheck(session) {
 }
 
 export function requirePhysics(report) {
+  if (report.version !== 2) throw Error('Run Physics Validation V2 before delivery.');
+  if (!report.complete) throw Error('Full-frame Physics Check required for delivery.');
   const errors = report.issues.filter((e) => e.severity === 'CRITICAL');
   if (errors.length)
     throw Object.assign(

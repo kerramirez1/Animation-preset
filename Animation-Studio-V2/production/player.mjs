@@ -1,3 +1,4 @@
+import {actionReview} from './action-review.mjs';
 import { registry } from './registry.mjs';
 import { planConnections } from '../world/connection-plan.mjs';
 import { createPlayer, record, playbackMeter } from './render.mjs';
@@ -34,8 +35,51 @@ let player,
 let meter;
 let checking, report = [];
 let physicsReport;
+const actions=actionReview({
+  diagnostic:!!document.querySelector('#diagnostic'),
+  available:()=>!audio.missing(production.doc).length,
+  jump:(t,silent,done)=>task(()=>{
+    setSilent(silent);
+    show(t);
+    done?.();
+  }),
+  save:data=>download(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),'action-review.json')
+});
+function setSilent(value){
+  $('silentReview').checked=value;
+  player.silentReview(value);
+  if(value)togglePhysics(false);
+  audio.stop();
+}
+function togglePhysics(enabled) {
+  $('showPhysics').checked = enabled;
+  $('physicsLegend').hidden = $('proxies').hidden = !enabled;
+}
+function showFindings(result) {
+  const list = $('physicsFindings');
+  list.replaceChildren();
+  for (const issue of result.issues) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.dataset.critical = String(issue.severity === 'CRITICAL');
+    button.textContent = [
+      issue.severity, 'F' + issue.firstFrame, issue.timestamp.toFixed(3) + ' s',
+      issue.id, issue.type, issue.surface, issue.actual, issue.suggestedRepair,
+    ].filter(Boolean).join(' · ');
+    button.onclick = () => task(() => {
+      togglePhysics(true);
+      show(issue.timestamp);
+      status('Physics V2 · F' + issue.firstFrame + ' · ' + issue.id + ' · ' + issue.actual, issue.severity === 'CRITICAL');
+      $('view').scrollIntoView({block: 'nearest'});
+    });
+    list.append(button);
+  }
+}
 function resetReview() {
+  actions.reset();
   physicsReport=undefined;
+  $('physicsFindings').replaceChildren();
+  $('physicsStatus').removeAttribute('title');
   $('physicsStatus').textContent='Run look check to inspect physics across the full timeline.';
   report = [];
   $('filmstrip').replaceChildren();
@@ -43,6 +87,7 @@ function resetReview() {
   $('checkSummary').textContent = 'Review 20 samples plus blueprint frames before portrait export.';
 }
 function reviewFrames(rows) {
+  actions.finish(rows);
   report = rows;
   const count = (status) => rows.filter((row) => row.status === status).length;
   $('checkSummary').textContent = count('PASS') + ' passed · ' + count('WARNING') +
@@ -83,6 +128,7 @@ function reviewFrames(rows) {
 function checkLook() {
   if (checking) return checking.abort();
   task(async () => {
+    setSilent(false);
     const restore = time;
     resetReview();
     const controller = new AbortController();
@@ -93,9 +139,11 @@ function checkLook() {
     bar.hidden = false;
     try {
       const rows = await player.lookCheck({
+        actions(result){actions.draw(result,production)},
         physics(result) {
           physicsReport=result;
-          $('physicsStatus').textContent='Physics '+result.status+' · '+result.frames+' frames · '+
+          showFindings(result);
+          $('physicsStatus').textContent='Physics V2 '+result.status+' · '+result.frames+' frames · '+
             result.issues.length+' findings · '+result.repairs.length+' repairs';
         },
         stability(result) {
@@ -133,10 +181,14 @@ function confirmOutput() {
     status('Diagnostic preview only. Build a verified episode for delivery.',true);
     return false;
   }
-  if (!physicsReport?.complete || physicsReport.status==='CRITICAL' || !report.length) {
+  if (physicsReport?.version !== 2 || !physicsReport.complete || physicsReport.status==='CRITICAL' || !report.length) {
     status('Run and pass Physics and Look Check before export.',true);
     if (!physicsReport) checkLook();
     return false;
+  }
+  if(actions.silent()){status('Exit silent review before export.',true);return false}
+  if(production.doc.actionMap&&!actions.confirmed()){
+    status('Review each silent stage and activity flag at 9:16 and load required audio before export.',true);return false;
   }
   const decision = outputReview(production.doc,$('view').width/$('view').height,report);
   if (!decision.ready) {
@@ -169,7 +221,7 @@ function show(t) {
   time = Math.min(production.doc.duration, Math.max(0, t));
   const frame = player.seek(time, audio.speech(production.doc, time));
   if ($('showPhysics').checked) drawPhysics($('proxies'),production,frame,physicsReport,$('view'));
-  if (playing) audio.update(production, time, frame.camera);
+  if (playing && !actions.silent()) audio.update(production, time, frame.camera);
   $('seek').value = time;
   $('readout').textContent = time.toFixed(2) + ' / ' + production.doc.duration.toFixed(2) + ' s';
   $('counter').textContent =
@@ -220,6 +272,7 @@ function tick(now) {
   }
 }
 function play() {
+  if (playing) return;
   if (time >= production.doc.duration) time = 0;
   meter = playbackMeter(production.doc);
   $('pacing').hidden = true;
@@ -245,6 +298,7 @@ async function task(fn) {
   }
 }
 function load(input, index = -1) {
+  setSilent(false);
   const next = player.load(input, index >= 0);
   resetReview();
   production = next;
@@ -523,7 +577,8 @@ function start(direct, episode, assets) {
       const files = Array.from($('sounds').files);
       $('sounds').value = '';
       resetReview();
-      await audio.load(files);
+      const hashes=JSON.parse(decodeURIComponent(document.body.dataset.audio??'%7B%7D'));
+      await audio.load(files,hashes);
       show(time);
       if (!$('status').textContent) status('Audio loaded');
     });
@@ -535,8 +590,10 @@ function start(direct, episode, assets) {
       status('Frame saved');
     });
   $('check').onclick = checkLook;
+  $('silentReview').onchange=()=>{pause();setSilent(actions.silent());show(time)};
   $('showPhysics').onchange=()=>{
-    $('proxies').hidden=!$('showPhysics').checked;
+    if(actions.silent())setSilent(false);
+    togglePhysics($('showPhysics').checked);
     show(time);
   };
   $('sheet').onclick = () =>

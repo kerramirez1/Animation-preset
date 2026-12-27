@@ -1,0 +1,2577 @@
+[
+  {
+    "category": "recipes",
+    "id": "sprintStart",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "sprintStart",
+      "verb": "run",
+      "filipino": "arangkada",
+      "stages": [
+        "sprint"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify run after direct and in the phone frame.",
+      "example": "performRecipe('sprintStart', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "arangkada",
+      "run"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "emergencyStop",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "emergencyStop",
+      "verb": "react",
+      "filipino": "biglang hinto",
+      "stages": [
+        "stepBack",
+        "crouch",
+        "idle"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('emergencyStop', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "biglang hinto",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "uphillRun",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "uphillRun",
+      "verb": "run",
+      "filipino": "tumakbo paakyat",
+      "stages": [
+        "run"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify run after direct and in the phone frame.",
+      "example": "performRecipe('uphillRun', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "tumakbo paakyat",
+      "run"
+    ],
+    "nameTerms": "takbo tumakbo",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "downhillWalk",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "downhillWalk",
+      "verb": "walk",
+      "filipino": "lakad pababa",
+      "stages": [
+        "walkDownstairs"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify walk after direct and in the phone frame.",
+      "example": "performRecipe('downhillWalk', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "lakad pababa",
+      "walk"
+    ],
+    "nameTerms": "lakad lumakad",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "slipperyWalk",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "slipperyWalk",
+      "verb": "walk",
+      "filipino": "madulas na lakad",
+      "stages": [
+        "walk",
+        "stumble"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify walk after direct and in the phone frame.",
+      "example": "performRecipe('slipperyWalk', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "madulas na lakad",
+      "walk"
+    ],
+    "nameTerms": "lakad lumakad",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "recoverStumble",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "recoverStumble",
+      "verb": "react",
+      "filipino": "bumawi ng balanse",
+      "stages": [
+        "stumble",
+        "crouch",
+        "standUp"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('recoverStumble', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "bumawi ng balanse",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "changeDirection",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "changeDirection",
+      "verb": "walk",
+      "filipino": "liko",
+      "stages": [
+        "stepBack",
+        "run"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify walk after direct and in the phone frame.",
+      "example": "performRecipe('changeDirection', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "liko",
+      "walk"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "retreat",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "retreat",
+      "verb": "escape",
+      "filipino": "umatras",
+      "stages": [
+        "stepBack"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify escape after direct and in the phone frame.",
+      "example": "performRecipe('retreat', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "umatras",
+      "escape"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "cautiousApproach",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "cautiousApproach",
+      "verb": "walk",
+      "filipino": "dahan dahang lapit",
+      "stages": [
+        "walk",
+        "lookAround"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify walk after direct and in the phone frame.",
+      "example": "performRecipe('cautiousApproach', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "dahan dahang lapit",
+      "walk"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "faceTurn",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "faceTurn",
+      "verb": "react",
+      "filipino": "lingon",
+      "stages": [
+        "lookLeft",
+        "lookRight"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('faceTurn', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "lingon",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "coatGrab",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "coatGrab",
+      "verb": "grab",
+      "filipino": "hablutin ang damit",
+      "stages": [
+        "reach",
+        "pull"
+      ],
+      "partner": true,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Two actors within measured reach. Bind the hand to a local target and stage resistance.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Bind actor and partner to measured clothing or limb anchor",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify grab after direct and in the phone frame.",
+      "example": "performRecipe('coatGrab', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "hablutin ang damit",
+      "grab"
+    ],
+    "nameTerms": "hawak dakmain",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "collarGrab",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "collarGrab",
+      "verb": "grab",
+      "filipino": "kuwelyo",
+      "stages": [
+        "reach",
+        "pull"
+      ],
+      "partner": true,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Two actors within measured reach. Bind the hand to a local target and stage resistance.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Bind actor and partner to measured clothing or limb anchor",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify grab after direct and in the phone frame.",
+      "example": "performRecipe('collarGrab', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "kuwelyo",
+      "grab"
+    ],
+    "nameTerms": "hawak dakmain",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "wristGrab",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "wristGrab",
+      "verb": "grab",
+      "filipino": "pulso",
+      "stages": [
+        "reach",
+        "pull"
+      ],
+      "partner": true,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Two actors within measured reach. Bind the hand to a local target and stage resistance.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Bind actor and partner to measured clothing or limb anchor",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify grab after direct and in the phone frame.",
+      "example": "performRecipe('wristGrab', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "pulso",
+      "grab"
+    ],
+    "nameTerms": "hawak dakmain",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "restrain",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "restrain",
+      "verb": "grab",
+      "filipino": "pigilan",
+      "stages": [
+        "reach",
+        "struggle"
+      ],
+      "partner": true,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Two actors within measured reach. Bind the hand to a local target and stage resistance.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Bind actor and partner to measured clothing or limb anchor",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify grab after direct and in the phone frame.",
+      "example": "performRecipe('restrain', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "pigilan",
+      "grab"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "pullPartner",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "pullPartner",
+      "verb": "pull",
+      "filipino": "hilahin",
+      "stages": [
+        "reach",
+        "pull"
+      ],
+      "partner": true,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Two actors within measured reach. Bind the hand to a local target and stage resistance.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Bind actor and partner to measured clothing or limb anchor",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify pull after direct and in the phone frame.",
+      "example": "performRecipe('pullPartner', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "hilahin",
+      "pull"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "pushPartner",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "pushPartner",
+      "verb": "push",
+      "filipino": "itulak",
+      "stages": [
+        "reach",
+        "push"
+      ],
+      "partner": true,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Two actors within measured reach. Bind the hand to a local target and stage resistance.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Bind actor and partner to measured clothing or limb anchor",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify push after direct and in the phone frame.",
+      "example": "performRecipe('pushPartner', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "itulak",
+      "push"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "blockPath",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "blockPath",
+      "verb": "walk",
+      "filipino": "harang",
+      "stages": [
+        "stepBack",
+        "handsOnHips"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify walk after direct and in the phone frame.",
+      "example": "performRecipe('blockPath', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "harang",
+      "walk"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "assist",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "assist",
+      "verb": "pull",
+      "filipino": "alalay",
+      "stages": [
+        "helpStand"
+      ],
+      "partner": true,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Two actors within measured reach. Bind the hand to a local target and stage resistance.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Bind actor and partner to measured clothing or limb anchor",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify pull after direct and in the phone frame.",
+      "example": "performRecipe('assist', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "alalay",
+      "pull"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "confront",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "confront",
+      "verb": "react",
+      "filipino": "komprontasyon",
+      "stages": [
+        "argue",
+        "point"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('confront', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "komprontasyon",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "releaseRecoil",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "releaseRecoil",
+      "verb": "react",
+      "filipino": "bitaw",
+      "stages": [
+        "leanBack",
+        "stepBack"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('releaseRecoil', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "bitaw",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "heavyLift",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "heavyLift",
+      "verb": "lift",
+      "filipino": "buhatin ang mabigat",
+      "stages": [
+        "lift",
+        "holdTwoHands"
+      ],
+      "partner": false,
+      "prop": true,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind the real prop with measured grips and mass.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Real prop and grip",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify lift after direct and in the phone frame.",
+      "example": "performRecipe('heavyLift', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "buhatin ang mabigat",
+      "lift"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "heavyCarry",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "heavyCarry",
+      "verb": "carry",
+      "filipino": "pasan",
+      "stages": [
+        "carry"
+      ],
+      "partner": false,
+      "prop": true,
+      "move": true,
+      "duration": 2.4,
+      "use": "Bind the real prop with measured grips and mass.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Real prop and grip",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify carry after direct and in the phone frame.",
+      "example": "performRecipe('heavyCarry', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "pasan",
+      "carry"
+    ],
+    "nameTerms": "buhat dala bitbit",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "carryWalk",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "carryWalk",
+      "verb": "carry",
+      "filipino": "maglakad may dala",
+      "stages": [
+        "carry"
+      ],
+      "partner": false,
+      "prop": true,
+      "move": true,
+      "duration": 2.4,
+      "use": "Bind the real prop with measured grips and mass.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Real prop and grip",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify carry after direct and in the phone frame.",
+      "example": "performRecipe('carryWalk', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "maglakad may dala",
+      "carry"
+    ],
+    "nameTerms": "buhat dala bitbit lakad lumakad",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "adjustGrip",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "adjustGrip",
+      "verb": "grab",
+      "filipino": "ayusin ang hawak",
+      "stages": [
+        "holdTwoHands"
+      ],
+      "partner": false,
+      "prop": true,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind the real prop with measured grips and mass.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Real prop and grip",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify grab after direct and in the phone frame.",
+      "example": "performRecipe('adjustGrip', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "ayusin ang hawak",
+      "grab"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "dragObject",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "dragObject",
+      "verb": "pull",
+      "filipino": "kaladkarin",
+      "stages": [
+        "pull"
+      ],
+      "partner": false,
+      "prop": true,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind the real prop with measured grips and mass.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Real prop and grip",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify pull after direct and in the phone frame.",
+      "example": "performRecipe('dragObject', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "kaladkarin",
+      "pull"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "lowerLoad",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "lowerLoad",
+      "verb": "putDown",
+      "filipino": "ilapag",
+      "stages": [
+        "putDown"
+      ],
+      "partner": false,
+      "prop": true,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind the real prop with measured grips and mass.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Real prop and grip",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify putDown after direct and in the phone frame.",
+      "example": "performRecipe('lowerLoad', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "ilapag",
+      "putDown"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "dropLoad",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "dropLoad",
+      "verb": "drop",
+      "filipino": "bitawan",
+      "stages": [
+        "release"
+      ],
+      "partner": false,
+      "prop": true,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind the real prop with measured grips and mass.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Real prop and grip",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify drop after direct and in the phone frame.",
+      "example": "performRecipe('dropLoad', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "bitawan",
+      "drop"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "lockDoor",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "lockDoor",
+      "verb": "lock",
+      "filipino": "ikandado ang pinto",
+      "stages": [
+        "reach",
+        "push"
+      ],
+      "feature": "slide",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify lock after direct and in the phone frame.",
+      "example": "performRecipe('lockDoor', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "ikandado ang pinto",
+      "lock"
+    ],
+    "nameTerms": "pinto pintuan",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "unlockDoor",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "unlockDoor",
+      "verb": "open",
+      "filipino": "buksan kandado",
+      "stages": [
+        "reach",
+        "pull"
+      ],
+      "feature": "slide",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify open after direct and in the phone frame.",
+      "example": "performRecipe('unlockDoor', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "buksan kandado",
+      "open"
+    ],
+    "nameTerms": "pinto pintuan",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "slideBolt",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "slideBolt",
+      "verb": "lock",
+      "filipino": "trangka",
+      "stages": [
+        "reach",
+        "push"
+      ],
+      "feature": "slide",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify lock after direct and in the phone frame.",
+      "example": "performRecipe('slideBolt', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "trangka",
+      "lock"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "turnKey",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "turnKey",
+      "verb": "lock",
+      "filipino": "susi",
+      "stages": [
+        "reach",
+        "pressButton"
+      ],
+      "feature": "hinge",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify lock after direct and in the phone frame.",
+      "example": "performRecipe('turnKey', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "susi",
+      "lock"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "pullLever",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "pullLever",
+      "verb": "pull",
+      "filipino": "pingga",
+      "stages": [
+        "reach",
+        "pull"
+      ],
+      "feature": "hinge",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify pull after direct and in the phone frame.",
+      "example": "performRecipe('pullLever', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "pingga",
+      "pull"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "switchLight",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "switchLight",
+      "verb": "switch",
+      "filipino": "ilaw",
+      "stages": [
+        "reach",
+        "pressButton"
+      ],
+      "feature": "switch",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify switch after direct and in the phone frame.",
+      "example": "performRecipe('switchLight', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "ilaw",
+      "switch"
+    ],
+    "nameTerms": "ilaw",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "lightTorch",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "lightTorch",
+      "verb": "ignite",
+      "filipino": "sindihan sulo",
+      "stages": [
+        "reach",
+        "pressButton"
+      ],
+      "feature": "fire",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify ignite after direct and in the phone frame.",
+      "example": "performRecipe('lightTorch', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "sindihan sulo",
+      "ignite"
+    ],
+    "nameTerms": "ilaw",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "lightFire",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "lightFire",
+      "verb": "ignite",
+      "filipino": "sindihan ang apoy",
+      "stages": [
+        "reach",
+        "pressButton"
+      ],
+      "feature": "fire",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify ignite after direct and in the phone frame.",
+      "example": "performRecipe('lightFire', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "sindihan ang apoy",
+      "ignite"
+    ],
+    "nameTerms": "ilaw apoy sunog",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "pourLiquid",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "pourLiquid",
+      "verb": "react",
+      "filipino": "ibuhos",
+      "stages": [
+        "pour"
+      ],
+      "partner": false,
+      "prop": true,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind the real prop with measured grips and mass.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Real prop and grip",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('pourLiquid', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "ibuhos",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "ringBell",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "ringBell",
+      "verb": "ring",
+      "filipino": "kampana",
+      "stages": [
+        "holdOneHand"
+      ],
+      "feature": "swing",
+      "partner": false,
+      "prop": true,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify ring after direct and in the phone frame.",
+      "example": "performRecipe('ringBell', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "kampana",
+      "ring"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "inspectObject",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "inspectObject",
+      "verb": "react",
+      "filipino": "suriin",
+      "stages": [
+        "think",
+        "lookDown"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('inspectObject', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "suriin",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "angryConfrontation",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "angryConfrontation",
+      "verb": "react",
+      "filipino": "galit",
+      "stages": [
+        "angryTalk",
+        "point"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('angryConfrontation', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "galit",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "panicRetreat",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "panicRetreat",
+      "verb": "react",
+      "filipino": "taranta",
+      "stages": [
+        "panic",
+        "stepBack"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('panicRetreat', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "taranta",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "plead",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "plead",
+      "verb": "react",
+      "filipino": "makiusap",
+      "stages": [
+        "explain",
+        "sigh"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('plead', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "makiusap",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "accuse",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "accuse",
+      "verb": "react",
+      "filipino": "akusahan",
+      "stages": [
+        "point",
+        "angryTalk"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('accuse', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "akusahan",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "defend",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "defend",
+      "verb": "react",
+      "filipino": "depensa",
+      "stages": [
+        "leanBack",
+        "argue"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('defend', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "depensa",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "suspicion",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "suspicion",
+      "verb": "react",
+      "filipino": "hinala",
+      "stages": [
+        "lookAround",
+        "think"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('suspicion', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "hinala",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "resolve",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "resolve",
+      "verb": "react",
+      "filipino": "desisyon",
+      "stages": [
+        "think",
+        "nodYes"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('resolve', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "desisyon",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "hesitate",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "hesitate",
+      "verb": "react",
+      "filipino": "alinlangan",
+      "stages": [
+        "lookLeft",
+        "shrug"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('hesitate', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "alinlangan",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "realize",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "realize",
+      "verb": "react",
+      "filipino": "napagtanto",
+      "stages": [
+        "doubleTake",
+        "surprise"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('realize', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "napagtanto",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "relief",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "relief",
+      "verb": "react",
+      "filipino": "ginhawa",
+      "stages": [
+        "sigh",
+        "nodYes"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('relief', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "ginhawa",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "regret",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "regret",
+      "verb": "react",
+      "filipino": "pagsisisi",
+      "stages": [
+        "lookDown",
+        "sigh"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('regret', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "pagsisisi",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "trip",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "trip",
+      "verb": "fall",
+      "filipino": "tisod",
+      "stages": [
+        "stumble",
+        "fall"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify fall after direct and in the phone frame.",
+      "example": "performRecipe('trip', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "tisod",
+      "fall"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "slipFall",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "slipFall",
+      "verb": "fall",
+      "filipino": "dulas",
+      "stages": [
+        "slip"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify fall after direct and in the phone frame.",
+      "example": "performRecipe('slipFall', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "dulas",
+      "fall"
+    ],
+    "nameTerms": "hulog nahulog",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "forwardFall",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "forwardFall",
+      "verb": "fall",
+      "filipino": "dapa",
+      "stages": [
+        "stumble",
+        "fall"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify fall after direct and in the phone frame.",
+      "example": "performRecipe('forwardFall', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "dapa",
+      "fall"
+    ],
+    "nameTerms": "hulog nahulog",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "backFall",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "backFall",
+      "verb": "fall",
+      "filipino": "tumba",
+      "stages": [
+        "leanBack",
+        "fall"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify fall after direct and in the phone frame.",
+      "example": "performRecipe('backFall', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "tumba",
+      "fall"
+    ],
+    "nameTerms": "hulog nahulog",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "waterEntry",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "waterEntry",
+      "verb": "fall",
+      "filipino": "mahulog sa tubig",
+      "stages": [
+        "fall",
+        "struggleWater"
+      ],
+      "feature": "splash",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify fall after direct and in the phone frame.",
+      "example": "performRecipe('waterEntry', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "mahulog sa tubig",
+      "fall"
+    ],
+    "nameTerms": "tubig dagat",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "brace",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "brace",
+      "verb": "react",
+      "filipino": "salagin",
+      "stages": [
+        "leanBack",
+        "crouch"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('brace', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "salagin",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "impactKneel",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "impactKneel",
+      "verb": "react",
+      "filipino": "luhod",
+      "stages": [
+        "stumble",
+        "kneel"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('impactKneel', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "luhod",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "balance",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "balance",
+      "verb": "react",
+      "filipino": "balanse",
+      "stages": [
+        "stumble",
+        "standUp"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('balance', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "balanse",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "rise",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "rise",
+      "verb": "react",
+      "filipino": "bangon",
+      "stages": [
+        "getUp"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 2.1,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('rise', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "bangon",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "surround",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "surround",
+      "verb": "surround",
+      "filipino": "palibutan ang kalaban",
+      "stages": [
+        "run"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify surround after direct and in the phone frame.",
+      "example": "performRecipe('surround', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "palibutan ang kalaban",
+      "surround"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "scatter",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "scatter",
+      "verb": "escape",
+      "filipino": "maghiwa hiwalay",
+      "stages": [
+        "sprint"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify escape after direct and in the phone frame.",
+      "example": "performRecipe('scatter', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "maghiwa hiwalay",
+      "escape"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "chase",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "chase",
+      "verb": "run",
+      "filipino": "habulin",
+      "stages": [
+        "run"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify run after direct and in the phone frame.",
+      "example": "performRecipe('chase', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "habulin",
+      "run"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "gather",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "gather",
+      "verb": "walk",
+      "filipino": "magtipon",
+      "stages": [
+        "walk"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify walk after direct and in the phone frame.",
+      "example": "performRecipe('gather', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "magtipon",
+      "walk"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "waves",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "waves",
+      "verb": "walk",
+      "filipino": "sunod sunod",
+      "stages": [
+        "walk"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify walk after direct and in the phone frame.",
+      "example": "performRecipe('waves', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "sunod sunod",
+      "walk"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "makeWay",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "makeWay",
+      "verb": "walk",
+      "filipino": "tumabi",
+      "stages": [
+        "stepBack"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify walk after direct and in the phone frame.",
+      "example": "performRecipe('makeWay', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "tumabi",
+      "walk"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "groupAssist",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "groupAssist",
+      "verb": "react",
+      "filipino": "tumulong",
+      "stages": [
+        "helpStand"
+      ],
+      "partner": true,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Two actors within measured reach. Bind the hand to a local target and stage resistance.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Bind actor and partner to measured clothing or limb anchor",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('groupAssist', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "tumulong",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "groupPanic",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "groupPanic",
+      "verb": "react",
+      "filipino": "takot",
+      "stages": [
+        "panic",
+        "stepBack"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": true,
+      "duration": 2.4,
+      "use": "Measure a clear supported route before assigning the destination.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Supported path and destination",
+      "parameters": [
+        "time",
+        "duration",
+        "to"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('groupPanic', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "takot",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "groupConfront",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "groupConfront",
+      "verb": "react",
+      "filipino": "sugurin",
+      "stages": [
+        "argue",
+        "point"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('groupConfront', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "sugurin",
+      "react"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "hullSplit",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "hullSplit",
+      "verb": "break",
+      "filipino": "mabiyak barko",
+      "stages": [],
+      "feature": "split",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify break after direct and in the phone frame.",
+      "example": "driveFeature('hullSplit', joint, time)"
+    },
+    "keywords": [
+      "mabiyak barko",
+      "break"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "structuralDamage",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "structuralDamage",
+      "verb": "break",
+      "filipino": "pinsala",
+      "stages": [],
+      "feature": "split",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify break after direct and in the phone frame.",
+      "example": "driveFeature('structuralDamage', joint, time)"
+    },
+    "keywords": [
+      "pinsala",
+      "break"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "debris",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "debris",
+      "verb": "break",
+      "filipino": "kalat",
+      "stages": [],
+      "feature": "debris",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify break after direct and in the phone frame.",
+      "example": "driveFeature('debris', joint, time)"
+    },
+    "keywords": [
+      "kalat",
+      "break"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "impact",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "impact",
+      "verb": "crash",
+      "filipino": "bangga",
+      "stages": [],
+      "feature": "impact",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify crash after direct and in the phone frame.",
+      "example": "driveFeature('impact', joint, time)"
+    },
+    "keywords": [
+      "bangga",
+      "crash"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "splash",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "splash",
+      "verb": "show",
+      "filipino": "tilamsik",
+      "stages": [],
+      "feature": "splash",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify show after direct and in the phone frame.",
+      "example": "driveFeature('splash', joint, time)"
+    },
+    "keywords": [
+      "tilamsik",
+      "show"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "sinking",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "sinking",
+      "verb": "show",
+      "filipino": "lubog",
+      "stages": [],
+      "feature": "sink",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify show after direct and in the phone frame.",
+      "example": "driveFeature('sinking', joint, time)"
+    },
+    "keywords": [
+      "lubog",
+      "show"
+    ],
+    "nameTerms": "lumulubog paglubog lumubog",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "growingFire",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "growingFire",
+      "verb": "ignite",
+      "filipino": "apoy",
+      "stages": [],
+      "feature": "fire",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify ignite after direct and in the phone frame.",
+      "example": "driveFeature('growingFire', joint, time)"
+    },
+    "keywords": [
+      "apoy",
+      "ignite"
+    ],
+    "nameTerms": "apoy sunog",
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "signalFlashes",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "signalFlashes",
+      "verb": "signal",
+      "filipino": "kislap",
+      "stages": [],
+      "feature": "signal",
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.25,
+      "use": "Bind a measured child joint. Inspect before, impact and final pose.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Independent named joint and measured rest pose",
+      "parameters": [
+        "time",
+        "duration",
+        "start",
+        "amount",
+        "axis"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify signal after direct and in the phone frame.",
+      "example": "driveFeature('signalFlashes', joint, time)"
+    },
+    "keywords": [
+      "kislap",
+      "signal"
+    ],
+    "capability": "registered"
+  },
+  {
+    "category": "recipes",
+    "id": "shockwave",
+    "source": "production/action-recipes.mjs",
+    "recipe": {
+      "id": "shockwave",
+      "verb": "react",
+      "filipino": "yanig",
+      "stages": [
+        "surprise",
+        "leanBack"
+      ],
+      "partner": false,
+      "prop": false,
+      "move": false,
+      "duration": 1.9,
+      "use": "Use for an intentional reaction with a visible stimulus.",
+      "avoid": "Do not substitute the gesture for a required physical result.",
+      "setup": "Actor and stimulus",
+      "parameters": [
+        "time",
+        "duration"
+      ],
+      "guide": "AI/ACTION-DIRECTOR.md",
+      "check": "Verify react after direct and in the phone frame.",
+      "example": "performRecipe('shockwave', {actor, time, target, to, into})"
+    },
+    "keywords": [
+      "yanig",
+      "react"
+    ],
+    "capability": "registered"
+  }
+]

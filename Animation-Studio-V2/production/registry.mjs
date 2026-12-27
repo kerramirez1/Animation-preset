@@ -1,3 +1,4 @@
+import {recipesV3} from './action-recipes.mjs';
 import { cast, actions, expressions, phonemes, directions } from '../src/index.mjs';
 import { presets } from '../Camera-Presets/Camera-Kit.mjs';
 import { connectors, travelPresets } from '../world/connection-plan.mjs';
@@ -146,6 +147,7 @@ export const registry = Object.freeze(
       worlds: [...catalog, ...locations],
       connectors,
       travelPresets,
+      recipes: Object.keys(recipesV3),
       actions: [...actions, ...Object.keys(interactions)],
       directions,
       emotions: [...expressions, ...Object.keys(feelings)],

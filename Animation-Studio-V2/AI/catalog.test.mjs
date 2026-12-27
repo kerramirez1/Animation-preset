@@ -47,7 +47,7 @@ test('generated index reports invalid IDs, stale output, missing links and incom
   const entries = catalog();
   const files = artifacts(entries);
   const index = JSON.parse(files.get('AI/PRESET-INDEX.json'));
-  assert.equal(index.workflow, 32);
+  assert.equal(index.workflow, 33);
   assert.equal(index.authoring.cameraPlan, 'AI/CAMERA-PLAN.md');
   assert.equal(index.authoring.cameraPlanTemplate, 'AI/CAMERA-PLAN-TEMPLATE.md');
   assert.equal(index.cameraDirection.source, 'user');

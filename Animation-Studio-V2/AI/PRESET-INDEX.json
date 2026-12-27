@@ -1,5 +1,5 @@
 {
-  "workflow": 32,
+  "workflow": 33,
   "entry": "AI/START-HERE.md",
   "cameraDirection": {
     "source": "user",
@@ -9,6 +9,8 @@
   "authoring": {
     "template": "Episode-Flow/main.mjs",
     "workflow": "AI/WORKFLOW.md",
+    "acting": "AI/ACTION-DIRECTOR.md",
+    "physics": "AI/PHYSICS-V2.md",
     "cameraPlan": "AI/CAMERA-PLAN.md",
     "cameraPlanTemplate": "AI/CAMERA-PLAN-TEMPLATE.md",
     "polish": "AI/STORY-POLISH.md",
@@ -17,7 +19,7 @@
     "characters": "AI/HYBRID-CHARACTERS.md",
     "cutout": "AI/CUTOUT-DEPTH.md"
   },
-  "total": 1108,
+  "total": 1184,
   "categories": {
     "characters": {
       "file": "Catalog/characters.json",
@@ -42,6 +44,10 @@
     "travelPresets": {
       "file": "Catalog/travelPresets.json",
       "count": 9
+    },
+    "recipes": {
+      "file": "Catalog/recipes.json",
+      "count": 76
     },
     "actions": {
       "file": "Catalog/actions.json",
@@ -309,6 +315,7 @@
     ],
     "production/plan.mjs": [
       "Camera-Presets/Camera-Kit.mjs",
+      "production/action-map.mjs",
       "production/connected-camera.mjs",
       "production/dressing.mjs",
       "production/mobile-captions.mjs",
@@ -373,6 +380,7 @@
       "world/land.mjs",
       "world/locations.mjs"
     ],
+    "production/action-recipes.mjs": [],
     "src/motion.mjs": [
       "src/acting.mjs",
       "src/ink.mjs"
@@ -385,6 +393,7 @@
       "src/ink.mjs"
     ],
     "production/acting.mjs": [
+      "production/acting-v3.mjs",
       "production/motion.mjs",
       "production/registry.mjs",
       "production/rig.mjs",
@@ -494,6 +503,7 @@
     ],
     "production/registry.mjs": [
       "Camera-Presets/Camera-Kit.mjs",
+      "production/action-recipes.mjs",
       "production/animals.mjs",
       "production/appearance.mjs",
       "production/dressing.mjs",
@@ -526,6 +536,7 @@
       "production/registry.mjs",
       "production/rig.mjs"
     ],
+    "production/action-map.mjs": [],
     "production/connected-camera.mjs": [
       "Camera-Presets/Camera-Kit.mjs"
     ],
@@ -572,6 +583,9 @@
     "world/districts.mjs": [],
     "src/ink.mjs": [
       "src/palette.mjs"
+    ],
+    "production/acting-v3.mjs": [
+      "production/rig.mjs"
     ],
     "production/motion.mjs": [
       "production/rig.mjs"

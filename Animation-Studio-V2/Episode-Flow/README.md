@@ -1,6 +1,10 @@
 # Using Episode-Flow
 
-Follow [workflow v32](../AI/WORKFLOW.md) and the [user camera plan](../AI/CAMERA-PLAN.md). No reference video is required. Replace demo moves with approved shots after full blueprint approval.
+Replace both lists in [action-map.mjs](action-map.mjs) with the approved beats. Follow [Action Director V3](../AI/ACTION-DIRECTOR.md) for diagnostic review and final build. Keep review records local.
+
+Use [Physics Validation V2](../AI/PHYSICS-V2.md) to plan and verify support, moving decks, props and water contact after direction.
+
+Follow [workflow v33](../AI/WORKFLOW.md) and the [user camera plan](../AI/CAMERA-PLAN.md). No reference video is required. Replace demo moves with approved shots after full blueprint approval.
 
 For missing geometry follow [BUILD](../AI/CUSTOM-ASSETS.md). Keep these four source modules in the new episode and add a sibling custom-assets.mjs only when needed. Re-export its assets binding from main.mjs. Soundings is a diagnostic fixture. Keep Episode-Flow as the template.
 

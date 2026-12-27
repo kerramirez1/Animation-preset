@@ -2,13 +2,13 @@
 
 Mga preset at gabay para sa code-driven Three.js animation sa 9:16. **Ang user ang magbibigay ng camera plan. Hindi kailangan ng reference video.**
 
-## Simulan ang workflow v32
+## Simulan ang workflow v33
 
 1. Basahin ang [AGENTS.md](AGENTS.md) at [Start Here](Animation-Studio-V2/AI/START-HERE.md). Sa Phase 1, suriin muna ang studio at mga limitasyon nito.
 2. Itapat ang voice-over sa script. Gamitin ang [camera plan ng user](Animation-Studio-V2/AI/CAMERA-PLAN.md) bago tapusin ang pagpili ng set. Puwede ang sariling format o ang [opsyonal na template](Animation-Studio-V2/AI/CAMERA-PLAN-TEMPLATE.md).
 3. Ipaapruba ang buong blueprint bago mag-production. [Episode-Flow](Animation-Studio-V2/Episode-Flow/) ang tanging template para sa bagong kuwento.
 
-[Workflow v32 PDF](docs/ThreeJS-Universal-Story-Workflow-v32-Camera-Plan.pdf) · [Anim na phase](Animation-Studio-V2/AI/WORKFLOW.md) · [Studio guide](Animation-Studio-V2/README.md) · [File map](Animation-Studio-V2/AI/FILE-MAP.md)
+[Workflow v33 PDF](docs/ThreeJS-Universal-Story-Workflow-v33-Action-Director.pdf) · [Anim na phase](Animation-Studio-V2/AI/WORKFLOW.md) · [Studio guide](Animation-Studio-V2/README.md) · [File map](Animation-Studio-V2/AI/FILE-MAP.md)
 
 ## Patakbuhin sa Node.js 24
 

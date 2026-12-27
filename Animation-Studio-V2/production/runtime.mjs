@@ -23,7 +23,7 @@ import { animal } from './animals.mjs';
 import { vehicle } from './vehicles.mjs';
 import { appearance, dress } from './appearance.mjs';
 import { simulate, effect } from './effects.mjs';
-import { carryTracks, defaultTarget, poseActor, propCue, solveContacts, presentToCamera } from './acting.mjs';
+import { partnerContacts, carryTracks, defaultTarget, poseActor, propCue, solveContacts, presentToCamera } from './acting.mjs';
 import { planRoutes, performancePlan } from './navigation.mjs';
 import { stageDetail } from './stage-detail.mjs';
 import { smooth } from './rig.mjs';
@@ -469,6 +469,7 @@ export function createProduction(input, { radius = 1, shadows = true, direct, as
       place(people,t);
       for (const row of people) poseActor(row, t, doc, items, speech, world);
       solveContacts(people, world, warnings);
+      if(doc.actionMap)partnerContacts(doc,items,t,warnings);
       place(people,t,true);
       simulation.apply(t);
       liquids.seek(t, warnings);

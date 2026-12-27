@@ -4,7 +4,7 @@ Dito ilagay ang final copy ng bawat episode pagkatapos ng Phase 6. Sa computer m
 
 ## Para sa AI agent
 
-1. Gawin at subukan ang episode sa `Animation-Studio-V2/Episode-Name/` ayon sa [workflow v32](../Animation-Studio-V2/AI/WORKFLOW.md). Panatilihin doon ang working files.
+1. Gawin at subukan ang episode sa `Animation-Studio-V2/Episode-Name/` ayon sa [workflow v33](../Animation-Studio-V2/AI/WORKFLOW.md). Panatilihin doon ang working files.
 2. Pagkatapos ng approval at final checks, gumawa ng `Finished-Projects/Episode-Name/`. Kung may naunang delivery, gumamit ng bagong bersiyon gaya ng `Episode-Name-v02/`. Huwag mag-overwrite.
 3. Kopyahin ang standalone `index.html`, ang editable modules sa `source/`, at ang final QA report. Isama ang mga kailangang lokal na asset at ang final video kung hiniling. Panatilihin ang relative paths ng anumang file na kailangan sa playback.
 4. Buksan at i-check ang kopya mula sa bagong folder. Ibigay sa user ang eksaktong path. Huwag isama ang test logs, temporary renders, AI memory o lumang exports.

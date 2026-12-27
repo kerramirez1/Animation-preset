@@ -112,7 +112,6 @@ function support(row, session, issue, time) {
     { physical: p, root, sample } = row;
   const { world, environment, doc, items } = session;
   const mount = environment.mount;
-  const { point, floor, gap } = groundGap(row, world, mount);
   const action = sample.action.value;
   const tolerance = Math.min(0.1, Math.max(0.012, p.tolerance * Math.abs(p.scale.y)));
   if (row.actor && (world.model.marine || world.model.sea)) {
@@ -129,7 +128,7 @@ function support(row, session, issue, time) {
         'WARNING',
       );
   }
-  if (row.owner || !p.support || airborne(row) || allowed(doc, time, 'airborne', id)) return;
+  if (row.owner) return;
   if (row.support) {
     const { target, relative, relation } = row.support;
     const expected = target.root.matrixWorld.clone().multiply(relative);
@@ -163,21 +162,10 @@ function support(row, session, issue, time) {
       );
     return;
   }
-  if (row.actor) {
-    const feet = [row.actor.left, row.actor.right].map((l) => mount.worldToLocal(position(l.foot)));
-    const lifts = feet.map((f) => f.y - world.ground(f.x, f.z, floor));
-    const low = Math.min(...lifts);
-    if (Math.abs(low) > Math.max(0.09, tolerance) && (!sample.leg || Math.abs(low) > 0.34))
-      issue(
-        'foot contact',
-        id,
-        'ground',
-        low,
-        'A planted sole',
-        'Both feet above or a sole below ground',
-        'Align planted feet with the actual terrain.',
-      );
-  }
+  // Actors are checked against the rendered set in surfaceAudit. A height
+  // callback alone can neither certify a floor nor invalidate a real deck.
+  if (row.actor || p.surfaceRole || !p.support || airborne(row) || allowed(doc,time,'airborne',id)) return;
+  const { point, gap } = groundGap(row, world, mount);
   if (
     row.dynamicState === 'falling' ||
     row.dynamicState === 'floating' ||

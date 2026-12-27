@@ -13,7 +13,7 @@ export async function renderFrames(production, aspect, write, signal) {
   if (typeof write !== 'function') throw TypeError('A frame writer is required');
   const fps = production.doc.fps;
   signal?.throwIfAborted();
-  if (production.doc.cameraPolicy) {
+  if (production.doc.cameraPolicy||production.doc.actionMap) {
     const audit=animationCheck(production);
     for (let i=0;i<production.count;i++) {
       signal?.throwIfAborted();
@@ -116,6 +116,7 @@ export function createPlayer(canvas, { direct, assets } = {}) {
   overlayScene.add(plane);
   let active,
     ratio = 9 / 16;
+  let silent=false;
   let verified;
   function base(frame, camera = frame.camera) {
     renderer.info.autoReset = false;
@@ -124,6 +125,7 @@ export function createPlayer(canvas, { direct, assets } = {}) {
     return canvas;
   }
   function prepare(session, time, speech) {
+    if(silent)return session.seek(time,ratio,speech);
     return session.doc.captions.length || session.doc.overlays.length
       ? composeFrame(session, time, ratio, speech, ui, base) : session.seek(time, ratio, speech);
   }
@@ -131,7 +133,7 @@ export function createPlayer(canvas, { direct, assets } = {}) {
     const frame = prepare(session, time, speech);
     base(frame);
     measure?.(frame);
-    if (frame.caption || frame.overlays.length) {
+    if (!silent && (frame.caption || frame.overlays.length)) {
       const auto = renderer.autoClear;
       try {
         renderer.autoClear = false;
@@ -176,6 +178,7 @@ export function createPlayer(canvas, { direct, assets } = {}) {
     );
   }
   return {
+    silentReview(enabled){silent=!!enabled},
     size: (w,h)=>size(w,h),
     previewSize:(w,h)=>size(w,h,true),
     stats() {
@@ -187,7 +190,7 @@ export function createPlayer(canvas, { direct, assets } = {}) {
     load,
     seek: (t, speech) => draw(active, t, speech),
     png,
-    async lookCheck({ signal, speech, progress, physics, stability, polish } = {}) {
+    async lookCheck({ signal, speech, progress, physics, stability, polish, actions } = {}) {
       const session = active;
       if (!session) throw Error('Load an episode first');
       const { doc, count, world } = session;
@@ -207,6 +210,7 @@ export function createPlayer(canvas, { direct, assets } = {}) {
       for (const t of extraSamples(session))
         full.checkPoint(session.seek(t,ratio,speech?.(doc,t)),t);
       const review=full.summary();
+      actions?.(review.actions);
       physics?.(review.physics);
       if(review.stability)stability?.(review.stability);
       if(review.polish)polish?.(review.polish);
@@ -258,7 +262,8 @@ export function createPlayer(canvas, { direct, assets } = {}) {
       }
     },
     async frames(write, signal, { samples = 4, shutter = 0.42, adaptive=false, speech, first=0, last=active?.count } = {}) {
-      if (active?.doc.cameraPolicy && (verified?.session!==active || verified.revision!==active.cameraRevision ||
+      if(silent)throw Error("Exit silent review before export.");
+      if ((active?.doc.cameraPolicy||active?.doc.actionMap) && (verified?.session!==active || verified.revision!==active.cameraRevision ||
           verified.width!==canvas.width || verified.height!==canvas.height))
         throw Error('Run and pass Physics and Look Check first.');
       if (typeof write !== 'function') throw TypeError('A frame writer is required');

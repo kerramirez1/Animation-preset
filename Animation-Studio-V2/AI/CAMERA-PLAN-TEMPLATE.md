@@ -1,10 +1,10 @@
-# Camera plan ng user · v32
+# Camera plan ng user · v33
 
 Puwedeng magpadala ng sariling plano, maikling talata o shot list. Opsyonal ang format na ito. Hindi kailangan ng reference video, timecode mula sa clip, preset ID, XYZ o FOV.
 
 ## Mensahe para simulan ang workflow
 
-> Basahin ang AI/START-HERE.md at sundin ang workflow v32. Phase 1 lang muna. Suriin ang live presets, Episode-Flow at mga limitasyon. Ihiwalay ang nabasa sa nasubukan. Ipapadala ko ang voice-over at script, tapos ang camera plan ko. Huwag humingi ng reference video. Ipakita ang mga mungkahing pagbabago at hintayin ang approval ko sa buong blueprint bago mag-production.
+> Basahin ang AI/START-HERE.md at sundin ang workflow v33. Phase 1 lang muna. Suriin ang live presets, Episode-Flow at mga limitasyon. Ihiwalay ang nabasa sa nasubukan. Ipapadala ko ang voice-over at script, tapos ang camera plan ko. Huwag humingi ng reference video. Ipakita ang mga mungkahing pagbabago at hintayin ang approval ko sa buong blueprint bago mag-production.
 
 ## Maikling format para sa bawat kuha
 

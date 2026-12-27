@@ -1,3 +1,4 @@
+import {recipesV3} from '../production/action-recipes.mjs';
 import { read } from '../build-imports.mjs';
 import { keywords, translatedName } from './terms.mjs';
 import {
@@ -35,6 +36,7 @@ const sources = {
   worlds: 'world/land',
   connectors: 'world/connection-plan',
   travelPresets: 'world/connection-plan',
+  recipes: 'production/action-recipes',
   actions: 'src/motion',
   directions: 'src/views',
   emotions: 'src/expressions',
@@ -245,6 +247,14 @@ function describe(category, id, lib, guide) {
       check:'Check draft, deck, sail and visible water.',guide:'AI/AERIAL.md'};
   }else if(category==='vehicles')entry.polish={use:'Follow a measured road with move and duration.',
     check:'Clear pedestrians, doors and sight lines.',guide:'AI/STORY-POLISH.md'};
+  if(category==='recipes'){
+    const r=recipesV3[id];
+    entry.recipe={...r,avoid:'Do not substitute the gesture for a required physical result.',
+      setup:r.partner?'Bind actor and partner to measured clothing or limb anchor':r.feature?'Independent named joint and measured rest pose':r.prop?'Real prop and grip':r.move?'Supported path and destination':'Actor and stimulus',
+      parameters:['time','duration',...(r.move?['to']:[]),...(r.feature?['start','amount','axis']:[])],guide:'AI/ACTION-DIRECTOR.md',check:'Verify '+r.verb+' after direct and in the phone frame.',
+      example:r.feature&&!r.stages.length?`driveFeature('${id}', joint, time)`:`performRecipe('${id}', {actor, time, target, to, into})`};
+    entry.keywords=[r.filipino,r.verb];
+  }
   entry.keywords = [...new Set([...keywords(entry), ...(entry.keywords ?? [])])];
   entry.nameTerms = translatedName(id) || undefined;
   entry.capability = entry.aliasOf ? 'alias' : entry.anchors ? 'measured anchors' : 'registered';

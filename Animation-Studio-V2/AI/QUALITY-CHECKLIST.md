@@ -1,5 +1,9 @@
 # Checklist bago mag-deliver
 
+- [ ] [Action Director V3](ACTION-DIRECTOR.md) · Kumpleto ang required action IDs at frames. Suriin sa diagnostic ang bawat silent stage at lahat ng warnings bago i-save sa episode ang action-review.json. Ulitin pagkatapos ng pagbabago.
+
+- [ ] [Physics Validation V2](PHYSICS-V2.md) · Sinuri ang suporta, tubig, ruta at gumagalaw na platform. Version 2, kumpleto ang frames, walang CRITICAL at nasuri ang warnings pagkatapos ng huling pagbabago.
+
 Sa [Cutout Depth](CUTOUT-DEPTH.md), tingnan ang `polish.cutout` at `polish.findings`. Sa 360 px na lapad, ihambing ang neutral, tingala, yuko at mirrored turn. I-check ang buhok, sombrero, mata at hawak sa magkabilang panig ng cut at sa rewind.
 
 Sa [Hybrid 2.5D](HYBRID-CHARACTERS.md), i-check sa phone size ang outline, pagkurba ng damit, dalawang mata at grip sa harap, sa paglingon at pagkatapos ng cut. Basahin ang `polish.findings` at i-review ang rendered frames.

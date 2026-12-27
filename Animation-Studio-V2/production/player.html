@@ -230,6 +230,29 @@
       #review {
         margin-top: 12px;
       }
+      #actionList { max-height: 24rem; overflow: auto; }
+      #actionList section { margin-bottom: 12px; padding: 5px; }
+      #actionList button { min-height:44px; height:auto; white-space:normal; overflow-wrap:anywhere; margin:2px; color:#8bd5ff; }
+      #actionList button:first-child { width: 98%; text-align:left; }
+      #actionList [data-grade="INFO"], #actionList [aria-pressed="true"] {color:#53ff9f}
+      #actionList [data-grade="WARNING"] {color:#ffcd23}
+      #actionList [data-grade="CRITICAL"] {color:#ff7979}
+      #physicsFindings {
+        max-height: 15rem;
+        overflow: auto;
+      }
+      #physicsFindings button {
+        width: 100%;
+        text-align: left;
+        margin-top: 6px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        height: auto;
+        min-height: 44px;
+      }
+      #physicsFindings button[data-critical="true"] { border-left: 4px solid #ff6161; }
+      #physicsFindings button[data-critical="false"] { border-left: 4px solid #ffcd23; }
+      #physicsLegend span { white-space: nowrap; margin-right: 8px; }
       #review p, #review small {
         margin-top: 8px;
         font-size: 14px;
@@ -354,7 +377,22 @@
           </div>
           <p id="checkSummary" role="status">Check up to 20 frames before recording or exporting.</p>
           <label><input type="checkbox" id="showPhysics" /> Show physics in preview</label>
+          <div id="physicsLegend" hidden>
+            <small>
+              <span style="color:#53ff9f">● Solid</span>
+              <span style="color:#ffcd23">● Review</span>
+              <span style="color:#ff6161">● Invalid</span>
+              <span style="color:#50aaff">● Water</span>
+              <span style="color:#ce96ff">● Attached</span>
+            </small>
+          </div>
           <p id="physicsStatus" role="status">Run look check to inspect physics across the full timeline.</p>
+          <div id="physicsFindings" role="group" aria-label="Jump to a physics finding"></div>
+          <h3>Action Check</h3>
+          <label><input id="silentReview" type="checkbox"> Silent story · hide captions and overlays</label>
+          <p id="actionStatus" role="status">Run Look Check to inspect acting.</p>
+          <div id="actionList"></div>
+          <button id="saveReview" hidden>Save review approval</button>
           <progress id="checkProgress" aria-label="Frames checked" hidden></progress>
           <div id="results" hidden>
             <div id="filmstrip" role="group" aria-label="Jump to a checked frame"></div>

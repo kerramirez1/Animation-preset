@@ -1,4 +1,4 @@
-# Camera plan ng user · Workflow v32
+# Camera plan ng user · Workflow v33
 
 **Ang user ang magbibigay ng camera plan. Hindi kailangan ng reference video.** Huwag humingi, maghanap o maghintay ng clip. Walang kailangang source file o video timecode. Kung tahasang nagbigay ang user ng karagdagang halimbawa para sa episode, gamitin lang sa tinukoy na detalye. Ang plano pa rin ang masusunod.
 

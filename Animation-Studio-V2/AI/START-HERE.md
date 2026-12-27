@@ -1,6 +1,10 @@
 # Simulan dito ang bagong episode
 
-**v32 · Ang user ang magbibigay ng [camera plan](CAMERA-PLAN.md). Hindi kailangan ng reference video.** Huwag humingi o maghanap nito. Tanggapin ang sariling format ng user o ang [opsyonal na template](CAMERA-PLAN-TEMPLATE.md).
+**[Action Director V3](ACTION-DIRECTOR.md)** · Bawat mahalagang kilos sa VO ay may ID, timing, gumagawa at patunay. Basahin ang [action map](../Episode-Flow/action-map.mjs). Para sa pagpili, gamitin ang `npm run find -- "heavy carry" --category=recipes`. Kailangan ang silent review bago ang final build.
+
+Basahin ang [Physics Validation V2](PHYSICS-V2.md). Isama sa plano ang tunay na tinatapakan, ruta at contact ng bawat tauhan at prop.
+
+**v33 · Ang user ang magbibigay ng [camera plan](CAMERA-PLAN.md). Hindi kailangan ng reference video.** Huwag humingi o maghanap nito. Tanggapin ang sariling format ng user o ang [opsyonal na template](CAMERA-PLAN-TEMPLATE.md).
 
 - **Phase 1–2** · Suriin ang studio. Pagkatapos, itapat ang voice-over sa script.
 - **Phase 3** · Gamitin ang planong natanggap na. Kung wala pa, hingin ang camera plan bago tapusin ang pagpili ng set.
@@ -22,7 +26,7 @@ Para sa Reels, simulan sa [camera timing at checks](CAMERA-STABILITY.md). Subuka
 
 Basahin sa Phase 1 ang [Camera Stability v1](CAMERA-STABILITY.md). Panatilihin ang bagong default sa kopya ng Episode-Flow. Sa Phase 4, subukan ang hinihinging galaw laban sa sukat at mga limitasyon ng set.
 
-Sundin ang [Workflow v32](WORKFLOW.md). Sa unang mensahe, Phase 1 lang ang gawin. Basahin ang [production rules](../AI-PRODUCTION-RULES.md), [physics](../PHYSICS.md) at [Episode-Flow](../Episode-Flow/README.md). Gamitin ang [file map](FILE-MAP.md) para sa source.
+Sundin ang [Workflow v33](WORKFLOW.md). Sa unang mensahe, Phase 1 lang ang gawin. Basahin ang [production rules](../AI-PRODUCTION-RULES.md), [physics](../PHYSICS.md) at [Episode-Flow](../Episode-Flow/README.md). Gamitin ang [file map](FILE-MAP.md) para sa source.
 
 ## Hanapin ang preset
 

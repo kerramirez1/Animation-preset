@@ -1,3 +1,4 @@
+import {contextualPose,partnerPoses} from './acting-v3.mjs';
 import * as T from 'three';
 import { kitchenActions, resolveEmotion, resolveAction } from './registry.mjs';
 import { motion, restingHand } from '../src/motion.mjs';
@@ -112,7 +113,7 @@ export function carryTracks(doc, items) {
     } else if (['putDown', 'release'].includes(e.action)) {
       // A placed prop returns to its socket when the lowering curve reaches it.
       let time = e.time;
-      if (e.action === 'putDown' && items.get(e.target)?.desc.place) {
+      if (e.action === 'putDown' && (items.get(e.target)?.desc.place || doc.actionMap?.actions.some(b=>b.verb==='putDown'&&b.targetId===e.target&&b.actorId===e.actor&&b.startTime<=e.time&&e.time<b.endTime))) {
         const next = doc.sequence.find(c => c.actor === e.actor && c.action && c.time > e.time);
         const span = e.duration ?? (next?.time ?? doc.duration) - e.time;
         time = Math.min(next?.time ?? doc.duration, e.time + span * .45);
@@ -254,7 +255,8 @@ export function poseActor(row, t, doc, items, speech, world) {
   // Distribute a low reach across hips and knees. The contact solver
   // still owns wrists, object attachment and release timing.
   if(doc.stability && ['pickUp','putDown','bendOver'].includes(a.id)){
-    const low=smooth(a.u/.4)*smooth((1-a.u)/.49);
+    const preload=doc.actionMap && a.event?.hand==='both';
+    const low=smooth(a.u/(preload?.25:.4))*smooth((1-a.u)/.49);
     const reach=target?.asset?.anchors.get('grip');
     const height=reach ? (reach.getWorldPosition(V()).y-root.getWorldPosition(V()).y)/row.desc.scale : .25;
     const depth=low*smooth((actor.profile.legs+.34-height)/actor.profile.legs);
@@ -270,6 +272,7 @@ export function poseActor(row, t, doc, items, speech, world) {
     options.kneel = Math.max(options.kneel ?? 0, 0.68 * crouch);
   }
   const held = row.carryAt?.(t);
+  row.controlledLower = a.value==='putDown' && doc.actionMap?.actions.some(b=>b.verb==='putDown'&&b.targetId===a.event?.target&&b.actorId===row.desc.id&&b.startTime<=a.start&&a.start<b.endTime);
   row.held = held ? {...held} : held;
   row.target = target;
   row.linked = items.get(a.event?.link);
@@ -313,6 +316,7 @@ export function poseActor(row, t, doc, items, speech, world) {
   if(row.performance)accentPerformance(row,t,options);
   // The portrait counter-rotates back hair using the current headwear angle.
   // Set it before both pose passes so a seek never reads the previous frame.
+  contextualPose(row,doc,t,options);
   followThrough(row,t);
   actor.animate(a.elapsed, a.id, options);
 }
@@ -335,6 +339,7 @@ function footContact(row, world) {
     }
   }
 }
+export function partnerContacts(doc,items,time,warnings){partnerPoses(doc,items,time,warnings,reach)}
 function reach(row, side, worldPoint, k, warnings) {
   const a = row.actor,
     limb = side === 'L' ? a.left : a.right;
@@ -454,6 +459,7 @@ export function solveContacts(people, world, warnings) {
       const sign = side === 'L' ? -1 : 1;
       const hand = sign < 0 ? actor.left.hand : actor.right.hand;
       const lowering = name === 'putDown' || name === 'release';
+      const lowered = lowering && row.controlledLower;
       const carry =
         ['holdOneHand', 'holdTwoHands', 'carry'].includes(name) || holds.includes(a.previous);
       const k = lowering
@@ -488,7 +494,7 @@ export function solveContacts(people, world, warnings) {
         goal.copy(actor.head.getWorldPosition(V())).add(new T.Vector3(0, -0.16, 0.46));
       const center = point.clone().lerp(goal, k);
       const contact = lowering
-        ? 1 - smooth((u - (target.desc.place ? .45 : .4)) / .26)
+        ? 1 - smooth((u - (target.desc.place || lowered ? .45 : .4)) / .26)
         : carry
           ? 1
           : name === 'pickUp' || name === 'lift'
@@ -508,7 +514,7 @@ export function solveContacts(people, world, warnings) {
         const p = hand.getWorldPosition(V());
         if (both) p.lerp((sign < 0 ? actor.right : actor.left).hand.getWorldPosition(V()), 0.5);
         // A hand approaching a fixed support cannot pull the object through it.
-        const planted = target.desc.place && (name === 'pickUp' || name === 'lift' || lowering);
+        const planted = (target.desc.place || lowered) && (name === 'pickUp' || name === 'lift' || lowering);
         const held = planted && (k === 0 || contact < 1) ? point : point.clone().lerp(p, contact);
         placeAt(target, held);
       });

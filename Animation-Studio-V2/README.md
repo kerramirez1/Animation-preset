@@ -1,6 +1,6 @@
 # Round Windows · Animation Studio V2
 
-**[Start here for AI agents](AI/START-HERE.md)** · [Visual catalog](Previews/index.html) · [Workflow v32](AI/WORKFLOW.md) · [File map](AI/FILE-MAP.md)
+**[Start here for AI agents](AI/START-HERE.md)** · [Visual catalog](Previews/index.html) · [Workflow v33](AI/WORKFLOW.md) · [File map](AI/FILE-MAP.md)
 
 **Camera plan ng user** · [Paraan ng paggamit](AI/CAMERA-PLAN.md) · [Opsyonal na template](AI/CAMERA-PLAN-TEMPLATE.md). Hindi kailangan ng reference video.
 
@@ -36,7 +36,7 @@ Buksan ang `tools/Character-Studio.html` sa Chrome o Edge na may WebGL 2. Puwede
 
 ## Para sa AI agent
 
-Sundin ang [workflow v32](AI/WORKFLOW.md) para sa bagong episode. Ang [character guide](AI-ANIMATION-GUIDE.md) ay para sa rig at galaw. Ang Episode-Flow ang tanging template para sa bagong kuwento.
+Sundin ang [workflow v33](AI/WORKFLOW.md) para sa bagong episode. Ang [character guide](AI-ANIMATION-GUIDE.md) ay para sa rig at galaw. Ang Episode-Flow ang tanging template para sa bagong kuwento.
 
 ## Mga bagong pagpipilian
 
